@@ -8,7 +8,7 @@ The primary metric is successful responses received before their deadline per se
 
 ## Status
 
-The static waiting queue is tested. A standalone Rattle smoke test proved an identity function and rejected a false contract. HTTP, admission policy proofs and measurements are pending.
+The static waiting queue and the [Rattle admission function](policy/admission/src/lib.rt) have passed their standalone checks. The [stream protocol](docs/protocol.md), HTTP integration and benchmarks are pending.
 
 ## Local checks
 

@@ -1,0 +1,5 @@
+from Prim.Native.Nat use ℕ, ◌+◌
+
+-- Mathematical cost in microseconds, even when it exceeds a machine word.
+abbrev pub cost : ℕ → ℕ → ℕ → ℕ
+cost wait service margin = wait + service + margin
