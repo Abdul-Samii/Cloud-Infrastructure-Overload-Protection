@@ -2,13 +2,13 @@
 
 Can a service complete more requests on time by declining work that is likely to miss its deadline?
 
-This experiment compares bounded FIFO, a tuned queue limit and deadline-aware admission under the same worker capacity. The proposed Rattle policy checks a request's remaining budget against estimated waiting and service time. A local HTTP test harness measures how well those estimates hold up under load.
+This experiment compares bounded FIFO, a tuned queue limit and deadline-aware admission under the same worker capacity. The Rattle policy checks a request's remaining budget against estimated waiting and service time. A planned local HTTP test harness will measure how well those estimates hold up under load.
 
 The primary metric is successful responses received before their deadline per second. Rejections count against the offered workload. The experiment also tracks wasted worker time and differences between cheap and expensive requests.
 
 ## Status
 
-The static waiting queue and the [Rattle admission function](policy/admission/src/lib.rt) have passed their standalone checks. The [stream protocol](docs/protocol.md), HTTP integration and benchmarks are pending.
+The static waiting queue and the [Rattle admission function](policy/admission/src/lib.rt) have passed their standalone checks. The [checked stream executable](docs/protocol.md) passed 10,000 ordered pipe exchanges. HTTP integration and comparative benchmarks are pending.
 
 ## Local checks
 

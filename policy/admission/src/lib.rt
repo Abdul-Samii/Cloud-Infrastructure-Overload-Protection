@@ -16,8 +16,12 @@ pub fn decide(queued: u64, capacity: u64, remaining: u64, wait: u64, service: u6
     ensures expired { queued < capacity → remaining ≡ 0 → result.0 ≡ 2 }
     ensures late { queued < capacity → 0 < remaining → remaining < specs.cost wait service margin → result.0 ≡ 3 }
     ensures accept { queued < capacity → 0 < remaining → specs.cost wait service margin ≤ remaining → result.0 ≡ 4 }
+    ensures sound { result.0 ≡ 4 → queued < capacity × 0 < remaining × specs.cost wait service margin ≤ remaining }
+    ensures exact { queued < capacity → 0 < remaining → specs.cost wait service margin ≡ remaining → result.0 ≡ 4 }
+    ensures bounded { result.0 ≡ 4 → result.1 ≤ capacity }
+    ensures classified { result.0 ≤ 4 }
     ensures reserved { result.0 ≡ 4 → result.1 ≡ queued + 1 }
-    ensures unchanged { result.0 < 4 → result.1 ≡ queued }
+    ensures unchanged { result.0 ≢ 4 → result.1 ≡ queued }
 {
     if capacity == 0 { return (INVALID, queued); }
     if queued > capacity { return (INVALID, queued); }
