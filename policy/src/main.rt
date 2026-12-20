@@ -1,0 +1,10 @@
+#[total]
+fn echo_id(id: u64) -> u64
+    ensures { result ≡ id }
+{
+    id
+}
+
+fn main() {
+    let _ = echo_id(42);
+}

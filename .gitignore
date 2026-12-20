@@ -1,0 +1,11 @@
+.DS_Store
+.env
+.env.*
+*.pem
+*.key
+/build/
+/out/
+/bazel-*
+/runs/
+__pycache__/
+*.pyc
