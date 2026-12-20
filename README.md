@@ -2,23 +2,24 @@
 
 Can a service complete more requests on time by declining work that is likely to miss its deadline?
 
-This experiment compares bounded FIFO, a tuned queue limit and deadline-aware admission under the same worker capacity. The Rattle policy checks a request's remaining budget against estimated waiting and service time. A planned local HTTP test harness will measure how well those estimates hold up under load.
+This experiment compares bounded FIFO, a tuned queue limit and deadline-aware admission under the same worker capacity. The Rattle policy checks a request's remaining budget against estimated waiting and service time. A local HTTP harness exercises both static controls under the same arrival schedule.
 
 The primary metric is successful responses received before their deadline per second. Rejections count against the offered workload. The experiment also tracks wasted worker time and differences between cheap and expensive requests.
 
 ## Status
 
-The static waiting queue and the [Rattle admission function](policy/admission/src/lib.rt) have passed their standalone checks. The [checked stream executable](docs/protocol.md) passed 10,000 ordered pipe exchanges. HTTP integration and comparative benchmarks are pending.
+The static waiting queue and the [Rattle admission function](policy/admission/src/lib.rt) have passed their standalone checks. The [checked stream executable](docs/protocol.md) passed 10,000 ordered pipe exchanges. The [Go baseline harness](docs/baselines.md) runs paired local HTTP workloads. Connecting Rattle to the HTTP server and comparative evaluation are pending.
 
 ## Local checks
 
-With Go 1.22 or newer and race detector support, run from the project root.
+With Go 1.22 or newer, race detector support, Bash and Python 3.9+, run from the project root.
 
 ```sh
 export GOCACHE="$(mktemp -d)"
 go vet ./...
 go test ./...
 go test -race ./...
+bash tests/baselines.sh
 ```
 
 The tests cover FIFO order, cancellation and burst capacity. A smaller cap
