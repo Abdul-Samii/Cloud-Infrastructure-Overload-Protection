@@ -1,0 +1,33 @@
+use super::*;
+
+fn expect(actual: (u8, u64), reason: u8, depth: u64) {
+    if actual.0 != reason { abort(); }
+    if actual.1 != depth { abort(); }
+}
+
+#[test]
+fn priority() {
+    expect(decide(0, 0, 0, 0, 0, 0), INVALID, 0);
+    expect(decide(7, 6, 0, 0, 0, 0), INVALID, 7);
+    expect(decide(6, 6, 0, 1, 1, 1), FULL, 6);
+    expect(decide(5, 6, 0, 1, 1, 1), EXPIRED, 5);
+}
+
+#[test]
+fn residual_budget() {
+    expect(decide(5, 6, 19, 9, 7, 3), ACCEPT, 6);
+    expect(decide(5, 6, 18, 9, 7, 3), LATE, 5);
+    expect(decide(2, 6, 15, 9, 7, 0), LATE, 2);
+    expect(decide(2, 6, 8, 9, 0, 0), LATE, 2);
+    expect(decide(0, 6, 8, 0, 0, 0), ACCEPT, 1);
+}
+
+#[test]
+fn word_boundaries() {
+    let max: u64 = 18446744073709551615;
+    expect(decide(max, max, max, max, max, max), FULL, max);
+    expect(decide(18446744073709551614, max, max, 1, 1, 18446744073709551613), ACCEPT, max);
+    expect(decide(0, max, max, 1, max, 0), LATE, 0);
+    expect(decide(0, max, max, 0, max, 1), LATE, 0);
+    expect(decide(0, max, max, max, max, max), LATE, 0);
+}

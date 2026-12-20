@@ -1,0 +1,34 @@
+//! Admission for one snapshot. Capacity counts waiting slots only.
+
+pub const INVALID: u8 = 0;
+pub const FULL: u8 = 1;
+pub const EXPIRED: u8 = 2;
+pub const LATE: u8 = 3;
+pub const ACCEPT: u8 = 4;
+
+/// Return (reason, next queued count). All time arguments are microseconds.
+/// The contracts classify snapshots using an unbounded mathematical sum.
+#[total]
+pub fn decide(queued: u64, capacity: u64, remaining: u64, wait: u64, service: u64, margin: u64) -> (u8, u64)
+    ensures zero_capacity { capacity ≡ 0 → result.0 ≡ 0 }
+    ensures overfull { capacity < queued → result.0 ≡ 0 }
+    ensures full { 0 < capacity → queued ≡ capacity → result.0 ≡ 1 }
+    ensures expired { queued < capacity → remaining ≡ 0 → result.0 ≡ 2 }
+    ensures late { queued < capacity → 0 < remaining → remaining < specs.cost wait service margin → result.0 ≡ 3 }
+    ensures accept { queued < capacity → 0 < remaining → specs.cost wait service margin ≤ remaining → result.0 ≡ 4 }
+    ensures reserved { result.0 ≡ 4 → result.1 ≡ queued + 1 }
+    ensures unchanged { result.0 < 4 → result.1 ≡ queued }
+{
+    if capacity == 0 { return (INVALID, queued); }
+    if queued > capacity { return (INVALID, queued); }
+    if queued == capacity { return (FULL, queued); }
+    if remaining == 0 { return (EXPIRED, queued); }
+    if wait > remaining { return (LATE, queued); }
+    let after_wait = remaining - wait;
+    if service > after_wait { return (LATE, queued); }
+    if margin > after_wait - service { return (LATE, queued); }
+    (ACCEPT, queued + 1)
+}
+
+#[cfg(test)]
+mod tests;

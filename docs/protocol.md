@@ -13,9 +13,11 @@ LATE means the mathematical total of wait, service and margin exceeds
 the budget. ACCEPT includes a positive exact fit and reserves one slot.
 Every denial leaves depth unchanged.
 
-The proposed proof covers arithmetic and the pure snapshot transition.
-Parsing, IPC, queue ownership, prediction error and real deadlines need
-separate testing. No proof has run yet.
+The checked library accepts six unsigned fields starting at queued and
+returns a reason code and next queue depth. The stream adapter will own
+ID handling and record validation. The pure function checks snapshot
+validity. Its contracts do not establish parsing, IPC, queue ownership,
+prediction accuracy or real deadlines.
 
 Once a checked stream executable exists, feed it tests/protocol.in and
 compare stdout byte-for-byte with tests/protocol.out. The final readable

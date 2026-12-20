@@ -40,3 +40,26 @@ negative build. Require a successful positive build and a diagnostic
 showing why echo_id cannot always return zero. Dependency, syntax and
 tool failures are inconclusive. This tests the prover on an identity
 function only. See the [trusted base](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/THREAT_MODEL.md).
+
+## Checked admission policy
+
+Set `RATTLE` to the absolute path of the bootstrapped checkout's
+`rattle` directory. From the project root on Linux, run
+
+```bash
+cd policy
+bazel build --override_module="rattle=${RATTLE:?set RATTLE first}" //admission:admission
+bazel test --override_module="rattle=$RATTLE" --test_output=all //admission:admission_test
+```
+
+The [decision](../policy/admission/src/lib.rt) returns a reason code
+and the modeled queue depth. Codes 0 through 4 mean INVALID, FULL,
+EXPIRED, LATE and ACCEPT respectively. Every denial preserves depth.
+Only a positive exact fit or a cheaper request can pass the time check.
+
+The [specification](../policy/admission/specs/Lib.antt) adds costs as
+natural numbers. The implementation uses guarded subtraction so even
+three maximum-width costs cannot wrap into an apparent fit. For example,
+a maximum waiting time plus one microsecond of service exceeds even the
+largest representable budget. Tests check the reason and depth together.
+The check covers one snapshot under Rattle's trusted assumptions.
