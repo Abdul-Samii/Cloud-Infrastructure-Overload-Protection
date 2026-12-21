@@ -1,6 +1,6 @@
 # Admission stream v1
 
-The [adapter](../policy/stream/src/main.rt) reads snapshots from stdin.
+The [adapter](../policy/wire/src/lib.rt) reads snapshots from stdin.
 It flushes one response per record on stdout and keeps no queue state.
 The caller owns reservations and supplies a fresh snapshot each time.
 
@@ -23,6 +23,12 @@ and a two-second response deadline. It checks every ID and reason, exit
 status, malformed records and the exact output of [the batch](../tests/protocol.in).
 
 ## Wire format
+
+The stream and echo programs share the same decoder, ID formatting and
+flush path. The stream calls the admission function. For control D, the
+echo program returns `id ECHO` on a syntactically valid numeric record.
+Only the [static control](live.md) may use ECHO. It is never a policy decision.
+
 
 Use unsigned ASCII decimal integers in the range 0 through 2⁶⁴−1.
 Separate fields with one space. End each line with LF. The 160-byte limit

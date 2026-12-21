@@ -3,7 +3,7 @@ load("@rattle//bazel:rules.bzl", "rattle_binary")
 rattle_binary(
     name = "stream",
     deps = [
-        "//admission",
+        "//wire",
         "@rattle//library/std",
     ],
 )

@@ -14,7 +14,7 @@ Manifest fields (required)
 CSV header, one row per scheduled arrival including generator misses
 
 ```csv
-id,phase,class,scheduled_us,sent_us,deadline_us,received_us,admitted_us,start_us,finish_us,wait_estimate_us,service_estimate_us,busy_us,queue_depth,ipc_us,http_status,reason,canceled,outcome
+id,phase,class,scheduled_us,sent_us,deadline_us,received_us,admitted_us,start_us,finish_us,wait_estimate_us,service_estimate_us,busy_us,queue_depth,ipc_us,http_status,reason,canceled,outcome,policy_reply,snapshot_depth,remaining_us,policy_sent_us,wait_error_us
 ```
 
 Use unique unsigned integer ids. Phase is warmup or measure. Class is cheap
@@ -30,3 +30,20 @@ invalid, canceled, timeout, bridge_error or transport_error. A received
 of client outcome. Reconcile ids against the schedule. Invalidate missing
 or duplicate outcomes, bridge failures, unexpected server exits and
 generator misses above 1%. Retain invalid runs with reasons.
+
+For C and D, policy_sent_us is the server offset at snapshot capture.
+The fields snapshot_depth, remaining_us, wait_estimate_us and
+service_estimate_us, together with id and the manifest capacity and
+margin, reconstruct the numeric request. policy_reply holds the validated
+reply token for this ID. For example, ACCEPT can be followed by a final
+CANCELED if the deadline expires. queue_depth is the server depth at the
+reservation or denial. ipc_us includes exchange scheduling, serialization,
+the pipe round trip and reply checking. For started jobs wait_error_us is
+start_us minus admitted_us minus wait_estimate_us. Positive means actual
+queue delay exceeded the estimate. Canceled work is retained in the data
+but excluded from service-time updates.
+
+HTTP 429 covers FULL, LATE and EXPIRED. Use reason to separate them from
+one another. The client outcome late instead means a successful response
+received after its deadline. HTTP 502 maps to bridge_error. A child fault
+invalidates the entire run even when individual clients time out first.
