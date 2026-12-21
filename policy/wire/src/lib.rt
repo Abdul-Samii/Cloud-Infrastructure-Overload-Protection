@@ -1,0 +1,94 @@
+//! Version 1 stream adapter. One snapshot per line, no queue state.
+#![dialect(Rust)]
+
+use std::io::{self, Read, Write};
+
+const LIMIT: usize = 160;
+
+struct Record {
+    fields: [u64; 7],
+    index: usize,
+    digits: bool,
+    invalid: bool,
+    bad_id: bool,
+    length: usize,
+}
+
+impl Record {
+    fn new() -> Self {
+        Self {
+            fields: [0; 7], index: 0, digits: false,
+            invalid: false, bad_id: false, length: 0,
+        }
+    }
+
+    // Consume without allocating, including while draining an overlong line.
+    fn push(&mut self, byte: u8) {
+        if self.length < LIMIT { self.length += 1; }
+        if self.invalid { return; }
+        if byte == b' ' && self.digits && self.index < 6 {
+            self.index += 1;
+            self.digits = false;
+            return;
+        }
+        if byte >= b'0' && byte <= b'9' {
+            let digit = (byte - b'0') as u64;
+            let old = self.fields[self.index];
+            if old <= (18446744073709551615u64 - digit) / 10 {
+                self.fields[self.index] = old * 10 + digit;
+                self.digits = true;
+                return;
+            }
+        }
+        self.invalid = true;
+        self.bad_id = self.index == 0;
+    }
+
+    fn respond(&self, terminated: bool, echo: bool) -> bool {
+        let f = &self.fields;
+        let fatal = self.bad_id || (self.index == 0 && !self.digits);
+        let id = if fatal { 0 } else { f[0] };
+        let name = if terminated && self.length < LIMIT && !self.invalid
+            && self.index == 6 && self.digits {
+            if echo {
+                "ECHO"
+            } else {
+                match admission::decide(f[1], f[2], f[3], f[4], f[5], f[6]).0 {
+                    admission::ACCEPT => "ACCEPT",
+                    admission::FULL => "FULL",
+                    admission::EXPIRED => "EXPIRED",
+                    admission::LATE => "LATE",
+                    admission::INVALID => "INVALID",
+                    _ => abort(),
+                }
+            }
+        } else {
+            "INVALID"
+        };
+        println!("{} {}", id, name);
+        io::stdout().flush().unwrap();
+        !fatal
+    }
+}
+
+pub fn run(echo: bool) -> u8 {
+    let mut input = io::stdin();
+    let mut buffer = [0u8; 4096];
+    let mut record = Record::new();
+    loop {
+        let n = input.read(&mut buffer).unwrap();
+        if n == 0 {
+            if record.length == 0 { return 0; }
+            record.respond(false, echo);
+            return 1;
+        }
+        for i in 0..n {
+            if buffer[i] == b'\n' {
+                if !record.respond(true, echo) { return 1; }
+                record = Record::new();
+            } else {
+                record.push(buffer[i]);
+            }
+        }
+    }
+}

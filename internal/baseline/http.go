@@ -81,8 +81,10 @@ func (p *Pool) ServeHTTP(w http.ResponseWriter, r *http.Request) {
 	switch reason {
 	case "OK":
 		w.WriteHeader(http.StatusNoContent)
-	case "FULL":
+	case "FULL", "LATE", "EXPIRED":
 		w.WriteHeader(http.StatusTooManyRequests)
+	case "BRIDGE_ERROR":
+		w.WriteHeader(http.StatusBadGateway)
 	case "CANCELED":
 		w.WriteHeader(http.StatusRequestTimeout)
 	default:

@@ -161,7 +161,7 @@ func TestLimits(t *testing.T) {
 	if !Loopback("[::1]:8080") || !Loopback("127.0.0.1:8080") {
 		t.Fatal("loopback")
 	}
-	for _, c := range []Config{{"A", 1, 1}, {"B", 0, 1}, {"B", 1, 3}, {"C", 8, 128}} {
+	for _, c := range []Config{{"A", 1, 1}, {"B", 0, 1}, {"B", 1, 3}, {"C", 8, 4}, {"D", 8, 3}, {"unknown", 8, 128}} {
 		if c.Valid() {
 			t.Fatal(c)
 		}

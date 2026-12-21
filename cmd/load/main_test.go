@@ -91,3 +91,26 @@ func TestMissThreshold(t *testing.T) {
 		}
 	}
 }
+
+func TestLiveTrace(t *testing.T) {
+	rows := []row{{id: 1, class: "cheap", outcome: "on_time"}}
+	e := baseline.Event{ID: 1, Class: "cheap", Reason: "OK", Decision: "ACCEPT", ServiceEstimate: 20, WaitEstimate: 5, IPC: 2, Admitted: 7, Start: 10}
+	r := baseline.Report{Config: baseline.Config{Policy: "C", Capacity: 128, Workers: 1}, Events: []baseline.Event{e}}
+	if _, why := reconcile(rows, r); len(why) != 0 {
+		t.Fatal(why)
+	}
+	f := rows[0].fields()
+	if f[19] != "ACCEPT" || f[23] != "-2" || f[14] != "2" {
+		t.Fatal(f)
+	}
+	rows[0].event = baseline.Event{}
+	r.Events[0].Decision = "ECHO"
+	if _, why := reconcile(rows, r); len(why) == 0 {
+		t.Fatal("C accepted echo")
+	}
+	r.BridgeError = "child stopped"
+	_, why := reconcile(nil, baseline.Report{BridgeError: r.BridgeError})
+	if len(why) == 0 {
+		t.Fatal("unreported bridge failure")
+	}
+}

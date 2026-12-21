@@ -17,11 +17,16 @@ import (
 func main() {
 	addr := flag.String("addr", "127.0.0.1:8080", "loopback IP:port")
 	var c baseline.Config
-	flag.StringVar(&c.Policy, "policy", "A", "A (128) or B (fixed cap)")
+	var settings baseline.Settings
+	child := flag.String("child", "", "checked stream (C) or echo (D) executable")
+	flag.Int64Var(&settings.PriorUS, "prior-us", 60000, "initial per-class service estimate")
+	flag.Int64Var(&settings.MarginUS, "margin-us", 5000, "budget safety margin")
+	flag.Int64Var(&settings.TimeoutUS, "ipc-us", 50000, "maximum child round-trip time")
+	flag.StringVar(&c.Policy, "policy", "A", "A FIFO, B static, C Rattle, D static with echo")
 	flag.IntVar(&c.Capacity, "cap", 128, "waiting slots")
 	flag.IntVar(&c.Workers, "workers", 8, "worker count")
 	flag.Parse()
-	if !baseline.Loopback(*addr) || !c.Valid() {
+	if !baseline.Loopback(*addr) || !c.Valid() || c.Live() != (*child != "") {
 		log.Fatal("invalid address or baseline configuration")
 	}
 	ln, err := net.Listen("tcp", *addr)
@@ -30,11 +35,20 @@ func main() {
 	}
 	ctx, stop := signal.NotifyContext(context.Background(), os.Interrupt, syscall.SIGTERM)
 	defer stop()
-	pool := baseline.New(ctx, c)
-	pool.Build, err = baseline.BuildInfo()
+	info, err := baseline.BuildInfo()
 	if err != nil {
 		log.Fatal(err)
 	}
+	var pool *baseline.Pool
+	if c.Live() {
+		pool, err = baseline.NewLive(ctx, c, *child, settings)
+	} else {
+		pool = baseline.New(ctx, c)
+	}
+	if err != nil {
+		log.Fatal(err)
+	}
+	pool.Build = info
 	server := &http.Server{Handler: pool, ReadTimeout: 2 * time.Second, WriteTimeout: 8 * time.Second, IdleTimeout: 5 * time.Second, MaxHeaderBytes: 4096}
 	log.Printf("listening on %s policy=%s workers=%d cap=%d", ln.Addr(), c.Policy, c.Workers, c.Capacity)
 	go func() { <-ctx.Done(); server.Close() }()

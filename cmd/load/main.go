@@ -84,7 +84,7 @@ func report(cl *http.Client, base string) (baseline.Report, error) {
 		if resp.StatusCode != 200 {
 			return r, fmt.Errorf("report HTTP %d", resp.StatusCode)
 		}
-		if err = json.NewDecoder(io.LimitReader(resp.Body, 32<<20)).Decode(&r); err != nil {
+		if err = json.NewDecoder(io.LimitReader(resp.Body, 64<<20)).Decode(&r); err != nil {
 			return r, err
 		}
 		if !r.Config.Valid() || r.Build.SHA256 == "" {
@@ -136,6 +136,8 @@ func (r *row) send(cl *http.Client, base string, origin time.Time) {
 		r.outcome = "rejected"
 	case r.status == 408:
 		r.outcome = "canceled"
+	case r.status == http.StatusBadGateway:
+		r.outcome = "bridge_error"
 	case r.status == 400:
 		r.outcome = "invalid"
 	default:
@@ -200,7 +202,7 @@ func main() {
 	elapsed := run(c, rows, cl, base)
 	final, err := report(cl, base)
 	failure := ""
-	if err != nil || final.Config != initial.Config || final.Build != initial.Build {
+	if err != nil || final.Config != initial.Config || final.Build != initial.Build || final.PolicyDigest != initial.PolicyDigest || final.Settings != initial.Settings {
 		failure = "server report unavailable or changed"
 		final = initial
 	}

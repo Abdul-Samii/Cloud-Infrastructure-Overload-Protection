@@ -1,4 +1,4 @@
-// Package baseline serves one bounded, in-memory experiment per process.
+// Package baseline owns the shared queue and workers for all four controls.
 package baseline
 
 import (
@@ -21,9 +21,9 @@ func (c Config) Valid() bool {
 		return false
 	}
 	switch c.Policy {
-	case "A":
+	case "A", "C":
 		return c.Capacity == 128
-	case "B":
+	case "B", "D":
 		switch c.Capacity {
 		case 1, 4, 8, 16, 32, 64, 128:
 			return true
@@ -34,17 +34,22 @@ func (c Config) Valid() bool {
 
 // Negative offsets denote absent events. All times use the server's origin.
 type Event struct {
-	ID                            uint64
-	Class, Reason                 string
-	Depth                         int
-	Admitted, Start, Finish, Busy int64
+	ID                                                  uint64
+	Class, Reason                                       string
+	Decision                                            string
+	SnapshotDepth                                       int
+	Sent, Remaining, WaitEstimate, ServiceEstimate, IPC int64
+	Depth                                               int
+	Admitted, Start, Finish, Busy                       int64
 }
 
 type Report struct {
-	Build                    Info
-	Config                   Config
-	PeakWaiting, PeakRunning int
-	Events                   []Event
+	Build                     Info
+	Config                    Config
+	PeakWaiting, PeakRunning  int
+	Events                    []Event
+	Settings                  Settings
+	PolicyDigest, BridgeError string
 }
 
 type job struct {
@@ -68,7 +73,11 @@ func New(ctx context.Context, c Config) *Pool {
 }
 
 func start(ctx context.Context, c Config, execute func(context.Context, string)) *Pool {
-	if !c.Valid() {
+	return makePool(ctx, c, execute, nil)
+}
+
+func makePool(ctx context.Context, c Config, execute func(context.Context, string), l *live) *Pool {
+	if !c.Valid() || c.Live() != (l != nil) {
 		panic("invalid baseline configuration")
 	}
 	p := &Pool{
@@ -82,7 +91,7 @@ func start(ctx context.Context, c Config, execute func(context.Context, string))
 		origin:    time.Now(),
 		execute:   execute,
 	}
-	go p.own(ctx, c)
+	go p.own(ctx, c, l)
 	return p
 }
 
@@ -124,7 +133,7 @@ func expired(ctx context.Context) bool {
 
 // Only own changes waiting slots, assigns workers and publishes completed
 // events. An assigned job belongs to a worker until it sends on done.
-func (p *Pool) own(root context.Context, c Config) {
+func (p *Pool) own(root context.Context, c Config, l *live) {
 	defer close(p.stopped)
 	var wg sync.WaitGroup
 	for i := 0; i < c.Workers; i++ {
@@ -137,6 +146,15 @@ func (p *Pool) own(root context.Context, c Config) {
 	waiting := make(map[uint64]*job)
 	seen := make(map[uint64]bool)
 	report := Report{Config: c}
+	var pending *job
+	var replies <-chan answer
+	var exited <-chan struct{}
+	if l != nil {
+		report.Settings = l.settings
+		report.PolicyDigest = l.child.SHA256()
+		exited = l.child.Done()
+		defer l.child.Close()
+	}
 	running := 0
 	finish := func(j *job, reason string) {
 		j.event.Reason = reason
@@ -144,13 +162,57 @@ func (p *Pool) own(root context.Context, c Config) {
 		j.reply <- reason
 	}
 	dispatch := func(j *job) {
+		if l != nil {
+			l.active[j.event.ID] = assignment{p.now(), l.estimate[j.event.Class]}
+		}
 		running++
 		report.PeakRunning = max(report.PeakRunning, running)
 		p.work <- j
 	}
+	reserve := func(j *job) {
+		if expired(j.ctx) || root.Err() != nil {
+			finish(j, "CANCELED")
+			return
+		}
+		j.event.Depth = q.Len()
+		if running < c.Workers {
+			j.event.Admitted = p.now()
+			dispatch(j)
+		} else if q.Offer(j.event.ID) {
+			waiting[j.event.ID] = j
+			j.event.Admitted = p.now()
+			j.event.Depth = q.Len()
+			report.PeakWaiting = max(report.PeakWaiting, q.Len())
+		} else {
+			finish(j, "FULL")
+		}
+	}
+	fail := func(message string) {
+		if report.BridgeError == "" {
+			report.BridgeError = message
+		}
+		exited = nil
+		l.child.Close()
+	}
+	checkExit := func() {
+		select {
+		case <-exited:
+			fail("policy process exited")
+		default:
+		}
+	}
 	for {
+		submissions := p.submit
+		if pending != nil {
+			submissions = nil
+		}
 		select {
 		case <-root.Done():
+			if pending != nil {
+				l.child.Close()
+				<-replies
+				finish(pending, "CANCELED")
+			}
 			for _, j := range waiting {
 				finish(j, "CANCELED")
 			}
@@ -159,13 +221,16 @@ func (p *Pool) own(root context.Context, c Config) {
 				running--
 			}
 			return
+		case <-exited:
+			fail("policy process exited")
 		case ch := <-p.reports:
-			if running+q.Len() == 0 {
+			checkExit()
+			if running+q.Len() == 0 && pending == nil {
 				ch <- report
 			} else {
 				close(ch)
 			}
-		case j := <-p.submit:
+		case j := <-submissions:
 			id := j.event.ID
 			if seen[id] || len(seen) >= MaxRequests {
 				j.reply <- "INVALID"
@@ -173,20 +238,59 @@ func (p *Pool) own(root context.Context, c Config) {
 			}
 			seen[id] = true
 			j.event.Depth = q.Len()
+			if report.BridgeError != "" {
+				finish(j, "BRIDGE_ERROR")
+				continue
+			}
 			if expired(j.ctx) {
 				finish(j, "CANCELED")
 				continue
 			}
-			if running < c.Workers {
-				j.event.Admitted = p.now()
-				dispatch(j)
-			} else if q.Offer(id) {
-				waiting[id] = j
-				j.event.Admitted = p.now()
-				j.event.Depth = q.Len()
-				report.PeakWaiting = max(report.PeakWaiting, q.Len())
-			} else {
-				finish(j, "FULL")
+			if l == nil {
+				reserve(j)
+				continue
+			}
+			pending = j
+			replies = l.ask(p, c, j, waiting)
+		case a := <-replies:
+			j := pending
+			pending, replies = nil, nil
+			j.event.IPC = a.elapsed
+			j.event.Decision = a.reason
+			if a.err != nil {
+				// A failed exchange closes the child. Prefer the actual
+				// framing or timeout diagnostic over its exit notification.
+				fail(a.err.Error())
+				report.BridgeError = a.err.Error()
+			}
+			checkExit()
+			if report.BridgeError != "" {
+				finish(j, "BRIDGE_ERROR")
+				continue
+			}
+			switch a.reason {
+			case "ECHO":
+				// D applies B's static cap at the instant of the snapshot.
+				if c.Policy != "D" {
+					fail("unexpected echo")
+					finish(j, "BRIDGE_ERROR")
+				} else if j.event.SnapshotDepth == c.Capacity {
+					finish(j, "FULL")
+				} else {
+					reserve(j)
+				}
+			case "ACCEPT":
+				if c.Policy != "C" || j.event.SnapshotDepth >= c.Capacity {
+					fail("impossible acceptance")
+					finish(j, "BRIDGE_ERROR")
+				} else {
+					reserve(j)
+				}
+			case "FULL", "EXPIRED", "LATE":
+				finish(j, a.reason)
+			default:
+				fail("invalid response")
+				finish(j, "BRIDGE_ERROR")
 			}
 		case j := <-p.cancel:
 			if waiting[j.event.ID] == j && q.Cancel(j.event.ID) {
@@ -195,7 +299,11 @@ func (p *Pool) own(root context.Context, c Config) {
 			}
 		case j := <-p.done:
 			running--
-			if expired(j.ctx) || j.event.Start < 0 {
+			canceled := expired(j.ctx) || j.event.Start < 0
+			if l != nil {
+				l.complete(j.event, canceled)
+			}
+			if canceled {
 				finish(j, "CANCELED")
 			} else {
 				finish(j, "OK")
