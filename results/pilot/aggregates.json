@@ -1,0 +1,8369 @@
+[
+  {
+    "cell": {
+      "budget": 250,
+      "burst": 0,
+      "cap": 128,
+      "margin": 0,
+      "mode": "wait",
+      "policy": "C",
+      "prior": 60478,
+      "rate": 60,
+      "scale": 100,
+      "scenario": "smoke",
+      "seconds": 3,
+      "seed": 5,
+      "units": 0,
+      "warmup": 1
+    },
+    "metrics": {
+      "backlog_delta": 0,
+      "canceled": 0,
+      "class_success": {
+        "cheap": 1.0,
+        "expensive": 1.0
+      },
+      "cpu": 0.14444,
+      "goodput": 60.0,
+      "ipc_us": {
+        "p50": 89,
+        "p95": 131,
+        "p99": 147
+      },
+      "misses": 0.0,
+      "offered": 180,
+      "outcomes": {
+        "on_time": 180
+      },
+      "queue": {
+        "p50": 0,
+        "p95": 0,
+        "p99": 0
+      },
+      "rejection_reasons": {},
+      "rejection_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "rss": 26592,
+      "schedule": "1c21c47e5f8437b659d38fdba48054c5243cc97edc36100945e23edf00b99268",
+      "send_lag_us": {
+        "p50": 640,
+        "p95": 1066,
+        "p99": 1114
+      },
+      "success": 1.0,
+      "success_us": {
+        "p50": 100540,
+        "p95": 102180,
+        "p99": 102513
+      },
+      "timeouts": 0.0,
+      "wait_error_us": {
+        "p50": 7,
+        "p95": 22,
+        "p99": 49
+      },
+      "waste": 0.0
+    }
+  },
+  {
+    "cell": {
+      "budget": 250,
+      "burst": 0,
+      "cap": 128,
+      "margin": 0,
+      "mode": "wait",
+      "policy": "A",
+      "prior": 60478,
+      "rate": 60,
+      "scale": 100,
+      "scenario": "smoke",
+      "seconds": 3,
+      "seed": 5,
+      "units": 0,
+      "warmup": 1
+    },
+    "metrics": {
+      "backlog_delta": 0,
+      "canceled": 0,
+      "class_success": {
+        "cheap": 1.0,
+        "expensive": 1.0
+      },
+      "cpu": 0.12212299999999998,
+      "goodput": 60.0,
+      "ipc_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "misses": 0.0,
+      "offered": 180,
+      "outcomes": {
+        "on_time": 180
+      },
+      "queue": {
+        "p50": 0,
+        "p95": 0,
+        "p99": 0
+      },
+      "rejection_reasons": {},
+      "rejection_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "rss": 26592,
+      "schedule": "1c21c47e5f8437b659d38fdba48054c5243cc97edc36100945e23edf00b99268",
+      "send_lag_us": {
+        "p50": 597,
+        "p95": 1069,
+        "p99": 1130
+      },
+      "success": 1.0,
+      "success_us": {
+        "p50": 100665,
+        "p95": 102006,
+        "p99": 102277
+      },
+      "timeouts": 0.0,
+      "wait_error_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "waste": 0.0
+    }
+  },
+  {
+    "cell": {
+      "budget": 250,
+      "burst": 0,
+      "cap": 8,
+      "margin": 0,
+      "mode": "wait",
+      "policy": "B",
+      "prior": 60478,
+      "rate": 60,
+      "scale": 100,
+      "scenario": "smoke",
+      "seconds": 3,
+      "seed": 5,
+      "units": 0,
+      "warmup": 1
+    },
+    "metrics": {
+      "backlog_delta": 0,
+      "canceled": 0,
+      "class_success": {
+        "cheap": 1.0,
+        "expensive": 1.0
+      },
+      "cpu": 0.121277,
+      "goodput": 60.0,
+      "ipc_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "misses": 0.0,
+      "offered": 180,
+      "outcomes": {
+        "on_time": 180
+      },
+      "queue": {
+        "p50": 0,
+        "p95": 0,
+        "p99": 0
+      },
+      "rejection_reasons": {},
+      "rejection_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "rss": 26592,
+      "schedule": "1c21c47e5f8437b659d38fdba48054c5243cc97edc36100945e23edf00b99268",
+      "send_lag_us": {
+        "p50": 608,
+        "p95": 1058,
+        "p99": 1111
+      },
+      "success": 1.0,
+      "success_us": {
+        "p50": 100444,
+        "p95": 101943,
+        "p99": 102157
+      },
+      "timeouts": 0.0,
+      "wait_error_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "waste": 0.0
+    }
+  },
+  {
+    "cell": {
+      "budget": 250,
+      "burst": 0,
+      "cap": 8,
+      "margin": 0,
+      "mode": "wait",
+      "policy": "D",
+      "prior": 60478,
+      "rate": 60,
+      "scale": 100,
+      "scenario": "smoke",
+      "seconds": 3,
+      "seed": 5,
+      "units": 0,
+      "warmup": 1
+    },
+    "metrics": {
+      "backlog_delta": 0,
+      "canceled": 0,
+      "class_success": {
+        "cheap": 1.0,
+        "expensive": 1.0
+      },
+      "cpu": 0.143173,
+      "goodput": 60.0,
+      "ipc_us": {
+        "p50": 96,
+        "p95": 130,
+        "p99": 150
+      },
+      "misses": 0.0,
+      "offered": 180,
+      "outcomes": {
+        "on_time": 180
+      },
+      "queue": {
+        "p50": 0,
+        "p95": 0,
+        "p99": 0
+      },
+      "rejection_reasons": {},
+      "rejection_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "rss": 26592,
+      "schedule": "1c21c47e5f8437b659d38fdba48054c5243cc97edc36100945e23edf00b99268",
+      "send_lag_us": {
+        "p50": 648,
+        "p95": 1091,
+        "p99": 1134
+      },
+      "success": 1.0,
+      "success_us": {
+        "p50": 100661,
+        "p95": 102099,
+        "p99": 102536
+      },
+      "timeouts": 0.0,
+      "wait_error_us": {
+        "p50": 7,
+        "p95": 20,
+        "p99": 47
+      },
+      "waste": 0.0
+    }
+  },
+  {
+    "cell": {
+      "budget": 250,
+      "burst": 0,
+      "cap": 128,
+      "margin": 0,
+      "mode": "wait",
+      "policy": "A",
+      "prior": 60478,
+      "rate": 60,
+      "scale": 100,
+      "scenario": "load50",
+      "seconds": 60,
+      "seed": 101,
+      "units": 0,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": 0,
+      "canceled": 0,
+      "class_success": {
+        "cheap": 1.0,
+        "expensive": 1.0
+      },
+      "cpu": 1.802714,
+      "goodput": 60.0,
+      "ipc_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "misses": 0.0,
+      "offered": 3600,
+      "outcomes": {
+        "on_time": 3600
+      },
+      "queue": {
+        "p50": 0,
+        "p95": 0,
+        "p99": 0
+      },
+      "rejection_reasons": {},
+      "rejection_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "rss": 26592,
+      "schedule": "679b0d117a502d79ff40ddd6597e144c3f1eaa448876b57481b9658b127a3a70",
+      "send_lag_us": {
+        "p50": 656,
+        "p95": 1084,
+        "p99": 1143
+      },
+      "success": 1.0,
+      "success_us": {
+        "p50": 100548,
+        "p95": 102108,
+        "p99": 102367
+      },
+      "timeouts": 0.0,
+      "wait_error_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "waste": 0.0
+    }
+  },
+  {
+    "cell": {
+      "budget": 250,
+      "burst": 0,
+      "cap": 8,
+      "margin": 0,
+      "mode": "wait",
+      "policy": "D",
+      "prior": 60478,
+      "rate": 60,
+      "scale": 100,
+      "scenario": "load50",
+      "seconds": 60,
+      "seed": 101,
+      "units": 0,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": 0,
+      "canceled": 0,
+      "class_success": {
+        "cheap": 1.0,
+        "expensive": 1.0
+      },
+      "cpu": 2.22259,
+      "goodput": 60.0,
+      "ipc_us": {
+        "p50": 95,
+        "p95": 134,
+        "p99": 165
+      },
+      "misses": 0.0,
+      "offered": 3600,
+      "outcomes": {
+        "on_time": 3600
+      },
+      "queue": {
+        "p50": 0,
+        "p95": 0,
+        "p99": 0
+      },
+      "rejection_reasons": {},
+      "rejection_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "rss": 26972,
+      "schedule": "679b0d117a502d79ff40ddd6597e144c3f1eaa448876b57481b9658b127a3a70",
+      "send_lag_us": {
+        "p50": 642,
+        "p95": 1081,
+        "p99": 1133
+      },
+      "success": 1.0,
+      "success_us": {
+        "p50": 100577,
+        "p95": 102251,
+        "p99": 102478
+      },
+      "timeouts": 0.0,
+      "wait_error_us": {
+        "p50": 7,
+        "p95": 14,
+        "p99": 50
+      },
+      "waste": 0.0
+    }
+  },
+  {
+    "cell": {
+      "budget": 250,
+      "burst": 0,
+      "cap": 128,
+      "margin": 0,
+      "mode": "wait",
+      "policy": "C",
+      "prior": 60478,
+      "rate": 60,
+      "scale": 100,
+      "scenario": "load50",
+      "seconds": 60,
+      "seed": 101,
+      "units": 0,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": 0,
+      "canceled": 0,
+      "class_success": {
+        "cheap": 1.0,
+        "expensive": 1.0
+      },
+      "cpu": 2.391177,
+      "goodput": 60.0,
+      "ipc_us": {
+        "p50": 104,
+        "p95": 148,
+        "p99": 177
+      },
+      "misses": 0.0,
+      "offered": 3600,
+      "outcomes": {
+        "on_time": 3600
+      },
+      "queue": {
+        "p50": 0,
+        "p95": 0,
+        "p99": 0
+      },
+      "rejection_reasons": {},
+      "rejection_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "rss": 28300,
+      "schedule": "679b0d117a502d79ff40ddd6597e144c3f1eaa448876b57481b9658b127a3a70",
+      "send_lag_us": {
+        "p50": 653,
+        "p95": 1097,
+        "p99": 1149
+      },
+      "success": 1.0,
+      "success_us": {
+        "p50": 100640,
+        "p95": 102308,
+        "p99": 102568
+      },
+      "timeouts": 0.0,
+      "wait_error_us": {
+        "p50": 8,
+        "p95": 15,
+        "p99": 51
+      },
+      "waste": 0.0
+    }
+  },
+  {
+    "cell": {
+      "budget": 250,
+      "burst": 0,
+      "cap": 8,
+      "margin": 0,
+      "mode": "wait",
+      "policy": "B",
+      "prior": 60478,
+      "rate": 60,
+      "scale": 100,
+      "scenario": "load50",
+      "seconds": 60,
+      "seed": 101,
+      "units": 0,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": 0,
+      "canceled": 0,
+      "class_success": {
+        "cheap": 1.0,
+        "expensive": 1.0
+      },
+      "cpu": 1.9663199999999998,
+      "goodput": 60.0,
+      "ipc_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "misses": 0.0,
+      "offered": 3600,
+      "outcomes": {
+        "on_time": 3600
+      },
+      "queue": {
+        "p50": 0,
+        "p95": 0,
+        "p99": 0
+      },
+      "rejection_reasons": {},
+      "rejection_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "rss": 28672,
+      "schedule": "679b0d117a502d79ff40ddd6597e144c3f1eaa448876b57481b9658b127a3a70",
+      "send_lag_us": {
+        "p50": 674,
+        "p95": 1092,
+        "p99": 1143
+      },
+      "success": 1.0,
+      "success_us": {
+        "p50": 100582,
+        "p95": 102161,
+        "p99": 102393
+      },
+      "timeouts": 0.0,
+      "wait_error_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "waste": 0.0
+    }
+  },
+  {
+    "cell": {
+      "budget": 250,
+      "burst": 0,
+      "cap": 8,
+      "margin": 0,
+      "mode": "wait",
+      "policy": "D",
+      "prior": 60478,
+      "rate": 97,
+      "scale": 100,
+      "scenario": "load80",
+      "seconds": 60,
+      "seed": 101,
+      "units": 0,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": 0.03195876288659794,
+      "canceled": 0,
+      "class_success": {
+        "cheap": 1.0,
+        "expensive": 1.0
+      },
+      "cpu": 3.437815,
+      "goodput": 97.0,
+      "ipc_us": {
+        "p50": 86,
+        "p95": 126,
+        "p99": 150
+      },
+      "misses": 0.0,
+      "offered": 5820,
+      "outcomes": {
+        "on_time": 5820
+      },
+      "queue": {
+        "p50": 0,
+        "p95": 1,
+        "p99": 2
+      },
+      "rejection_reasons": {},
+      "rejection_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "rss": 28672,
+      "schedule": "1ee80d1a5c0a65ae7bb421723f5d9fc0c3ca7bfff982cfd99b48fb8631dec58f",
+      "send_lag_us": {
+        "p50": 619,
+        "p95": 1068,
+        "p99": 1123
+      },
+      "success": 1.0,
+      "success_us": {
+        "p50": 100722,
+        "p95": 102369,
+        "p99": 110057
+      },
+      "timeouts": 0.0,
+      "wait_error_us": {
+        "p50": 6,
+        "p95": 12,
+        "p99": 30
+      },
+      "waste": 0.0
+    }
+  },
+  {
+    "cell": {
+      "budget": 250,
+      "burst": 0,
+      "cap": 8,
+      "margin": 0,
+      "mode": "wait",
+      "policy": "B",
+      "prior": 60478,
+      "rate": 97,
+      "scale": 100,
+      "scenario": "load80",
+      "seconds": 60,
+      "seed": 101,
+      "units": 0,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": 0.034020618556701035,
+      "canceled": 0,
+      "class_success": {
+        "cheap": 1.0,
+        "expensive": 1.0
+      },
+      "cpu": 2.7627420000000003,
+      "goodput": 97.0,
+      "ipc_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "misses": 0.0,
+      "offered": 5820,
+      "outcomes": {
+        "on_time": 5820
+      },
+      "queue": {
+        "p50": 0,
+        "p95": 1,
+        "p99": 2
+      },
+      "rejection_reasons": {},
+      "rejection_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "rss": 33956,
+      "schedule": "1ee80d1a5c0a65ae7bb421723f5d9fc0c3ca7bfff982cfd99b48fb8631dec58f",
+      "send_lag_us": {
+        "p50": 632,
+        "p95": 1066,
+        "p99": 1121
+      },
+      "success": 1.0,
+      "success_us": {
+        "p50": 100631,
+        "p95": 102280,
+        "p99": 109778
+      },
+      "timeouts": 0.0,
+      "wait_error_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "waste": 0.0
+    }
+  },
+  {
+    "cell": {
+      "budget": 250,
+      "burst": 0,
+      "cap": 128,
+      "margin": 0,
+      "mode": "wait",
+      "policy": "A",
+      "prior": 60478,
+      "rate": 97,
+      "scale": 100,
+      "scenario": "load80",
+      "seconds": 60,
+      "seed": 101,
+      "units": 0,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": 0.03814432989690721,
+      "canceled": 0,
+      "class_success": {
+        "cheap": 1.0,
+        "expensive": 1.0
+      },
+      "cpu": 2.952133,
+      "goodput": 97.0,
+      "ipc_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "misses": 0.0,
+      "offered": 5820,
+      "outcomes": {
+        "on_time": 5820
+      },
+      "queue": {
+        "p50": 0,
+        "p95": 1,
+        "p99": 2
+      },
+      "rejection_reasons": {},
+      "rejection_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "rss": 33956,
+      "schedule": "1ee80d1a5c0a65ae7bb421723f5d9fc0c3ca7bfff982cfd99b48fb8631dec58f",
+      "send_lag_us": {
+        "p50": 631,
+        "p95": 1082,
+        "p99": 1136
+      },
+      "success": 1.0,
+      "success_us": {
+        "p50": 100630,
+        "p95": 102347,
+        "p99": 109941
+      },
+      "timeouts": 0.0,
+      "wait_error_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "waste": 0.0
+    }
+  },
+  {
+    "cell": {
+      "budget": 250,
+      "burst": 0,
+      "cap": 128,
+      "margin": 0,
+      "mode": "wait",
+      "policy": "C",
+      "prior": 60478,
+      "rate": 97,
+      "scale": 100,
+      "scenario": "load80",
+      "seconds": 60,
+      "seed": 101,
+      "units": 0,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": 0.0268041237113402,
+      "canceled": 0,
+      "class_success": {
+        "cheap": 1.0,
+        "expensive": 1.0
+      },
+      "cpu": 3.598646,
+      "goodput": 97.0,
+      "ipc_us": {
+        "p50": 91,
+        "p95": 133,
+        "p99": 160
+      },
+      "misses": 0.0,
+      "offered": 5820,
+      "outcomes": {
+        "on_time": 5820
+      },
+      "queue": {
+        "p50": 0,
+        "p95": 1,
+        "p99": 2
+      },
+      "rejection_reasons": {},
+      "rejection_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "rss": 33956,
+      "schedule": "1ee80d1a5c0a65ae7bb421723f5d9fc0c3ca7bfff982cfd99b48fb8631dec58f",
+      "send_lag_us": {
+        "p50": 616,
+        "p95": 1067,
+        "p99": 1121
+      },
+      "success": 1.0,
+      "success_us": {
+        "p50": 100732,
+        "p95": 102383,
+        "p99": 110033
+      },
+      "timeouts": 0.0,
+      "wait_error_us": {
+        "p50": 7,
+        "p95": 12,
+        "p99": 24
+      },
+      "waste": 0.0
+    }
+  },
+  {
+    "cell": {
+      "budget": 250,
+      "burst": 0,
+      "cap": 8,
+      "margin": 0,
+      "mode": "wait",
+      "policy": "D",
+      "prior": 60478,
+      "rate": 115,
+      "scale": 100,
+      "scenario": "load95",
+      "seconds": 60,
+      "seed": 101,
+      "units": 0,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": 0.13478260869565217,
+      "canceled": 0,
+      "class_success": {
+        "cheap": 0.9997045790251108,
+        "expensive": 0.9991465149359886
+      },
+      "cpu": 3.9435320000000003,
+      "goodput": 114.93333333333334,
+      "ipc_us": {
+        "p50": 74,
+        "p95": 110,
+        "p99": 129
+      },
+      "misses": 0.0,
+      "offered": 6900,
+      "outcomes": {
+        "on_time": 6896,
+        "rejected": 4
+      },
+      "queue": {
+        "p50": 0,
+        "p95": 4,
+        "p99": 6
+      },
+      "rejection_reasons": {
+        "FULL": 4
+      },
+      "rejection_us": {
+        "p50": 663,
+        "p95": 1046,
+        "p99": 1046
+      },
+      "rss": 34216,
+      "schedule": "2b674601d546b4bb0986ca44313d7f67ec58f2476f5874cee9b4a57698a5158f",
+      "send_lag_us": {
+        "p50": 606,
+        "p95": 1073,
+        "p99": 1118
+      },
+      "success": 0.9994202898550725,
+      "success_us": {
+        "p50": 100756,
+        "p95": 123846,
+        "p99": 140195
+      },
+      "timeouts": 0.0,
+      "wait_error_us": {
+        "p50": 4,
+        "p95": 10,
+        "p99": 15
+      },
+      "waste": 0.0
+    }
+  },
+  {
+    "cell": {
+      "budget": 250,
+      "burst": 0,
+      "cap": 128,
+      "margin": 0,
+      "mode": "wait",
+      "policy": "C",
+      "prior": 60478,
+      "rate": 115,
+      "scale": 100,
+      "scenario": "load95",
+      "seconds": 60,
+      "seed": 101,
+      "units": 0,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": 0.2617391304347826,
+      "canceled": 0,
+      "class_success": {
+        "cheap": 1.0,
+        "expensive": 1.0
+      },
+      "cpu": 3.7420259999999996,
+      "goodput": 115.0,
+      "ipc_us": {
+        "p50": 72,
+        "p95": 106,
+        "p99": 128
+      },
+      "misses": 0.0,
+      "offered": 6900,
+      "outcomes": {
+        "on_time": 6900
+      },
+      "queue": {
+        "p50": 0,
+        "p95": 4,
+        "p99": 6
+      },
+      "rejection_reasons": {},
+      "rejection_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "rss": 37292,
+      "schedule": "2b674601d546b4bb0986ca44313d7f67ec58f2476f5874cee9b4a57698a5158f",
+      "send_lag_us": {
+        "p50": 594,
+        "p95": 1073,
+        "p99": 1113
+      },
+      "success": 1.0,
+      "success_us": {
+        "p50": 100700,
+        "p95": 123993,
+        "p99": 141377
+      },
+      "timeouts": 0.0,
+      "wait_error_us": {
+        "p50": 4,
+        "p95": 9,
+        "p99": 15
+      },
+      "waste": 0.0
+    }
+  },
+  {
+    "cell": {
+      "budget": 250,
+      "burst": 0,
+      "cap": 8,
+      "margin": 0,
+      "mode": "wait",
+      "policy": "B",
+      "prior": 60478,
+      "rate": 115,
+      "scale": 100,
+      "scenario": "load95",
+      "seconds": 60,
+      "seed": 101,
+      "units": 0,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": 0.13391304347826083,
+      "canceled": 0,
+      "class_success": {
+        "cheap": 0.9997045790251108,
+        "expensive": 0.9991465149359886
+      },
+      "cpu": 3.098256,
+      "goodput": 114.93333333333334,
+      "ipc_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "misses": 0.0,
+      "offered": 6900,
+      "outcomes": {
+        "on_time": 6896,
+        "rejected": 4
+      },
+      "queue": {
+        "p50": 0,
+        "p95": 4,
+        "p99": 6
+      },
+      "rejection_reasons": {
+        "FULL": 4
+      },
+      "rejection_us": {
+        "p50": 1320,
+        "p95": 1519,
+        "p99": 1519
+      },
+      "rss": 37292,
+      "schedule": "2b674601d546b4bb0986ca44313d7f67ec58f2476f5874cee9b4a57698a5158f",
+      "send_lag_us": {
+        "p50": 615,
+        "p95": 1078,
+        "p99": 1116
+      },
+      "success": 0.9994202898550725,
+      "success_us": {
+        "p50": 100652,
+        "p95": 123741,
+        "p99": 140747
+      },
+      "timeouts": 0.0,
+      "wait_error_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "waste": 0.0
+    }
+  },
+  {
+    "cell": {
+      "budget": 250,
+      "burst": 0,
+      "cap": 128,
+      "margin": 0,
+      "mode": "wait",
+      "policy": "A",
+      "prior": 60478,
+      "rate": 115,
+      "scale": 100,
+      "scenario": "load95",
+      "seconds": 60,
+      "seed": 101,
+      "units": 0,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": 0.2669565217391304,
+      "canceled": 0,
+      "class_success": {
+        "cheap": 1.0,
+        "expensive": 1.0
+      },
+      "cpu": 3.009423,
+      "goodput": 115.0,
+      "ipc_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "misses": 0.0,
+      "offered": 6900,
+      "outcomes": {
+        "on_time": 6900
+      },
+      "queue": {
+        "p50": 0,
+        "p95": 4,
+        "p99": 6
+      },
+      "rejection_reasons": {},
+      "rejection_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "rss": 37292,
+      "schedule": "2b674601d546b4bb0986ca44313d7f67ec58f2476f5874cee9b4a57698a5158f",
+      "send_lag_us": {
+        "p50": 620,
+        "p95": 1073,
+        "p99": 1116
+      },
+      "success": 1.0,
+      "success_us": {
+        "p50": 100663,
+        "p95": 123829,
+        "p99": 142012
+      },
+      "timeouts": 0.0,
+      "wait_error_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "waste": 0.0
+    }
+  },
+  {
+    "cell": {
+      "budget": 250,
+      "burst": 0,
+      "cap": 8,
+      "margin": 0,
+      "mode": "wait",
+      "policy": "D",
+      "prior": 60478,
+      "rate": 151,
+      "scale": 100,
+      "scenario": "load125",
+      "seconds": 60,
+      "seed": 101,
+      "units": 0,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": -0.35165562913907245,
+      "canceled": 0,
+      "class_success": {
+        "cheap": 0.8643878462913316,
+        "expensive": 0.8675828970331588
+      },
+      "cpu": 4.3405819999999995,
+      "goodput": 130.76666666666668,
+      "ipc_us": {
+        "p50": 73,
+        "p95": 107,
+        "p99": 128
+      },
+      "misses": 0.0,
+      "offered": 9060,
+      "outcomes": {
+        "on_time": 7846,
+        "rejected": 1214
+      },
+      "queue": {
+        "p50": 7,
+        "p95": 8,
+        "p99": 8
+      },
+      "rejection_reasons": {
+        "FULL": 1214
+      },
+      "rejection_us": {
+        "p50": 965,
+        "p95": 1410,
+        "p99": 1494
+      },
+      "rss": 37292,
+      "schedule": "9d5e0a44eb59bbdb1fdab07055e186ec5a6b0038f6024f2afd651bbc0c8b686e",
+      "send_lag_us": {
+        "p50": 598,
+        "p95": 1054,
+        "p99": 1100
+      },
+      "success": 0.8660044150110375,
+      "success_us": {
+        "p50": 110012,
+        "p95": 173344,
+        "p99": 186407
+      },
+      "timeouts": 0.0,
+      "wait_error_us": {
+        "p50": -37877,
+        "p95": -20796,
+        "p99": 2
+      },
+      "waste": 0.0
+    }
+  },
+  {
+    "cell": {
+      "budget": 250,
+      "burst": 0,
+      "cap": 128,
+      "margin": 0,
+      "mode": "wait",
+      "policy": "C",
+      "prior": 60478,
+      "rate": 151,
+      "scale": 100,
+      "scenario": "load125",
+      "seconds": 60,
+      "seed": 101,
+      "units": 0,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": -0.7364238410596027,
+      "canceled": 0,
+      "class_success": {
+        "cheap": 1.0,
+        "expensive": 0.8416230366492147
+      },
+      "cpu": 4.307884,
+      "goodput": 138.9,
+      "ipc_us": {
+        "p50": 71,
+        "p95": 106,
+        "p99": 128
+      },
+      "misses": 0.0,
+      "offered": 9060,
+      "outcomes": {
+        "on_time": 8334,
+        "rejected": 726
+      },
+      "queue": {
+        "p50": 14,
+        "p95": 17,
+        "p99": 18
+      },
+      "rejection_reasons": {
+        "LATE": 726
+      },
+      "rejection_us": {
+        "p50": 849,
+        "p95": 1364,
+        "p99": 1474
+      },
+      "rss": 44176,
+      "schedule": "9d5e0a44eb59bbdb1fdab07055e186ec5a6b0038f6024f2afd651bbc0c8b686e",
+      "send_lag_us": {
+        "p50": 584,
+        "p95": 1051,
+        "p99": 1100
+      },
+      "success": 0.9198675496688742,
+      "success_us": {
+        "p50": 137199,
+        "p95": 213856,
+        "p99": 220998
+      },
+      "timeouts": 0.0,
+      "wait_error_us": {
+        "p50": -37423,
+        "p95": -21235,
+        "p99": -15864
+      },
+      "waste": 0.0
+    }
+  },
+  {
+    "cell": {
+      "budget": 250,
+      "burst": 0,
+      "cap": 128,
+      "margin": 0,
+      "mode": "wait",
+      "policy": "A",
+      "prior": 60478,
+      "rate": 151,
+      "scale": 100,
+      "scenario": "load125",
+      "seconds": 60,
+      "seed": 101,
+      "units": 0,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": -0.7543046357615886,
+      "canceled": 3675,
+      "class_success": {
+        "cheap": 1.0,
+        "expensive": 0.1974258289703316
+      },
+      "cpu": 4.130465,
+      "goodput": 89.68333333333334,
+      "ipc_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "misses": 0.0,
+      "offered": 9060,
+      "outcomes": {
+        "canceled": 308,
+        "late": 4,
+        "on_time": 5381,
+        "timeout": 3367
+      },
+      "queue": {
+        "p50": 25,
+        "p95": 29,
+        "p99": 29
+      },
+      "rejection_reasons": {},
+      "rejection_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "rss": 45932,
+      "schedule": "9d5e0a44eb59bbdb1fdab07055e186ec5a6b0038f6024f2afd651bbc0c8b686e",
+      "send_lag_us": {
+        "p50": 570,
+        "p95": 1054,
+        "p99": 1100
+      },
+      "success": 0.5939293598233996,
+      "success_us": {
+        "p50": 191647,
+        "p95": 245199,
+        "p99": 248147
+      },
+      "timeouts": 0.3716335540838852,
+      "wait_error_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "waste": 0.6189544461853329
+    }
+  },
+  {
+    "cell": {
+      "budget": 250,
+      "burst": 0,
+      "cap": 8,
+      "margin": 0,
+      "mode": "wait",
+      "policy": "B",
+      "prior": 60478,
+      "rate": 151,
+      "scale": 100,
+      "scenario": "load125",
+      "seconds": 60,
+      "seed": 101,
+      "units": 0,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": -0.47615894039735096,
+      "canceled": 0,
+      "class_success": {
+        "cheap": 0.8681858802502234,
+        "expensive": 0.8664921465968587
+      },
+      "cpu": 3.679886,
+      "goodput": 130.96666666666667,
+      "ipc_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "misses": 0.0,
+      "offered": 9060,
+      "outcomes": {
+        "on_time": 7858,
+        "rejected": 1202
+      },
+      "queue": {
+        "p50": 7,
+        "p95": 8,
+        "p99": 8
+      },
+      "rejection_reasons": {
+        "FULL": 1202
+      },
+      "rejection_us": {
+        "p50": 869,
+        "p95": 1355,
+        "p99": 1413
+      },
+      "rss": 45932,
+      "schedule": "9d5e0a44eb59bbdb1fdab07055e186ec5a6b0038f6024f2afd651bbc0c8b686e",
+      "send_lag_us": {
+        "p50": 596,
+        "p95": 1059,
+        "p99": 1107
+      },
+      "success": 0.8673289183222959,
+      "success_us": {
+        "p50": 108347,
+        "p95": 172817,
+        "p99": 185803
+      },
+      "timeouts": 0.0,
+      "wait_error_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "waste": 0.0
+    }
+  },
+  {
+    "cell": {
+      "budget": 250,
+      "burst": 0,
+      "cap": 8,
+      "margin": 0,
+      "mode": "wait",
+      "policy": "B",
+      "prior": 60478,
+      "rate": 242,
+      "scale": 100,
+      "scenario": "load200",
+      "seconds": 60,
+      "seed": 101,
+      "units": 0,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": 0.080578512396694,
+      "canceled": 0,
+      "class_success": {
+        "cheap": 0.5420599666851749,
+        "expensive": 0.5430563149261892
+      },
+      "cpu": 4.364323,
+      "goodput": 131.3,
+      "ipc_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "misses": 0.0,
+      "offered": 14520,
+      "outcomes": {
+        "on_time": 7878,
+        "rejected": 6642
+      },
+      "queue": {
+        "p50": 8,
+        "p95": 8,
+        "p99": 8
+      },
+      "rejection_reasons": {
+        "FULL": 6642
+      },
+      "rejection_us": {
+        "p50": 781,
+        "p95": 1271,
+        "p99": 1343
+      },
+      "rss": 45932,
+      "schedule": "34deb720f7ca4a0d1ed8b3fe397f89a71d4ce7645ff79489de356e8bf6b98556",
+      "send_lag_us": {
+        "p50": 571,
+        "p95": 1052,
+        "p99": 1095
+      },
+      "success": 0.5425619834710744,
+      "success_us": {
+        "p50": 122226,
+        "p95": 184866,
+        "p99": 194439
+      },
+      "timeouts": 0.0,
+      "wait_error_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "waste": 0.0
+    }
+  },
+  {
+    "cell": {
+      "budget": 250,
+      "burst": 0,
+      "cap": 128,
+      "margin": 0,
+      "mode": "wait",
+      "policy": "C",
+      "prior": 60478,
+      "rate": 242,
+      "scale": 100,
+      "scenario": "load200",
+      "seconds": 60,
+      "seed": 101,
+      "units": 0,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": 0.13719008264462929,
+      "canceled": 0,
+      "class_success": {
+        "cheap": 1.0,
+        "expensive": 0.45147621651175507
+      },
+      "cpu": 5.676412,
+      "goodput": 175.11666666666667,
+      "ipc_us": {
+        "p50": 59,
+        "p95": 92,
+        "p99": 112
+      },
+      "misses": 0.0,
+      "offered": 14520,
+      "outcomes": {
+        "on_time": 10507,
+        "rejected": 4013
+      },
+      "queue": {
+        "p50": 20,
+        "p95": 24,
+        "p99": 26
+      },
+      "rejection_reasons": {
+        "LATE": 4013
+      },
+      "rejection_us": {
+        "p50": 841,
+        "p95": 1332,
+        "p99": 1414
+      },
+      "rss": 49164,
+      "schedule": "34deb720f7ca4a0d1ed8b3fe397f89a71d4ce7645ff79489de356e8bf6b98556",
+      "send_lag_us": {
+        "p50": 560,
+        "p95": 1050,
+        "p99": 1093
+      },
+      "success": 0.7236225895316805,
+      "success_us": {
+        "p50": 139828,
+        "p95": 220993,
+        "p99": 225626
+      },
+      "timeouts": 0.0,
+      "wait_error_us": {
+        "p50": -34308,
+        "p95": -22174,
+        "p99": -17175
+      },
+      "waste": 0.0
+    }
+  },
+  {
+    "cell": {
+      "budget": 250,
+      "burst": 0,
+      "cap": 8,
+      "margin": 0,
+      "mode": "wait",
+      "policy": "D",
+      "prior": 60478,
+      "rate": 242,
+      "scale": 100,
+      "scenario": "load200",
+      "seconds": 60,
+      "seed": 101,
+      "units": 0,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": -0.08471074380165255,
+      "canceled": 0,
+      "class_success": {
+        "cheap": 0.5377568017767906,
+        "expensive": 0.5442864953526517
+      },
+      "cpu": 5.565306,
+      "goodput": 130.93333333333334,
+      "ipc_us": {
+        "p50": 62,
+        "p95": 97,
+        "p99": 117
+      },
+      "misses": 0.0,
+      "offered": 14520,
+      "outcomes": {
+        "on_time": 7856,
+        "rejected": 6664
+      },
+      "queue": {
+        "p50": 8,
+        "p95": 8,
+        "p99": 8
+      },
+      "rejection_reasons": {
+        "FULL": 6664
+      },
+      "rejection_us": {
+        "p50": 849,
+        "p95": 1347,
+        "p99": 1427
+      },
+      "rss": 58144,
+      "schedule": "34deb720f7ca4a0d1ed8b3fe397f89a71d4ce7645ff79489de356e8bf6b98556",
+      "send_lag_us": {
+        "p50": 566,
+        "p95": 1052,
+        "p99": 1094
+      },
+      "success": 0.5410468319559228,
+      "success_us": {
+        "p50": 124660,
+        "p95": 185024,
+        "p99": 194844
+      },
+      "timeouts": 0.0,
+      "wait_error_us": {
+        "p50": -38112,
+        "p95": -21925,
+        "p99": -16136
+      },
+      "waste": 0.0
+    }
+  },
+  {
+    "cell": {
+      "budget": 250,
+      "burst": 0,
+      "cap": 128,
+      "margin": 0,
+      "mode": "wait",
+      "policy": "A",
+      "prior": 60478,
+      "rate": 242,
+      "scale": 100,
+      "scenario": "load200",
+      "seconds": 60,
+      "seed": 101,
+      "units": 0,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": -0.11694214876033016,
+      "canceled": 7316,
+      "class_success": {
+        "cheap": 1.0,
+        "expensive": 0.0
+      },
+      "cpu": 5.609572,
+      "goodput": 120.06666666666666,
+      "ipc_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "misses": 0.0,
+      "offered": 14520,
+      "outcomes": {
+        "canceled": 707,
+        "on_time": 7204,
+        "timeout": 6609
+      },
+      "queue": {
+        "p50": 50,
+        "p95": 52,
+        "p99": 53
+      },
+      "rejection_reasons": {},
+      "rejection_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "rss": 58144,
+      "schedule": "34deb720f7ca4a0d1ed8b3fe397f89a71d4ce7645ff79489de356e8bf6b98556",
+      "send_lag_us": {
+        "p50": 557,
+        "p95": 1049,
+        "p99": 1092
+      },
+      "success": 0.49614325068870524,
+      "success_us": {
+        "p50": 225723,
+        "p95": 234191,
+        "p99": 238177
+      },
+      "timeouts": 0.45516528925619837,
+      "wait_error_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "waste": 0.6931060265531603
+    }
+  },
+  {
+    "cell": {
+      "budget": 250,
+      "burst": 242,
+      "cap": 8,
+      "margin": 0,
+      "mode": "wait",
+      "policy": "B",
+      "prior": 60478,
+      "rate": 60,
+      "scale": 100,
+      "scenario": "burst",
+      "seconds": 60,
+      "seed": 101,
+      "units": 0,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": 0.07628524046434494,
+      "canceled": 0,
+      "censored": false,
+      "class_success": {
+        "cheap": 0.6850859881590076,
+        "expensive": 0.7002437043054427
+      },
+      "cpu": 2.5382689999999997,
+      "depth": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "goodput": 83.6,
+      "ipc_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "misses": 0.0,
+      "offered": 7240,
+      "outcomes": {
+        "on_time": 5016,
+        "rejected": 2224
+      },
+      "queue": {
+        "p50": 8,
+        "p95": 8,
+        "p99": 8
+      },
+      "recovery_s": 3,
+      "rejection_reasons": {
+        "FULL": 2224
+      },
+      "rejection_us": {
+        "p50": 792,
+        "p95": 1277,
+        "p99": 1346
+      },
+      "rss": 58144,
+      "schedule": "1bc3708d8b2374dd5ce25c1a269f5da5aab2ad35f5395354bdfc4ed863183d53",
+      "send_lag_us": {
+        "p50": 606,
+        "p95": 1069,
+        "p99": 1113
+      },
+      "success": 0.6928176795580111,
+      "success_us": {
+        "p50": 101004,
+        "p95": 177072,
+        "p99": 191260
+      },
+      "timeouts": 0.0,
+      "wait_error_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "waste": 0.0,
+      "wins": [
+        55,
+        61,
+        59,
+        62,
+        60,
+        60,
+        59,
+        61,
+        59,
+        62,
+        58,
+        60,
+        61,
+        59,
+        59,
+        60,
+        61,
+        60,
+        61,
+        61,
+        123,
+        121,
+        134,
+        132,
+        140,
+        127,
+        139,
+        142,
+        131,
+        133,
+        127,
+        129,
+        127,
+        134,
+        128,
+        135,
+        132,
+        117,
+        119,
+        133,
+        72,
+        60,
+        61,
+        58,
+        59,
+        61,
+        60,
+        60,
+        59,
+        62,
+        60,
+        61,
+        56,
+        63,
+        61,
+        60,
+        57,
+        64,
+        58,
+        61
+      ]
+    }
+  },
+  {
+    "cell": {
+      "budget": 250,
+      "burst": 242,
+      "cap": 128,
+      "margin": 0,
+      "mode": "wait",
+      "policy": "C",
+      "prior": 60478,
+      "rate": 60,
+      "scale": 100,
+      "scenario": "burst",
+      "seconds": 60,
+      "seed": 101,
+      "units": 0,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": 0.21475953565505804,
+      "canceled": 0,
+      "censored": false,
+      "class_success": {
+        "cheap": 1.0,
+        "expensive": 0.6395884105063634
+      },
+      "cpu": 3.269507,
+      "depth": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        19.0,
+        21.0,
+        21.0,
+        20.0,
+        20.0,
+        20.0,
+        21.0,
+        21.0,
+        20.0,
+        20.0,
+        20.0,
+        20.0,
+        20.0,
+        20.0,
+        20.0,
+        21.0,
+        21.0,
+        18.0,
+        20.0,
+        21.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "goodput": 98.48333333333333,
+      "ipc_us": {
+        "p50": 73,
+        "p95": 120,
+        "p99": 152
+      },
+      "misses": 0.0,
+      "offered": 7240,
+      "outcomes": {
+        "on_time": 5909,
+        "rejected": 1331
+      },
+      "queue": {
+        "p50": 19,
+        "p95": 23,
+        "p99": 25
+      },
+      "recovery_s": 3,
+      "rejection_reasons": {
+        "LATE": 1331
+      },
+      "rejection_us": {
+        "p50": 827,
+        "p95": 1342,
+        "p99": 1425
+      },
+      "rss": 58144,
+      "schedule": "1bc3708d8b2374dd5ce25c1a269f5da5aab2ad35f5395354bdfc4ed863183d53",
+      "send_lag_us": {
+        "p50": 595,
+        "p95": 1064,
+        "p99": 1108
+      },
+      "success": 0.8161602209944752,
+      "success_us": {
+        "p50": 130767,
+        "p95": 218737,
+        "p99": 224329
+      },
+      "timeouts": 0.0,
+      "wait_error_us": {
+        "p50": -27024,
+        "p95": 10,
+        "p99": 21
+      },
+      "waste": 0.0,
+      "wins": [
+        55,
+        61,
+        59,
+        62,
+        60,
+        60,
+        59,
+        61,
+        59,
+        62,
+        58,
+        60,
+        61,
+        59,
+        59,
+        60,
+        61,
+        60,
+        61,
+        61,
+        161,
+        177,
+        180,
+        172,
+        172,
+        175,
+        177,
+        181,
+        174,
+        174,
+        172,
+        175,
+        174,
+        171,
+        175,
+        183,
+        174,
+        166,
+        176,
+        172,
+        87,
+        60,
+        61,
+        58,
+        59,
+        61,
+        60,
+        60,
+        59,
+        62,
+        60,
+        61,
+        56,
+        63,
+        61,
+        60,
+        57,
+        64,
+        58,
+        61
+      ]
+    }
+  },
+  {
+    "cell": {
+      "budget": 250,
+      "burst": 242,
+      "cap": 128,
+      "margin": 0,
+      "mode": "wait",
+      "policy": "A",
+      "prior": 60478,
+      "rate": 60,
+      "scale": 100,
+      "scenario": "burst",
+      "seconds": 60,
+      "seed": 101,
+      "units": 0,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": 0.593698175787728,
+      "canceled": 2419,
+      "censored": false,
+      "class_success": {
+        "cheap": 1.0,
+        "expensive": 0.34497698348226374
+      },
+      "cpu": 2.971054,
+      "depth": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        48.0,
+        50.0,
+        50.0,
+        50.0,
+        50.0,
+        50.0,
+        50.0,
+        49.0,
+        51.0,
+        50.0,
+        51.0,
+        50.0,
+        50.0,
+        50.0,
+        50.0,
+        50.0,
+        50.0,
+        51.0,
+        51.0,
+        50.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "goodput": 80.35,
+      "ipc_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "misses": 0.0,
+      "offered": 7240,
+      "outcomes": {
+        "canceled": 227,
+        "on_time": 4821,
+        "timeout": 2192
+      },
+      "queue": {
+        "p50": 49,
+        "p95": 52,
+        "p99": 53
+      },
+      "recovery_s": 3,
+      "rejection_reasons": {},
+      "rejection_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "rss": 58144,
+      "schedule": "1bc3708d8b2374dd5ce25c1a269f5da5aab2ad35f5395354bdfc4ed863183d53",
+      "send_lag_us": {
+        "p50": 596,
+        "p95": 1062,
+        "p99": 1114
+      },
+      "success": 0.6658839779005525,
+      "success_us": {
+        "p50": 102775,
+        "p95": 233776,
+        "p99": 237824
+      },
+      "timeouts": 0.3027624309392265,
+      "wait_error_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "waste": 0.3539558956299432,
+      "wins": [
+        55,
+        61,
+        59,
+        62,
+        60,
+        60,
+        59,
+        61,
+        59,
+        62,
+        58,
+        60,
+        61,
+        59,
+        59,
+        60,
+        61,
+        60,
+        61,
+        61,
+        122,
+        122,
+        126,
+        116,
+        117,
+        118,
+        123,
+        133,
+        114,
+        124,
+        110,
+        128,
+        110,
+        118,
+        120,
+        129,
+        124,
+        109,
+        113,
+        118,
+        86,
+        60,
+        61,
+        58,
+        59,
+        61,
+        60,
+        60,
+        59,
+        62,
+        60,
+        61,
+        56,
+        63,
+        61,
+        60,
+        57,
+        64,
+        58,
+        61
+      ]
+    }
+  },
+  {
+    "cell": {
+      "budget": 250,
+      "burst": 242,
+      "cap": 8,
+      "margin": 0,
+      "mode": "wait",
+      "policy": "D",
+      "prior": 60478,
+      "rate": 60,
+      "scale": 100,
+      "scenario": "burst",
+      "seconds": 60,
+      "seed": 101,
+      "units": 0,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": 0.0538971807628524,
+      "canceled": 0,
+      "censored": false,
+      "class_success": {
+        "cheap": 0.6839582745982521,
+        "expensive": 0.7002437043054427
+      },
+      "cpu": 3.487475,
+      "depth": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "goodput": 83.53333333333333,
+      "ipc_us": {
+        "p50": 85,
+        "p95": 129,
+        "p99": 157
+      },
+      "misses": 0.0,
+      "offered": 7240,
+      "outcomes": {
+        "on_time": 5012,
+        "rejected": 2228
+      },
+      "queue": {
+        "p50": 8,
+        "p95": 8,
+        "p99": 8
+      },
+      "recovery_s": 3,
+      "rejection_reasons": {
+        "FULL": 2228
+      },
+      "rejection_us": {
+        "p50": 923,
+        "p95": 1427,
+        "p99": 1538
+      },
+      "rss": 58144,
+      "schedule": "1bc3708d8b2374dd5ce25c1a269f5da5aab2ad35f5395354bdfc4ed863183d53",
+      "send_lag_us": {
+        "p50": 604,
+        "p95": 1071,
+        "p99": 1125
+      },
+      "success": 0.6922651933701658,
+      "success_us": {
+        "p50": 101069,
+        "p95": 175844,
+        "p99": 192804
+      },
+      "timeouts": 0.0,
+      "wait_error_us": {
+        "p50": -20784,
+        "p95": 12,
+        "p99": 29
+      },
+      "waste": 0.0,
+      "wins": [
+        55,
+        61,
+        59,
+        62,
+        60,
+        60,
+        59,
+        61,
+        59,
+        62,
+        58,
+        60,
+        61,
+        59,
+        59,
+        60,
+        61,
+        60,
+        61,
+        61,
+        124,
+        134,
+        133,
+        132,
+        131,
+        125,
+        143,
+        135,
+        129,
+        131,
+        129,
+        117,
+        131,
+        127,
+        126,
+        138,
+        134,
+        128,
+        122,
+        131,
+        71,
+        60,
+        61,
+        58,
+        59,
+        61,
+        60,
+        60,
+        59,
+        62,
+        60,
+        61,
+        56,
+        63,
+        61,
+        60,
+        57,
+        64,
+        58,
+        61
+      ]
+    }
+  },
+  {
+    "cell": {
+      "budget": 250,
+      "burst": 0,
+      "cap": 8,
+      "margin": 0,
+      "mode": "wait",
+      "policy": "D",
+      "prior": 60478,
+      "rate": 97,
+      "scale": 100,
+      "scenario": "slowdown",
+      "seconds": 60,
+      "seed": 101,
+      "units": 0,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": 0.0288659793814433,
+      "canceled": 740,
+      "class_success": {
+        "cheap": 0.9205137105171816,
+        "expensive": 0.6702960190541001
+      },
+      "cpu": 3.524515,
+      "goodput": 77.03333333333333,
+      "ipc_us": {
+        "p50": 86,
+        "p95": 125,
+        "p99": 147
+      },
+      "misses": 0.0,
+      "offered": 5820,
+      "outcomes": {
+        "canceled": 210,
+        "on_time": 4622,
+        "rejected": 458,
+        "timeout": 530
+      },
+      "queue": {
+        "p50": 0,
+        "p95": 8,
+        "p99": 8
+      },
+      "rejection_reasons": {
+        "FULL": 458
+      },
+      "rejection_us": {
+        "p50": 1084,
+        "p95": 1579,
+        "p99": 1688
+      },
+      "rss": 58144,
+      "schedule": "1ee80d1a5c0a65ae7bb421723f5d9fc0c3ca7bfff982cfd99b48fb8631dec58f",
+      "send_lag_us": {
+        "p50": 615,
+        "p95": 1067,
+        "p99": 1124
+      },
+      "success": 0.7941580756013745,
+      "success_us": {
+        "p50": 101299,
+        "p95": 166792,
+        "p99": 198393
+      },
+      "timeouts": 0.09106529209621993,
+      "wait_error_us": {
+        "p50": 6,
+        "p95": 17980,
+        "p99": 38629
+      },
+      "waste": 0.29075374544445237
+    }
+  },
+  {
+    "cell": {
+      "budget": 250,
+      "burst": 0,
+      "cap": 128,
+      "margin": 0,
+      "mode": "wait",
+      "policy": "A",
+      "prior": 60478,
+      "rate": 97,
+      "scale": 100,
+      "scenario": "slowdown",
+      "seconds": 60,
+      "seed": 101,
+      "units": 0,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": 0.027835051546391758,
+      "canceled": 969,
+      "class_success": {
+        "cheap": 1.0,
+        "expensive": 0.6702960190541001
+      },
+      "cpu": 2.851531,
+      "goodput": 80.85,
+      "ipc_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "misses": 0.0,
+      "offered": 5820,
+      "outcomes": {
+        "canceled": 167,
+        "on_time": 4851,
+        "timeout": 802
+      },
+      "queue": {
+        "p50": 0,
+        "p95": 16,
+        "p99": 17
+      },
+      "rejection_reasons": {},
+      "rejection_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "rss": 58144,
+      "schedule": "1ee80d1a5c0a65ae7bb421723f5d9fc0c3ca7bfff982cfd99b48fb8631dec58f",
+      "send_lag_us": {
+        "p50": 621,
+        "p95": 1067,
+        "p99": 1122
+      },
+      "success": 0.8335051546391753,
+      "success_us": {
+        "p50": 101306,
+        "p95": 217089,
+        "p99": 227503
+      },
+      "timeouts": 0.13780068728522338,
+      "wait_error_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "waste": 0.2568946800517972
+    }
+  },
+  {
+    "cell": {
+      "budget": 250,
+      "burst": 0,
+      "cap": 128,
+      "margin": 0,
+      "mode": "wait",
+      "policy": "C",
+      "prior": 60478,
+      "rate": 97,
+      "scale": 100,
+      "scenario": "slowdown",
+      "seconds": 60,
+      "seed": 101,
+      "units": 0,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": 0.031958762886597936,
+      "canceled": 816,
+      "class_success": {
+        "cheap": 1.0,
+        "expensive": 0.6699557672677782
+      },
+      "cpu": 3.545237,
+      "goodput": 80.83333333333333,
+      "ipc_us": {
+        "p50": 86,
+        "p95": 124,
+        "p99": 151
+      },
+      "misses": 0.0,
+      "offered": 5820,
+      "outcomes": {
+        "canceled": 175,
+        "on_time": 4850,
+        "rejected": 154,
+        "timeout": 641
+      },
+      "queue": {
+        "p50": 0,
+        "p95": 13,
+        "p99": 14
+      },
+      "rejection_reasons": {
+        "LATE": 154
+      },
+      "rejection_us": {
+        "p50": 1001,
+        "p95": 1585,
+        "p99": 1737
+      },
+      "rss": 58144,
+      "schedule": "1ee80d1a5c0a65ae7bb421723f5d9fc0c3ca7bfff982cfd99b48fb8631dec58f",
+      "send_lag_us": {
+        "p50": 610,
+        "p95": 1067,
+        "p99": 1122
+      },
+      "success": 0.8333333333333334,
+      "success_us": {
+        "p50": 101419,
+        "p95": 196987,
+        "p99": 207924
+      },
+      "timeouts": 0.11013745704467354,
+      "wait_error_us": {
+        "p50": 5,
+        "p95": 13,
+        "p99": 6360
+      },
+      "waste": 0.256624013088263
+    }
+  },
+  {
+    "cell": {
+      "budget": 250,
+      "burst": 0,
+      "cap": 8,
+      "margin": 0,
+      "mode": "wait",
+      "policy": "B",
+      "prior": 60478,
+      "rate": 97,
+      "scale": 100,
+      "scenario": "slowdown",
+      "seconds": 60,
+      "seed": 101,
+      "units": 0,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": 0.03608247422680413,
+      "canceled": 741,
+      "class_success": {
+        "cheap": 0.9205137105171816,
+        "expensive": 0.6699557672677782
+      },
+      "cpu": 2.73785,
+      "goodput": 77.01666666666667,
+      "ipc_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "misses": 0.0,
+      "offered": 5820,
+      "outcomes": {
+        "canceled": 188,
+        "on_time": 4621,
+        "rejected": 458,
+        "timeout": 553
+      },
+      "queue": {
+        "p50": 0,
+        "p95": 8,
+        "p99": 8
+      },
+      "rejection_reasons": {
+        "FULL": 458
+      },
+      "rejection_us": {
+        "p50": 949,
+        "p95": 1454,
+        "p99": 1538
+      },
+      "rss": 58144,
+      "schedule": "1ee80d1a5c0a65ae7bb421723f5d9fc0c3ca7bfff982cfd99b48fb8631dec58f",
+      "send_lag_us": {
+        "p50": 626,
+        "p95": 1065,
+        "p99": 1116
+      },
+      "success": 0.7939862542955326,
+      "success_us": {
+        "p50": 101206,
+        "p95": 167164,
+        "p99": 198299
+      },
+      "timeouts": 0.09501718213058419,
+      "wait_error_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "waste": 0.29074710576262996
+    }
+  },
+  {
+    "cell": {
+      "budget": 250,
+      "burst": 0,
+      "cap": 128,
+      "margin": 0,
+      "mode": "wait",
+      "policy": "A",
+      "prior": 60478,
+      "rate": 151,
+      "scale": 100,
+      "scenario": "mixed",
+      "seconds": 60,
+      "seed": 101,
+      "units": 0,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": 0.10066225165562914,
+      "canceled": 0,
+      "class_success": {
+        "cheap": 1.0,
+        "expensive": 1.0
+      },
+      "cpu": 3.666894,
+      "goodput": 151.0,
+      "ipc_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "misses": 0.0,
+      "offered": 9060,
+      "outcomes": {
+        "on_time": 9060
+      },
+      "queue": {
+        "p50": 0,
+        "p95": 1,
+        "p99": 3
+      },
+      "rejection_reasons": {},
+      "rejection_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "rss": 58144,
+      "schedule": "093b69047bd67c0bd1ece2c526e0342c4972598d3d27d72706e381a12e235a9e",
+      "send_lag_us": {
+        "p50": 542,
+        "p95": 1060,
+        "p99": 1121
+      },
+      "success": 1.0,
+      "success_us": {
+        "p50": 21670,
+        "p95": 101661,
+        "p99": 102485
+      },
+      "timeouts": 0.0,
+      "wait_error_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "waste": 0.0
+    }
+  },
+  {
+    "cell": {
+      "budget": 250,
+      "burst": 0,
+      "cap": 8,
+      "margin": 0,
+      "mode": "wait",
+      "policy": "B",
+      "prior": 60478,
+      "rate": 151,
+      "scale": 100,
+      "scenario": "mixed",
+      "seconds": 60,
+      "seed": 101,
+      "units": 0,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": 0.09867549668874172,
+      "canceled": 0,
+      "class_success": {
+        "cheap": 1.0,
+        "expensive": 1.0
+      },
+      "cpu": 3.543276,
+      "goodput": 151.0,
+      "ipc_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "misses": 0.0,
+      "offered": 9060,
+      "outcomes": {
+        "on_time": 9060
+      },
+      "queue": {
+        "p50": 0,
+        "p95": 1,
+        "p99": 3
+      },
+      "rejection_reasons": {},
+      "rejection_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "rss": 58144,
+      "schedule": "093b69047bd67c0bd1ece2c526e0342c4972598d3d27d72706e381a12e235a9e",
+      "send_lag_us": {
+        "p50": 529,
+        "p95": 1056,
+        "p99": 1117
+      },
+      "success": 1.0,
+      "success_us": {
+        "p50": 21617,
+        "p95": 101674,
+        "p99": 102470
+      },
+      "timeouts": 0.0,
+      "wait_error_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "waste": 0.0
+    }
+  },
+  {
+    "cell": {
+      "budget": 250,
+      "burst": 0,
+      "cap": 128,
+      "margin": 0,
+      "mode": "wait",
+      "policy": "C",
+      "prior": 60478,
+      "rate": 151,
+      "scale": 100,
+      "scenario": "mixed",
+      "seconds": 60,
+      "seed": 101,
+      "units": 0,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": 0.09735099337748343,
+      "canceled": 0,
+      "class_success": {
+        "cheap": 1.0,
+        "expensive": 1.0
+      },
+      "cpu": 4.364521,
+      "goodput": 151.0,
+      "ipc_us": {
+        "p50": 74,
+        "p95": 112,
+        "p99": 137
+      },
+      "misses": 0.0,
+      "offered": 9060,
+      "outcomes": {
+        "on_time": 9060
+      },
+      "queue": {
+        "p50": 0,
+        "p95": 1,
+        "p99": 3
+      },
+      "rejection_reasons": {},
+      "rejection_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "rss": 58144,
+      "schedule": "093b69047bd67c0bd1ece2c526e0342c4972598d3d27d72706e381a12e235a9e",
+      "send_lag_us": {
+        "p50": 594,
+        "p95": 1049,
+        "p99": 1116
+      },
+      "success": 1.0,
+      "success_us": {
+        "p50": 21809,
+        "p95": 101749,
+        "p99": 102544
+      },
+      "timeouts": 0.0,
+      "wait_error_us": {
+        "p50": 6,
+        "p95": 13,
+        "p99": 47
+      },
+      "waste": 0.0
+    }
+  },
+  {
+    "cell": {
+      "budget": 250,
+      "burst": 0,
+      "cap": 8,
+      "margin": 0,
+      "mode": "wait",
+      "policy": "D",
+      "prior": 60478,
+      "rate": 151,
+      "scale": 100,
+      "scenario": "mixed",
+      "seconds": 60,
+      "seed": 101,
+      "units": 0,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": 0.09403973509933775,
+      "canceled": 0,
+      "class_success": {
+        "cheap": 1.0,
+        "expensive": 1.0
+      },
+      "cpu": 4.257375,
+      "goodput": 151.0,
+      "ipc_us": {
+        "p50": 69,
+        "p95": 108,
+        "p99": 133
+      },
+      "misses": 0.0,
+      "offered": 9060,
+      "outcomes": {
+        "on_time": 9060
+      },
+      "queue": {
+        "p50": 0,
+        "p95": 1,
+        "p99": 3
+      },
+      "rejection_reasons": {},
+      "rejection_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "rss": 58144,
+      "schedule": "093b69047bd67c0bd1ece2c526e0342c4972598d3d27d72706e381a12e235a9e",
+      "send_lag_us": {
+        "p50": 581,
+        "p95": 1044,
+        "p99": 1108
+      },
+      "success": 1.0,
+      "success_us": {
+        "p50": 21781,
+        "p95": 101746,
+        "p99": 102551
+      },
+      "timeouts": 0.0,
+      "wait_error_us": {
+        "p50": 5,
+        "p95": 11,
+        "p99": 42
+      },
+      "waste": 0.0
+    }
+  },
+  {
+    "cell": {
+      "budget": 100,
+      "burst": 0,
+      "cap": 8,
+      "margin": 0,
+      "mode": "wait",
+      "policy": "D",
+      "prior": 60478,
+      "rate": 151,
+      "scale": 100,
+      "scenario": "deadline100",
+      "seconds": 60,
+      "seed": 101,
+      "units": 0,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": 0.009271523178807861,
+      "canceled": 4584,
+      "class_success": {
+        "cheap": 1.0,
+        "expensive": 0.0
+      },
+      "cpu": 4.567247,
+      "goodput": 74.6,
+      "ipc_us": {
+        "p50": 69,
+        "p95": 103,
+        "p99": 126
+      },
+      "misses": 0.0,
+      "offered": 9060,
+      "outcomes": {
+        "canceled": 153,
+        "on_time": 4476,
+        "timeout": 4431
+      },
+      "queue": {
+        "p50": 3,
+        "p95": 6,
+        "p99": 7
+      },
+      "rejection_reasons": {},
+      "rejection_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "rss": 58144,
+      "schedule": "9d5e0a44eb59bbdb1fdab07055e186ec5a6b0038f6024f2afd651bbc0c8b686e",
+      "send_lag_us": {
+        "p50": 586,
+        "p95": 1066,
+        "p99": 1117
+      },
+      "success": 0.49403973509933774,
+      "success_us": {
+        "p50": 37404,
+        "p95": 61235,
+        "p99": 67390
+      },
+      "timeouts": 0.4890728476821192,
+      "wait_error_us": {
+        "p50": -11097,
+        "p95": 3059,
+        "p99": 9567
+      },
+      "waste": 0.8050064726152256
+    }
+  },
+  {
+    "cell": {
+      "budget": 100,
+      "burst": 0,
+      "cap": 128,
+      "margin": 0,
+      "mode": "wait",
+      "policy": "A",
+      "prior": 60478,
+      "rate": 151,
+      "scale": 100,
+      "scenario": "deadline100",
+      "seconds": 60,
+      "seed": 101,
+      "units": 0,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": 0.03907284768211916,
+      "canceled": 4584,
+      "class_success": {
+        "cheap": 1.0,
+        "expensive": 0.0
+      },
+      "cpu": 3.864291,
+      "goodput": 74.6,
+      "ipc_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "misses": 0.0,
+      "offered": 9060,
+      "outcomes": {
+        "canceled": 72,
+        "on_time": 4476,
+        "timeout": 4512
+      },
+      "queue": {
+        "p50": 3,
+        "p95": 6,
+        "p99": 7
+      },
+      "rejection_reasons": {},
+      "rejection_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "rss": 58144,
+      "schedule": "9d5e0a44eb59bbdb1fdab07055e186ec5a6b0038f6024f2afd651bbc0c8b686e",
+      "send_lag_us": {
+        "p50": 577,
+        "p95": 1065,
+        "p99": 1117
+      },
+      "success": 0.49403973509933774,
+      "success_us": {
+        "p50": 37199,
+        "p95": 61207,
+        "p99": 67426
+      },
+      "timeouts": 0.49801324503311256,
+      "wait_error_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "waste": 0.8053689789717364
+    }
+  },
+  {
+    "cell": {
+      "budget": 100,
+      "burst": 0,
+      "cap": 128,
+      "margin": 0,
+      "mode": "wait",
+      "policy": "C",
+      "prior": 60478,
+      "rate": 151,
+      "scale": 100,
+      "scenario": "deadline100",
+      "seconds": 60,
+      "seed": 101,
+      "units": 0,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": 0.04304635761589415,
+      "canceled": 4359,
+      "class_success": {
+        "cheap": 1.0,
+        "expensive": 0.0
+      },
+      "cpu": 4.855309999999999,
+      "goodput": 74.6,
+      "ipc_us": {
+        "p50": 75,
+        "p95": 114,
+        "p99": 139
+      },
+      "misses": 0.0,
+      "offered": 9060,
+      "outcomes": {
+        "canceled": 162,
+        "on_time": 4476,
+        "rejected": 225,
+        "timeout": 4197
+      },
+      "queue": {
+        "p50": 2,
+        "p95": 5,
+        "p99": 6
+      },
+      "rejection_reasons": {
+        "LATE": 225
+      },
+      "rejection_us": {
+        "p50": 1013,
+        "p95": 1494,
+        "p99": 1601
+      },
+      "rss": 58144,
+      "schedule": "9d5e0a44eb59bbdb1fdab07055e186ec5a6b0038f6024f2afd651bbc0c8b686e",
+      "send_lag_us": {
+        "p50": 597,
+        "p95": 1072,
+        "p99": 1124
+      },
+      "success": 0.49403973509933774,
+      "success_us": {
+        "p50": 35237,
+        "p95": 55273,
+        "p99": 62003
+      },
+      "timeouts": 0.4632450331125828,
+      "wait_error_us": {
+        "p50": -9481,
+        "p95": 3733,
+        "p99": 9671
+      },
+      "waste": 0.8036687143708786
+    }
+  },
+  {
+    "cell": {
+      "budget": 100,
+      "burst": 0,
+      "cap": 8,
+      "margin": 0,
+      "mode": "wait",
+      "policy": "B",
+      "prior": 60478,
+      "rate": 151,
+      "scale": 100,
+      "scenario": "deadline100",
+      "seconds": 60,
+      "seed": 101,
+      "units": 0,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": 0.014569536423841178,
+      "canceled": 4584,
+      "class_success": {
+        "cheap": 1.0,
+        "expensive": 0.0
+      },
+      "cpu": 4.098535,
+      "goodput": 74.6,
+      "ipc_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "misses": 0.0,
+      "offered": 9060,
+      "outcomes": {
+        "canceled": 68,
+        "on_time": 4476,
+        "timeout": 4516
+      },
+      "queue": {
+        "p50": 3,
+        "p95": 6,
+        "p99": 7
+      },
+      "rejection_reasons": {},
+      "rejection_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "rss": 58144,
+      "schedule": "9d5e0a44eb59bbdb1fdab07055e186ec5a6b0038f6024f2afd651bbc0c8b686e",
+      "send_lag_us": {
+        "p50": 584,
+        "p95": 1067,
+        "p99": 1130
+      },
+      "success": 0.49403973509933774,
+      "success_us": {
+        "p50": 37263,
+        "p95": 61278,
+        "p99": 67366
+      },
+      "timeouts": 0.49845474613686536,
+      "wait_error_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "waste": 0.8049373269330271
+    }
+  },
+  {
+    "cell": {
+      "budget": 500,
+      "burst": 0,
+      "cap": 8,
+      "margin": 0,
+      "mode": "wait",
+      "policy": "B",
+      "prior": 60478,
+      "rate": 151,
+      "scale": 100,
+      "scenario": "deadline500",
+      "seconds": 60,
+      "seed": 101,
+      "units": 0,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": -0.4556291390728484,
+      "canceled": 0,
+      "class_success": {
+        "cheap": 0.8614834673815907,
+        "expensive": 0.8678010471204188
+      },
+      "cpu": 3.6284520000000002,
+      "goodput": 130.56666666666666,
+      "ipc_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "misses": 0.0,
+      "offered": 9060,
+      "outcomes": {
+        "on_time": 7834,
+        "rejected": 1226
+      },
+      "queue": {
+        "p50": 7,
+        "p95": 8,
+        "p99": 8
+      },
+      "rejection_reasons": {
+        "FULL": 1226
+      },
+      "rejection_us": {
+        "p50": 864,
+        "p95": 1324,
+        "p99": 1399
+      },
+      "rss": 58144,
+      "schedule": "9d5e0a44eb59bbdb1fdab07055e186ec5a6b0038f6024f2afd651bbc0c8b686e",
+      "send_lag_us": {
+        "p50": 594,
+        "p95": 1061,
+        "p99": 1107
+      },
+      "success": 0.8646799116997792,
+      "success_us": {
+        "p50": 109206,
+        "p95": 174349,
+        "p99": 187114
+      },
+      "timeouts": 0.0,
+      "wait_error_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "waste": 0.0
+    }
+  },
+  {
+    "cell": {
+      "budget": 500,
+      "burst": 0,
+      "cap": 128,
+      "margin": 0,
+      "mode": "wait",
+      "policy": "C",
+      "prior": 60478,
+      "rate": 151,
+      "scale": 100,
+      "scenario": "deadline500",
+      "seconds": 60,
+      "seed": 101,
+      "units": 0,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": -0.6205298013245013,
+      "canceled": 0,
+      "class_success": {
+        "cheap": 1.0,
+        "expensive": 0.8414048865619547
+      },
+      "cpu": 4.622013,
+      "goodput": 138.88333333333333,
+      "ipc_us": {
+        "p50": 74,
+        "p95": 109,
+        "p99": 128
+      },
+      "misses": 0.0,
+      "offered": 9060,
+      "outcomes": {
+        "on_time": 8333,
+        "rejected": 727
+      },
+      "queue": {
+        "p50": 49,
+        "p95": 53,
+        "p99": 55
+      },
+      "rejection_reasons": {
+        "LATE": 727
+      },
+      "rejection_us": {
+        "p50": 911,
+        "p95": 1397,
+        "p99": 1470
+      },
+      "rss": 58144,
+      "schedule": "9d5e0a44eb59bbdb1fdab07055e186ec5a6b0038f6024f2afd651bbc0c8b686e",
+      "send_lag_us": {
+        "p50": 591,
+        "p95": 1058,
+        "p99": 1104
+      },
+      "success": 0.919757174392936,
+      "success_us": {
+        "p50": 387091,
+        "p95": 463716,
+        "p99": 470881
+      },
+      "timeouts": 0.0,
+      "wait_error_us": {
+        "p50": -37441,
+        "p95": -21205,
+        "p99": -14856
+      },
+      "waste": 0.0
+    }
+  },
+  {
+    "cell": {
+      "budget": 500,
+      "burst": 0,
+      "cap": 128,
+      "margin": 0,
+      "mode": "wait",
+      "policy": "A",
+      "prior": 60478,
+      "rate": 151,
+      "scale": 100,
+      "scenario": "deadline500",
+      "seconds": 60,
+      "seed": 101,
+      "units": 0,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": -0.7847682119205288,
+      "canceled": 3683,
+      "class_success": {
+        "cheap": 1.0,
+        "expensive": 0.1950261780104712
+      },
+      "cpu": 4.126081,
+      "goodput": 89.5,
+      "ipc_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "misses": 0.0,
+      "offered": 9060,
+      "outcomes": {
+        "canceled": 115,
+        "late": 7,
+        "on_time": 5370,
+        "timeout": 3568
+      },
+      "queue": {
+        "p50": 63,
+        "p95": 67,
+        "p99": 67
+      },
+      "rejection_reasons": {},
+      "rejection_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "rss": 58144,
+      "schedule": "9d5e0a44eb59bbdb1fdab07055e186ec5a6b0038f6024f2afd651bbc0c8b686e",
+      "send_lag_us": {
+        "p50": 612,
+        "p95": 1048,
+        "p99": 1098
+      },
+      "success": 0.5927152317880795,
+      "success_us": {
+        "p50": 441724,
+        "p95": 495370,
+        "p99": 498336
+      },
+      "timeouts": 0.3938189845474614,
+      "wait_error_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "waste": 0.6206436370762219
+    }
+  },
+  {
+    "cell": {
+      "budget": 500,
+      "burst": 0,
+      "cap": 8,
+      "margin": 0,
+      "mode": "wait",
+      "policy": "D",
+      "prior": 60478,
+      "rate": 151,
+      "scale": 100,
+      "scenario": "deadline500",
+      "seconds": 60,
+      "seed": 101,
+      "units": 0,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": -0.5284768211920525,
+      "canceled": 0,
+      "class_success": {
+        "cheap": 0.8619302949061662,
+        "expensive": 0.8671465968586387
+      },
+      "cpu": 4.414463,
+      "goodput": 130.55,
+      "ipc_us": {
+        "p50": 71,
+        "p95": 104,
+        "p99": 123
+      },
+      "misses": 0.0,
+      "offered": 9060,
+      "outcomes": {
+        "on_time": 7833,
+        "rejected": 1227
+      },
+      "queue": {
+        "p50": 7,
+        "p95": 8,
+        "p99": 8
+      },
+      "rejection_reasons": {
+        "FULL": 1227
+      },
+      "rejection_us": {
+        "p50": 958,
+        "p95": 1433,
+        "p99": 1523
+      },
+      "rss": 58144,
+      "schedule": "9d5e0a44eb59bbdb1fdab07055e186ec5a6b0038f6024f2afd651bbc0c8b686e",
+      "send_lag_us": {
+        "p50": 593,
+        "p95": 1058,
+        "p99": 1101
+      },
+      "success": 0.864569536423841,
+      "success_us": {
+        "p50": 108884,
+        "p95": 174632,
+        "p99": 186233
+      },
+      "timeouts": 0.0,
+      "wait_error_us": {
+        "p50": -37861,
+        "p95": -20604,
+        "p99": 4
+      },
+      "waste": 0.0
+    }
+  },
+  {
+    "cell": {
+      "budget": 250,
+      "burst": 0,
+      "cap": 8,
+      "margin": 0,
+      "mode": "wait",
+      "policy": "B",
+      "prior": 60478,
+      "rate": 151,
+      "scale": 50,
+      "scenario": "half",
+      "seconds": 60,
+      "seed": 101,
+      "units": 0,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": -0.46953642384105976,
+      "canceled": 0,
+      "class_success": {
+        "cheap": 0.8708668453976764,
+        "expensive": 0.8658376963350786
+      },
+      "cpu": 3.666264,
+      "goodput": 131.11666666666667,
+      "ipc_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "misses": 0.0,
+      "offered": 9060,
+      "outcomes": {
+        "on_time": 7867,
+        "rejected": 1193
+      },
+      "queue": {
+        "p50": 7,
+        "p95": 8,
+        "p99": 8
+      },
+      "rejection_reasons": {
+        "FULL": 1193
+      },
+      "rejection_us": {
+        "p50": 855,
+        "p95": 1340,
+        "p99": 1413
+      },
+      "rss": 58144,
+      "schedule": "9d5e0a44eb59bbdb1fdab07055e186ec5a6b0038f6024f2afd651bbc0c8b686e",
+      "send_lag_us": {
+        "p50": 604,
+        "p95": 1062,
+        "p99": 1108
+      },
+      "success": 0.8683222958057395,
+      "success_us": {
+        "p50": 106515,
+        "p95": 173215,
+        "p99": 185662
+      },
+      "timeouts": 0.0,
+      "wait_error_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "waste": 0.0
+    }
+  },
+  {
+    "cell": {
+      "budget": 250,
+      "burst": 0,
+      "cap": 128,
+      "margin": 0,
+      "mode": "wait",
+      "policy": "C",
+      "prior": 60478,
+      "rate": 151,
+      "scale": 50,
+      "scenario": "half",
+      "seconds": 60,
+      "seed": 101,
+      "units": 0,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": -0.7410596026490062,
+      "canceled": 3682,
+      "class_success": {
+        "cheap": 1.0,
+        "expensive": 0.19589877835951133
+      },
+      "cpu": 5.259665,
+      "goodput": 89.56666666666666,
+      "ipc_us": {
+        "p50": 77,
+        "p95": 115,
+        "p99": 138
+      },
+      "misses": 0.0,
+      "offered": 9060,
+      "outcomes": {
+        "canceled": 371,
+        "late": 4,
+        "on_time": 5374,
+        "timeout": 3311
+      },
+      "queue": {
+        "p50": 25,
+        "p95": 29,
+        "p99": 29
+      },
+      "rejection_reasons": {},
+      "rejection_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "rss": 58144,
+      "schedule": "9d5e0a44eb59bbdb1fdab07055e186ec5a6b0038f6024f2afd651bbc0c8b686e",
+      "send_lag_us": {
+        "p50": 592,
+        "p95": 1060,
+        "p99": 1103
+      },
+      "success": 0.5931567328918322,
+      "success_us": {
+        "p50": 191757,
+        "p95": 245408,
+        "p99": 248091
+      },
+      "timeouts": 0.3654525386313466,
+      "wait_error_us": {
+        "p50": 47588,
+        "p95": 67173,
+        "p99": 74040
+      },
+      "waste": 0.6197892734203231
+    }
+  },
+  {
+    "cell": {
+      "budget": 250,
+      "burst": 0,
+      "cap": 128,
+      "margin": 0,
+      "mode": "wait",
+      "policy": "A",
+      "prior": 60478,
+      "rate": 151,
+      "scale": 50,
+      "scenario": "half",
+      "seconds": 60,
+      "seed": 101,
+      "units": 0,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": -0.7556291390728482,
+      "canceled": 3678,
+      "class_success": {
+        "cheap": 1.0,
+        "expensive": 0.19655322862129146
+      },
+      "cpu": 4.204104,
+      "goodput": 89.61666666666666,
+      "ipc_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "misses": 0.0,
+      "offered": 9060,
+      "outcomes": {
+        "canceled": 284,
+        "late": 5,
+        "on_time": 5377,
+        "timeout": 3394
+      },
+      "queue": {
+        "p50": 25,
+        "p95": 29,
+        "p99": 29
+      },
+      "rejection_reasons": {},
+      "rejection_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "rss": 58144,
+      "schedule": "9d5e0a44eb59bbdb1fdab07055e186ec5a6b0038f6024f2afd651bbc0c8b686e",
+      "send_lag_us": {
+        "p50": 573,
+        "p95": 1055,
+        "p99": 1104
+      },
+      "success": 0.5934878587196468,
+      "success_us": {
+        "p50": 191600,
+        "p95": 245309,
+        "p99": 248024
+      },
+      "timeouts": 0.37461368653421634,
+      "wait_error_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "waste": 0.6197692785962504
+    }
+  },
+  {
+    "cell": {
+      "budget": 250,
+      "burst": 0,
+      "cap": 8,
+      "margin": 0,
+      "mode": "wait",
+      "policy": "D",
+      "prior": 60478,
+      "rate": 151,
+      "scale": 50,
+      "scenario": "half",
+      "seconds": 60,
+      "seed": 101,
+      "units": 0,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": -0.47284768211920536,
+      "canceled": 0,
+      "class_success": {
+        "cheap": 0.8670688114387847,
+        "expensive": 0.8660558464223386
+      },
+      "cpu": 4.491631,
+      "goodput": 130.85,
+      "ipc_us": {
+        "p50": 74,
+        "p95": 109,
+        "p99": 132
+      },
+      "misses": 0.0,
+      "offered": 9060,
+      "outcomes": {
+        "on_time": 7851,
+        "rejected": 1209
+      },
+      "queue": {
+        "p50": 7,
+        "p95": 8,
+        "p99": 8
+      },
+      "rejection_reasons": {
+        "FULL": 1209
+      },
+      "rejection_us": {
+        "p50": 964,
+        "p95": 1440,
+        "p99": 1526
+      },
+      "rss": 58144,
+      "schedule": "9d5e0a44eb59bbdb1fdab07055e186ec5a6b0038f6024f2afd651bbc0c8b686e",
+      "send_lag_us": {
+        "p50": 588,
+        "p95": 1054,
+        "p99": 1103
+      },
+      "success": 0.8665562913907284,
+      "success_us": {
+        "p50": 106140,
+        "p95": 173135,
+        "p99": 186151
+      },
+      "timeouts": 0.0,
+      "wait_error_us": {
+        "p50": 3748,
+        "p95": 23495,
+        "p99": 30257
+      },
+      "waste": 0.0
+    }
+  },
+  {
+    "cell": {
+      "budget": 250,
+      "burst": 0,
+      "cap": 128,
+      "margin": 0,
+      "mode": "wait",
+      "policy": "C",
+      "prior": 60478,
+      "rate": 151,
+      "scale": 200,
+      "scenario": "double",
+      "seconds": 60,
+      "seed": 101,
+      "units": 0,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": -0.03642384105960267,
+      "canceled": 0,
+      "class_success": {
+        "cheap": 1.0,
+        "expensive": 0.712696335078534
+      },
+      "cpu": 4.465311,
+      "goodput": 129.05,
+      "ipc_us": {
+        "p50": 77,
+        "p95": 114,
+        "p99": 137
+      },
+      "misses": 0.0,
+      "offered": 9060,
+      "outcomes": {
+        "on_time": 7743,
+        "rejected": 1317
+      },
+      "queue": {
+        "p50": 0,
+        "p95": 2,
+        "p99": 3
+      },
+      "rejection_reasons": {
+        "LATE": 1317
+      },
+      "rejection_us": {
+        "p50": 961,
+        "p95": 1453,
+        "p99": 1532
+      },
+      "rss": 58144,
+      "schedule": "9d5e0a44eb59bbdb1fdab07055e186ec5a6b0038f6024f2afd651bbc0c8b686e",
+      "send_lag_us": {
+        "p50": 634,
+        "p95": 1067,
+        "p99": 1116
+      },
+      "success": 0.854635761589404,
+      "success_us": {
+        "p50": 28671,
+        "p95": 102203,
+        "p99": 103251
+      },
+      "timeouts": 0.0,
+      "wait_error_us": {
+        "p50": 6,
+        "p95": 11,
+        "p99": 27
+      },
+      "waste": 0.0
+    }
+  },
+  {
+    "cell": {
+      "budget": 250,
+      "burst": 0,
+      "cap": 8,
+      "margin": 0,
+      "mode": "wait",
+      "policy": "D",
+      "prior": 60478,
+      "rate": 151,
+      "scale": 200,
+      "scenario": "double",
+      "seconds": 60,
+      "seed": 101,
+      "units": 0,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": -0.5192052980132447,
+      "canceled": 0,
+      "class_success": {
+        "cheap": 0.8659517426273459,
+        "expensive": 0.8671465968586387
+      },
+      "cpu": 4.538489,
+      "goodput": 130.85,
+      "ipc_us": {
+        "p50": 75,
+        "p95": 110,
+        "p99": 131
+      },
+      "misses": 0.0,
+      "offered": 9060,
+      "outcomes": {
+        "on_time": 7851,
+        "rejected": 1209
+      },
+      "queue": {
+        "p50": 7,
+        "p95": 8,
+        "p99": 8
+      },
+      "rejection_reasons": {
+        "FULL": 1209
+      },
+      "rejection_us": {
+        "p50": 961,
+        "p95": 1441,
+        "p99": 1532
+      },
+      "rss": 58144,
+      "schedule": "9d5e0a44eb59bbdb1fdab07055e186ec5a6b0038f6024f2afd651bbc0c8b686e",
+      "send_lag_us": {
+        "p50": 591,
+        "p95": 1054,
+        "p99": 1102
+      },
+      "success": 0.8665562913907284,
+      "success_us": {
+        "p50": 107886,
+        "p95": 172925,
+        "p99": 184206
+      },
+      "timeouts": 0.0,
+      "wait_error_us": {
+        "p50": -122486,
+        "p95": -80864,
+        "p99": -46384
+      },
+      "waste": 0.0
+    }
+  },
+  {
+    "cell": {
+      "budget": 250,
+      "burst": 0,
+      "cap": 8,
+      "margin": 0,
+      "mode": "wait",
+      "policy": "B",
+      "prior": 60478,
+      "rate": 151,
+      "scale": 200,
+      "scenario": "double",
+      "seconds": 60,
+      "seed": 101,
+      "units": 0,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": -0.5019867549668877,
+      "canceled": 0,
+      "class_success": {
+        "cheap": 0.8701966041108132,
+        "expensive": 0.8658376963350786
+      },
+      "cpu": 3.667064,
+      "goodput": 131.06666666666666,
+      "ipc_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "misses": 0.0,
+      "offered": 9060,
+      "outcomes": {
+        "on_time": 7864,
+        "rejected": 1196
+      },
+      "queue": {
+        "p50": 7,
+        "p95": 8,
+        "p99": 8
+      },
+      "rejection_reasons": {
+        "FULL": 1196
+      },
+      "rejection_us": {
+        "p50": 850,
+        "p95": 1333,
+        "p99": 1421
+      },
+      "rss": 58144,
+      "schedule": "9d5e0a44eb59bbdb1fdab07055e186ec5a6b0038f6024f2afd651bbc0c8b686e",
+      "send_lag_us": {
+        "p50": 593,
+        "p95": 1055,
+        "p99": 1104
+      },
+      "success": 0.8679911699779249,
+      "success_us": {
+        "p50": 107662,
+        "p95": 172991,
+        "p99": 185901
+      },
+      "timeouts": 0.0,
+      "wait_error_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "waste": 0.0
+    }
+  },
+  {
+    "cell": {
+      "budget": 250,
+      "burst": 0,
+      "cap": 128,
+      "margin": 0,
+      "mode": "wait",
+      "policy": "A",
+      "prior": 60478,
+      "rate": 151,
+      "scale": 200,
+      "scenario": "double",
+      "seconds": 60,
+      "seed": 101,
+      "units": 0,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": -0.7364238410596045,
+      "canceled": 3675,
+      "class_success": {
+        "cheap": 1.0,
+        "expensive": 0.1974258289703316
+      },
+      "cpu": 4.06931,
+      "goodput": 89.68333333333334,
+      "ipc_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "misses": 0.0,
+      "offered": 9060,
+      "outcomes": {
+        "canceled": 284,
+        "late": 4,
+        "on_time": 5381,
+        "timeout": 3391
+      },
+      "queue": {
+        "p50": 25,
+        "p95": 29,
+        "p99": 29
+      },
+      "rejection_reasons": {},
+      "rejection_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "rss": 58144,
+      "schedule": "9d5e0a44eb59bbdb1fdab07055e186ec5a6b0038f6024f2afd651bbc0c8b686e",
+      "send_lag_us": {
+        "p50": 567,
+        "p95": 1051,
+        "p99": 1098
+      },
+      "success": 0.5939293598233996,
+      "success_us": {
+        "p50": 191638,
+        "p95": 245285,
+        "p99": 248018
+      },
+      "timeouts": 0.37428256070640176,
+      "wait_error_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "waste": 0.6192089601292463
+    }
+  },
+  {
+    "cell": {
+      "budget": 250,
+      "burst": 0,
+      "cap": 128,
+      "margin": 20146,
+      "mode": "cpu",
+      "policy": "A",
+      "prior": 69997,
+      "rate": 13,
+      "scale": 100,
+      "scenario": "smoke",
+      "seconds": 3,
+      "seed": 5,
+      "units": 1021,
+      "warmup": 1
+    },
+    "metrics": {
+      "backlog_delta": 0,
+      "canceled": 0,
+      "class_success": {
+        "cheap": 1.0,
+        "expensive": 1.0
+      },
+      "cpu": 3.0136610000000004,
+      "goodput": 13.0,
+      "ipc_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "misses": 0.0,
+      "offered": 39,
+      "outcomes": {
+        "on_time": 39
+      },
+      "queue": {
+        "p50": 0,
+        "p95": 0,
+        "p99": 0
+      },
+      "rejection_reasons": {},
+      "rejection_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "rss": 26748,
+      "schedule": "27c60278b942a851c4a8388b53686e538cfc5404f13408080e10ba73e016789f",
+      "send_lag_us": {
+        "p50": 558,
+        "p95": 1102,
+        "p99": 1113
+      },
+      "success": 1.0,
+      "success_us": {
+        "p50": 100361,
+        "p95": 101315,
+        "p99": 101466
+      },
+      "timeouts": 0.0,
+      "wait_error_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "waste": 0.0
+    }
+  },
+  {
+    "cell": {
+      "budget": 250,
+      "burst": 0,
+      "cap": 128,
+      "margin": 20146,
+      "mode": "cpu",
+      "policy": "B",
+      "prior": 69997,
+      "rate": 13,
+      "scale": 100,
+      "scenario": "smoke",
+      "seconds": 3,
+      "seed": 5,
+      "units": 1021,
+      "warmup": 1
+    },
+    "metrics": {
+      "backlog_delta": 0,
+      "canceled": 0,
+      "class_success": {
+        "cheap": 1.0,
+        "expensive": 1.0
+      },
+      "cpu": 3.012863,
+      "goodput": 13.0,
+      "ipc_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "misses": 0.0,
+      "offered": 39,
+      "outcomes": {
+        "on_time": 39
+      },
+      "queue": {
+        "p50": 0,
+        "p95": 0,
+        "p99": 0
+      },
+      "rejection_reasons": {},
+      "rejection_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "rss": 26748,
+      "schedule": "27c60278b942a851c4a8388b53686e538cfc5404f13408080e10ba73e016789f",
+      "send_lag_us": {
+        "p50": 579,
+        "p95": 1136,
+        "p99": 1157
+      },
+      "success": 1.0,
+      "success_us": {
+        "p50": 100015,
+        "p95": 101093,
+        "p99": 101164
+      },
+      "timeouts": 0.0,
+      "wait_error_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "waste": 0.0
+    }
+  },
+  {
+    "cell": {
+      "budget": 250,
+      "burst": 0,
+      "cap": 128,
+      "margin": 20146,
+      "mode": "cpu",
+      "policy": "D",
+      "prior": 69997,
+      "rate": 13,
+      "scale": 100,
+      "scenario": "smoke",
+      "seconds": 3,
+      "seed": 5,
+      "units": 1021,
+      "warmup": 1
+    },
+    "metrics": {
+      "backlog_delta": 0,
+      "canceled": 0,
+      "class_success": {
+        "cheap": 1.0,
+        "expensive": 1.0
+      },
+      "cpu": 3.0195860000000003,
+      "goodput": 13.0,
+      "ipc_us": {
+        "p50": 64,
+        "p95": 92,
+        "p99": 95
+      },
+      "misses": 0.0,
+      "offered": 39,
+      "outcomes": {
+        "on_time": 39
+      },
+      "queue": {
+        "p50": 0,
+        "p95": 0,
+        "p99": 0
+      },
+      "rejection_reasons": {},
+      "rejection_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "rss": 26748,
+      "schedule": "27c60278b942a851c4a8388b53686e538cfc5404f13408080e10ba73e016789f",
+      "send_lag_us": {
+        "p50": 558,
+        "p95": 1092,
+        "p99": 1116
+      },
+      "success": 1.0,
+      "success_us": {
+        "p50": 100246,
+        "p95": 101335,
+        "p99": 101462
+      },
+      "timeouts": 0.0,
+      "wait_error_us": {
+        "p50": 4,
+        "p95": 21,
+        "p99": 34
+      },
+      "waste": 0.0
+    }
+  },
+  {
+    "cell": {
+      "budget": 250,
+      "burst": 0,
+      "cap": 128,
+      "margin": 20146,
+      "mode": "cpu",
+      "policy": "C",
+      "prior": 69997,
+      "rate": 13,
+      "scale": 100,
+      "scenario": "smoke",
+      "seconds": 3,
+      "seed": 5,
+      "units": 1021,
+      "warmup": 1
+    },
+    "metrics": {
+      "backlog_delta": 0,
+      "canceled": 0,
+      "class_success": {
+        "cheap": 1.0,
+        "expensive": 1.0
+      },
+      "cpu": 3.0196870000000002,
+      "goodput": 13.0,
+      "ipc_us": {
+        "p50": 92,
+        "p95": 129,
+        "p99": 148
+      },
+      "misses": 0.0,
+      "offered": 39,
+      "outcomes": {
+        "on_time": 39
+      },
+      "queue": {
+        "p50": 0,
+        "p95": 0,
+        "p99": 0
+      },
+      "rejection_reasons": {},
+      "rejection_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "rss": 26748,
+      "schedule": "27c60278b942a851c4a8388b53686e538cfc5404f13408080e10ba73e016789f",
+      "send_lag_us": {
+        "p50": 700,
+        "p95": 1065,
+        "p99": 1103
+      },
+      "success": 1.0,
+      "success_us": {
+        "p50": 100168,
+        "p95": 101415,
+        "p99": 101534
+      },
+      "timeouts": 0.0,
+      "wait_error_us": {
+        "p50": 5,
+        "p95": 10,
+        "p99": 24
+      },
+      "waste": 0.0
+    }
+  },
+  {
+    "cell": {
+      "budget": 250,
+      "burst": 0,
+      "cap": 128,
+      "margin": 20146,
+      "mode": "cpu",
+      "policy": "C",
+      "prior": 69997,
+      "rate": 13,
+      "scale": 100,
+      "scenario": "load50",
+      "seconds": 60,
+      "seed": 101,
+      "units": 1021,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": 0,
+      "canceled": 0,
+      "class_success": {
+        "cheap": 1.0,
+        "expensive": 1.0
+      },
+      "cpu": 59.289378000000006,
+      "goodput": 13.0,
+      "ipc_us": {
+        "p50": 93,
+        "p95": 130,
+        "p99": 152
+      },
+      "misses": 0.0,
+      "offered": 780,
+      "outcomes": {
+        "on_time": 780
+      },
+      "queue": {
+        "p50": 0,
+        "p95": 0,
+        "p99": 0
+      },
+      "rejection_reasons": {},
+      "rejection_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "rss": 26748,
+      "schedule": "c6150ac86be30c2fd67abbf90c32f724d407c5f0097575cace8f9cba8f3fffe3",
+      "send_lag_us": {
+        "p50": 667,
+        "p95": 1081,
+        "p99": 1136
+      },
+      "success": 1.0,
+      "success_us": {
+        "p50": 21876,
+        "p95": 101474,
+        "p99": 101756
+      },
+      "timeouts": 0.0,
+      "wait_error_us": {
+        "p50": 6,
+        "p95": 17,
+        "p99": 31
+      },
+      "waste": 0.0
+    }
+  },
+  {
+    "cell": {
+      "budget": 250,
+      "burst": 0,
+      "cap": 128,
+      "margin": 20146,
+      "mode": "cpu",
+      "policy": "D",
+      "prior": 69997,
+      "rate": 13,
+      "scale": 100,
+      "scenario": "load50",
+      "seconds": 60,
+      "seed": 101,
+      "units": 1021,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": 0,
+      "canceled": 0,
+      "class_success": {
+        "cheap": 1.0,
+        "expensive": 1.0
+      },
+      "cpu": 59.35207,
+      "goodput": 13.0,
+      "ipc_us": {
+        "p50": 98,
+        "p95": 134,
+        "p99": 162
+      },
+      "misses": 0.0,
+      "offered": 780,
+      "outcomes": {
+        "on_time": 780
+      },
+      "queue": {
+        "p50": 0,
+        "p95": 0,
+        "p99": 0
+      },
+      "rejection_reasons": {},
+      "rejection_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "rss": 26748,
+      "schedule": "c6150ac86be30c2fd67abbf90c32f724d407c5f0097575cace8f9cba8f3fffe3",
+      "send_lag_us": {
+        "p50": 658,
+        "p95": 1090,
+        "p99": 1130
+      },
+      "success": 1.0,
+      "success_us": {
+        "p50": 22817,
+        "p95": 101533,
+        "p99": 105073
+      },
+      "timeouts": 0.0,
+      "wait_error_us": {
+        "p50": 5,
+        "p95": 14,
+        "p99": 27
+      },
+      "waste": 0.0
+    }
+  },
+  {
+    "cell": {
+      "budget": 250,
+      "burst": 0,
+      "cap": 128,
+      "margin": 20146,
+      "mode": "cpu",
+      "policy": "A",
+      "prior": 69997,
+      "rate": 13,
+      "scale": 100,
+      "scenario": "load50",
+      "seconds": 60,
+      "seed": 101,
+      "units": 1021,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": 0,
+      "canceled": 0,
+      "class_success": {
+        "cheap": 1.0,
+        "expensive": 1.0
+      },
+      "cpu": 59.198363,
+      "goodput": 13.0,
+      "ipc_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "misses": 0.0,
+      "offered": 780,
+      "outcomes": {
+        "on_time": 780
+      },
+      "queue": {
+        "p50": 0,
+        "p95": 0,
+        "p99": 0
+      },
+      "rejection_reasons": {},
+      "rejection_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "rss": 26748,
+      "schedule": "c6150ac86be30c2fd67abbf90c32f724d407c5f0097575cace8f9cba8f3fffe3",
+      "send_lag_us": {
+        "p50": 622,
+        "p95": 1084,
+        "p99": 1131
+      },
+      "success": 1.0,
+      "success_us": {
+        "p50": 22625,
+        "p95": 101276,
+        "p99": 102029
+      },
+      "timeouts": 0.0,
+      "wait_error_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "waste": 0.0
+    }
+  },
+  {
+    "cell": {
+      "budget": 250,
+      "burst": 0,
+      "cap": 128,
+      "margin": 20146,
+      "mode": "cpu",
+      "policy": "B",
+      "prior": 69997,
+      "rate": 13,
+      "scale": 100,
+      "scenario": "load50",
+      "seconds": 60,
+      "seed": 101,
+      "units": 1021,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": 0,
+      "canceled": 0,
+      "class_success": {
+        "cheap": 1.0,
+        "expensive": 1.0
+      },
+      "cpu": 59.190678000000005,
+      "goodput": 13.0,
+      "ipc_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "misses": 0.0,
+      "offered": 780,
+      "outcomes": {
+        "on_time": 780
+      },
+      "queue": {
+        "p50": 0,
+        "p95": 0,
+        "p99": 0
+      },
+      "rejection_reasons": {},
+      "rejection_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "rss": 26748,
+      "schedule": "c6150ac86be30c2fd67abbf90c32f724d407c5f0097575cace8f9cba8f3fffe3",
+      "send_lag_us": {
+        "p50": 644,
+        "p95": 1097,
+        "p99": 1134
+      },
+      "success": 1.0,
+      "success_us": {
+        "p50": 22685,
+        "p95": 101314,
+        "p99": 101750
+      },
+      "timeouts": 0.0,
+      "wait_error_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "waste": 0.0
+    }
+  },
+  {
+    "cell": {
+      "budget": 250,
+      "burst": 0,
+      "cap": 128,
+      "margin": 20146,
+      "mode": "cpu",
+      "policy": "B",
+      "prior": 69997,
+      "rate": 21,
+      "scale": 100,
+      "scenario": "load80",
+      "seconds": 60,
+      "seed": 101,
+      "units": 1021,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": 0,
+      "canceled": 0,
+      "class_success": {
+        "cheap": 1.0,
+        "expensive": 1.0
+      },
+      "cpu": 96.68686600000001,
+      "goodput": 21.0,
+      "ipc_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "misses": 0.0,
+      "offered": 1260,
+      "outcomes": {
+        "on_time": 1260
+      },
+      "queue": {
+        "p50": 0,
+        "p95": 0,
+        "p99": 0
+      },
+      "rejection_reasons": {},
+      "rejection_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "rss": 26748,
+      "schedule": "2917bfe3cf41293b26d34ecd41d11469320f7bf83c6e047f177ae4aa3d162a38",
+      "send_lag_us": {
+        "p50": 668,
+        "p95": 1093,
+        "p99": 1145
+      },
+      "success": 1.0,
+      "success_us": {
+        "p50": 100376,
+        "p95": 125647,
+        "p99": 134157
+      },
+      "timeouts": 0.0,
+      "wait_error_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "waste": 0.0
+    }
+  },
+  {
+    "cell": {
+      "budget": 250,
+      "burst": 0,
+      "cap": 128,
+      "margin": 20146,
+      "mode": "cpu",
+      "policy": "C",
+      "prior": 69997,
+      "rate": 21,
+      "scale": 100,
+      "scenario": "load80",
+      "seconds": 60,
+      "seed": 101,
+      "units": 1021,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": 0,
+      "canceled": 0,
+      "class_success": {
+        "cheap": 1.0,
+        "expensive": 1.0
+      },
+      "cpu": 96.72186599999999,
+      "goodput": 21.0,
+      "ipc_us": {
+        "p50": 96,
+        "p95": 4811,
+        "p99": 10068
+      },
+      "misses": 0.0,
+      "offered": 1260,
+      "outcomes": {
+        "on_time": 1260
+      },
+      "queue": {
+        "p50": 0,
+        "p95": 0,
+        "p99": 0
+      },
+      "rejection_reasons": {},
+      "rejection_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "rss": 26748,
+      "schedule": "2917bfe3cf41293b26d34ecd41d11469320f7bf83c6e047f177ae4aa3d162a38",
+      "send_lag_us": {
+        "p50": 645,
+        "p95": 1091,
+        "p99": 1142
+      },
+      "success": 1.0,
+      "success_us": {
+        "p50": 100363,
+        "p95": 107026,
+        "p99": 129420
+      },
+      "timeouts": 0.0,
+      "wait_error_us": {
+        "p50": 4,
+        "p95": 10,
+        "p99": 24
+      },
+      "waste": 0.0
+    }
+  },
+  {
+    "cell": {
+      "budget": 250,
+      "burst": 0,
+      "cap": 128,
+      "margin": 20146,
+      "mode": "cpu",
+      "policy": "D",
+      "prior": 69997,
+      "rate": 21,
+      "scale": 100,
+      "scenario": "load80",
+      "seconds": 60,
+      "seed": 101,
+      "units": 1021,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": 0,
+      "canceled": 0,
+      "class_success": {
+        "cheap": 1.0,
+        "expensive": 1.0
+      },
+      "cpu": 96.55864299999999,
+      "goodput": 21.0,
+      "ipc_us": {
+        "p50": 95,
+        "p95": 4530,
+        "p99": 9622
+      },
+      "misses": 0.0,
+      "offered": 1260,
+      "outcomes": {
+        "on_time": 1260
+      },
+      "queue": {
+        "p50": 0,
+        "p95": 0,
+        "p99": 0
+      },
+      "rejection_reasons": {},
+      "rejection_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "rss": 26748,
+      "schedule": "2917bfe3cf41293b26d34ecd41d11469320f7bf83c6e047f177ae4aa3d162a38",
+      "send_lag_us": {
+        "p50": 639,
+        "p95": 1093,
+        "p99": 1143
+      },
+      "success": 1.0,
+      "success_us": {
+        "p50": 100358,
+        "p95": 106509,
+        "p99": 120255
+      },
+      "timeouts": 0.0,
+      "wait_error_us": {
+        "p50": 4,
+        "p95": 11,
+        "p99": 22
+      },
+      "waste": 0.0
+    }
+  },
+  {
+    "cell": {
+      "budget": 250,
+      "burst": 0,
+      "cap": 128,
+      "margin": 20146,
+      "mode": "cpu",
+      "policy": "A",
+      "prior": 69997,
+      "rate": 21,
+      "scale": 100,
+      "scenario": "load80",
+      "seconds": 60,
+      "seed": 101,
+      "units": 1021,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": 0,
+      "canceled": 0,
+      "class_success": {
+        "cheap": 1.0,
+        "expensive": 1.0
+      },
+      "cpu": 96.431113,
+      "goodput": 21.0,
+      "ipc_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "misses": 0.0,
+      "offered": 1260,
+      "outcomes": {
+        "on_time": 1260
+      },
+      "queue": {
+        "p50": 0,
+        "p95": 0,
+        "p99": 0
+      },
+      "rejection_reasons": {},
+      "rejection_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "rss": 26748,
+      "schedule": "2917bfe3cf41293b26d34ecd41d11469320f7bf83c6e047f177ae4aa3d162a38",
+      "send_lag_us": {
+        "p50": 641,
+        "p95": 1085,
+        "p99": 1125
+      },
+      "success": 1.0,
+      "success_us": {
+        "p50": 100296,
+        "p95": 125350,
+        "p99": 131037
+      },
+      "timeouts": 0.0,
+      "wait_error_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "waste": 0.0
+    }
+  },
+  {
+    "cell": {
+      "budget": 250,
+      "burst": 0,
+      "cap": 128,
+      "margin": 20146,
+      "mode": "cpu",
+      "policy": "A",
+      "prior": 69997,
+      "rate": 25,
+      "scale": 100,
+      "scenario": "load95",
+      "seconds": 60,
+      "seed": 101,
+      "units": 1021,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": 0,
+      "canceled": 3,
+      "class_success": {
+        "cheap": 1.0,
+        "expensive": 0.9922879177377892
+      },
+      "cpu": 114.000359,
+      "goodput": 24.9,
+      "ipc_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "misses": 0.0,
+      "offered": 1500,
+      "outcomes": {
+        "on_time": 1494,
+        "timeout": 6
+      },
+      "queue": {
+        "p50": 0,
+        "p95": 0,
+        "p99": 0
+      },
+      "rejection_reasons": {},
+      "rejection_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "rss": 26748,
+      "schedule": "48e6dba30876e9d5862da5db88ce43858ed9cc316329ed0396a01c0bbceac6d4",
+      "send_lag_us": {
+        "p50": 618,
+        "p95": 1081,
+        "p99": 1124
+      },
+      "success": 0.996,
+      "success_us": {
+        "p50": 100214,
+        "p95": 165599,
+        "p99": 212078
+      },
+      "timeouts": 0.004,
+      "wait_error_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "waste": 0.014128763998728382
+    }
+  },
+  {
+    "cell": {
+      "budget": 250,
+      "burst": 0,
+      "cap": 128,
+      "margin": 20146,
+      "mode": "cpu",
+      "policy": "C",
+      "prior": 69997,
+      "rate": 25,
+      "scale": 100,
+      "scenario": "load95",
+      "seconds": 60,
+      "seed": 101,
+      "units": 1021,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": 0,
+      "canceled": 0,
+      "class_success": {
+        "cheap": 1.0,
+        "expensive": 0.993573264781491
+      },
+      "cpu": 114.242705,
+      "goodput": 24.916666666666668,
+      "ipc_us": {
+        "p50": 97,
+        "p95": 20176,
+        "p99": 29121
+      },
+      "misses": 0.0,
+      "offered": 1500,
+      "outcomes": {
+        "on_time": 1495,
+        "timeout": 5
+      },
+      "queue": {
+        "p50": 0,
+        "p95": 0,
+        "p99": 0
+      },
+      "rejection_reasons": {},
+      "rejection_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "rss": 26748,
+      "schedule": "48e6dba30876e9d5862da5db88ce43858ed9cc316329ed0396a01c0bbceac6d4",
+      "send_lag_us": {
+        "p50": 610,
+        "p95": 1067,
+        "p99": 1130
+      },
+      "success": 0.9966666666666667,
+      "success_us": {
+        "p50": 100279,
+        "p95": 143472,
+        "p99": 203236
+      },
+      "timeouts": 0.0033333333333333335,
+      "wait_error_us": {
+        "p50": 4,
+        "p95": 11,
+        "p99": 25
+      },
+      "waste": 0.010518820273158588
+    }
+  },
+  {
+    "cell": {
+      "budget": 250,
+      "burst": 0,
+      "cap": 128,
+      "margin": 20146,
+      "mode": "cpu",
+      "policy": "D",
+      "prior": 69997,
+      "rate": 25,
+      "scale": 100,
+      "scenario": "load95",
+      "seconds": 60,
+      "seed": 101,
+      "units": 1021,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": 0,
+      "canceled": 3,
+      "class_success": {
+        "cheap": 1.0,
+        "expensive": 0.9922879177377892
+      },
+      "cpu": 114.334511,
+      "goodput": 24.9,
+      "ipc_us": {
+        "p50": 99,
+        "p95": 20172,
+        "p99": 30256
+      },
+      "misses": 0.0,
+      "offered": 1500,
+      "outcomes": {
+        "on_time": 1494,
+        "timeout": 6
+      },
+      "queue": {
+        "p50": 0,
+        "p95": 0,
+        "p99": 0
+      },
+      "rejection_reasons": {},
+      "rejection_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "rss": 26748,
+      "schedule": "48e6dba30876e9d5862da5db88ce43858ed9cc316329ed0396a01c0bbceac6d4",
+      "send_lag_us": {
+        "p50": 618,
+        "p95": 1090,
+        "p99": 1143
+      },
+      "success": 0.996,
+      "success_us": {
+        "p50": 100347,
+        "p95": 143630,
+        "p99": 200845
+      },
+      "timeouts": 0.004,
+      "wait_error_us": {
+        "p50": 4,
+        "p95": 11,
+        "p99": 24
+      },
+      "waste": 0.011608328387093863
+    }
+  },
+  {
+    "cell": {
+      "budget": 250,
+      "burst": 0,
+      "cap": 128,
+      "margin": 20146,
+      "mode": "cpu",
+      "policy": "B",
+      "prior": 69997,
+      "rate": 25,
+      "scale": 100,
+      "scenario": "load95",
+      "seconds": 60,
+      "seed": 101,
+      "units": 1021,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": 0,
+      "canceled": 4,
+      "class_success": {
+        "cheap": 1.0,
+        "expensive": 0.9897172236503856
+      },
+      "cpu": 114.18154899999999,
+      "goodput": 24.866666666666667,
+      "ipc_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "misses": 0.0,
+      "offered": 1500,
+      "outcomes": {
+        "on_time": 1492,
+        "timeout": 8
+      },
+      "queue": {
+        "p50": 0,
+        "p95": 0,
+        "p99": 0
+      },
+      "rejection_reasons": {},
+      "rejection_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "rss": 26748,
+      "schedule": "48e6dba30876e9d5862da5db88ce43858ed9cc316329ed0396a01c0bbceac6d4",
+      "send_lag_us": {
+        "p50": 623,
+        "p95": 1092,
+        "p99": 1130
+      },
+      "success": 0.9946666666666667,
+      "success_us": {
+        "p50": 100309,
+        "p95": 164224,
+        "p99": 209073
+      },
+      "timeouts": 0.005333333333333333,
+      "wait_error_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "waste": 0.017502676957963002
+    }
+  },
+  {
+    "cell": {
+      "budget": 250,
+      "burst": 0,
+      "cap": 128,
+      "margin": 20146,
+      "mode": "cpu",
+      "policy": "D",
+      "prior": 69997,
+      "rate": 32,
+      "scale": 100,
+      "scenario": "load125",
+      "seconds": 60,
+      "seed": 101,
+      "units": 1021,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": 0,
+      "canceled": 182,
+      "class_success": {
+        "cheap": 1.0,
+        "expensive": 0.7464212678936605
+      },
+      "cpu": 142.290115,
+      "goodput": 27.866666666666667,
+      "ipc_us": {
+        "p50": 15288,
+        "p95": 40414,
+        "p99": 59505
+      },
+      "misses": 0.0,
+      "offered": 1920,
+      "outcomes": {
+        "late": 5,
+        "on_time": 1672,
+        "timeout": 243
+      },
+      "queue": {
+        "p50": 0,
+        "p95": 0,
+        "p99": 0
+      },
+      "rejection_reasons": {},
+      "rejection_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "rss": 26748,
+      "schedule": "6c9eaa74620edb6c524a54ebb9caac38356ccf90ecb3207f192b5cdf0b71bca5",
+      "send_lag_us": {
+        "p50": 656,
+        "p95": 1093,
+        "p99": 1131
+      },
+      "success": 0.8708333333333333,
+      "success_us": {
+        "p50": 101071,
+        "p95": 228587,
+        "p99": 245378
+      },
+      "timeouts": 0.1265625,
+      "wait_error_us": {
+        "p50": 7,
+        "p95": 20174,
+        "p99": 20244
+      },
+      "waste": 0.2770260992053892
+    }
+  },
+  {
+    "cell": {
+      "budget": 250,
+      "burst": 0,
+      "cap": 128,
+      "margin": 20146,
+      "mode": "cpu",
+      "policy": "B",
+      "prior": 69997,
+      "rate": 32,
+      "scale": 100,
+      "scenario": "load125",
+      "seconds": 60,
+      "seed": 101,
+      "units": 1021,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": 0,
+      "canceled": 216,
+      "class_success": {
+        "cheap": 1.0,
+        "expensive": 0.6942740286298569
+      },
+      "cpu": 141.496193,
+      "goodput": 27.016666666666666,
+      "ipc_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "misses": 0.0,
+      "offered": 1920,
+      "outcomes": {
+        "late": 4,
+        "on_time": 1621,
+        "timeout": 295
+      },
+      "queue": {
+        "p50": 0,
+        "p95": 0,
+        "p99": 0
+      },
+      "rejection_reasons": {},
+      "rejection_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "rss": 26748,
+      "schedule": "6c9eaa74620edb6c524a54ebb9caac38356ccf90ecb3207f192b5cdf0b71bca5",
+      "send_lag_us": {
+        "p50": 645,
+        "p95": 1092,
+        "p99": 1139
+      },
+      "success": 0.8442708333333333,
+      "success_us": {
+        "p50": 70856,
+        "p95": 224862,
+        "p99": 245281
+      },
+      "timeouts": 0.15364583333333334,
+      "wait_error_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "waste": 0.37024478623106477
+    }
+  },
+  {
+    "cell": {
+      "budget": 250,
+      "burst": 0,
+      "cap": 128,
+      "margin": 20146,
+      "mode": "cpu",
+      "policy": "A",
+      "prior": 69997,
+      "rate": 32,
+      "scale": 100,
+      "scenario": "load125",
+      "seconds": 60,
+      "seed": 101,
+      "units": 1021,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": -0.003125,
+      "canceled": 218,
+      "class_success": {
+        "cheap": 1.0,
+        "expensive": 0.7137014314928425
+      },
+      "cpu": 141.38077,
+      "goodput": 27.333333333333332,
+      "ipc_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "misses": 0.0,
+      "offered": 1920,
+      "outcomes": {
+        "late": 4,
+        "on_time": 1640,
+        "timeout": 276
+      },
+      "queue": {
+        "p50": 0,
+        "p95": 0,
+        "p99": 0
+      },
+      "rejection_reasons": {},
+      "rejection_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "rss": 26748,
+      "schedule": "6c9eaa74620edb6c524a54ebb9caac38356ccf90ecb3207f192b5cdf0b71bca5",
+      "send_lag_us": {
+        "p50": 641,
+        "p95": 1100,
+        "p99": 1137
+      },
+      "success": 0.8541666666666666,
+      "success_us": {
+        "p50": 72219,
+        "p95": 231878,
+        "p99": 246479
+      },
+      "timeouts": 0.14375,
+      "wait_error_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "waste": 0.3491911068603008
+    }
+  },
+  {
+    "cell": {
+      "budget": 250,
+      "burst": 0,
+      "cap": 128,
+      "margin": 20146,
+      "mode": "cpu",
+      "policy": "C",
+      "prior": 69997,
+      "rate": 32,
+      "scale": 100,
+      "scenario": "load125",
+      "seconds": 60,
+      "seed": 101,
+      "units": 1021,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": 0,
+      "canceled": 141,
+      "class_success": {
+        "cheap": 1.0,
+        "expensive": 0.7842535787321063
+      },
+      "cpu": 141.955388,
+      "goodput": 28.483333333333334,
+      "ipc_us": {
+        "p50": 13716,
+        "p95": 40425,
+        "p99": 51559
+      },
+      "misses": 0.0,
+      "offered": 1920,
+      "outcomes": {
+        "late": 1,
+        "on_time": 1709,
+        "rejected": 11,
+        "timeout": 199
+      },
+      "queue": {
+        "p50": 0,
+        "p95": 0,
+        "p99": 0
+      },
+      "rejection_reasons": {
+        "LATE": 11
+      },
+      "rejection_us": {
+        "p50": 124786,
+        "p95": 159292,
+        "p99": 159292
+      },
+      "rss": 26748,
+      "schedule": "6c9eaa74620edb6c524a54ebb9caac38356ccf90ecb3207f192b5cdf0b71bca5",
+      "send_lag_us": {
+        "p50": 658,
+        "p95": 1098,
+        "p99": 1142
+      },
+      "success": 0.8901041666666667,
+      "success_us": {
+        "p50": 100946,
+        "p95": 228544,
+        "p99": 244834
+      },
+      "timeouts": 0.10364583333333334,
+      "wait_error_us": {
+        "p50": 7,
+        "p95": 20167,
+        "p99": 20244
+      },
+      "waste": 0.2309808825126367
+    }
+  },
+  {
+    "cell": {
+      "budget": 250,
+      "burst": 0,
+      "cap": 128,
+      "margin": 20146,
+      "mode": "cpu",
+      "policy": "B",
+      "prior": 69997,
+      "rate": 52,
+      "scale": 100,
+      "scenario": "load200",
+      "seconds": 60,
+      "seed": 101,
+      "units": 1021,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": -0.7865384615384614,
+      "canceled": 1555,
+      "class_success": {
+        "cheap": 0.928891736066624,
+        "expensive": 0.001924310455420141
+      },
+      "cpu": 150.61173399999998,
+      "goodput": 24.216666666666665,
+      "ipc_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "misses": 0.0,
+      "offered": 3120,
+      "outcomes": {
+        "late": 4,
+        "on_time": 1453,
+        "timeout": 1663
+      },
+      "queue": {
+        "p50": 1,
+        "p95": 6,
+        "p99": 7
+      },
+      "rejection_reasons": {},
+      "rejection_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "rss": 26748,
+      "schedule": "ec1929e87d98b714a2e8682e73252cfe174c005360a622d0635a7e8dac1130b4",
+      "send_lag_us": {
+        "p50": 633,
+        "p95": 1092,
+        "p99": 1149
+      },
+      "success": 0.4657051282051282,
+      "success_us": {
+        "p50": 136782,
+        "p95": 232625,
+        "p99": 244043
+      },
+      "timeouts": 0.5330128205128205,
+      "wait_error_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "waste": 0.8638873589528606
+    }
+  },
+  {
+    "cell": {
+      "budget": 250,
+      "burst": 0,
+      "cap": 128,
+      "margin": 20146,
+      "mode": "cpu",
+      "policy": "D",
+      "prior": 69997,
+      "rate": 52,
+      "scale": 100,
+      "scenario": "load200",
+      "seconds": 60,
+      "seed": 101,
+      "units": 1021,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": 0,
+      "canceled": 1561,
+      "class_success": {
+        "cheap": 0.9673286354900704,
+        "expensive": 0.004490057729313663
+      },
+      "cpu": 150.76325699999998,
+      "goodput": 25.283333333333335,
+      "ipc_us": {
+        "p50": 20116,
+        "p95": 40415,
+        "p99": 40859
+      },
+      "misses": 0.0,
+      "offered": 3120,
+      "outcomes": {
+        "late": 5,
+        "on_time": 1517,
+        "timeout": 1598
+      },
+      "queue": {
+        "p50": 0,
+        "p95": 0,
+        "p99": 0
+      },
+      "rejection_reasons": {},
+      "rejection_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "rss": 26748,
+      "schedule": "ec1929e87d98b714a2e8682e73252cfe174c005360a622d0635a7e8dac1130b4",
+      "send_lag_us": {
+        "p50": 623,
+        "p95": 1092,
+        "p99": 1135
+      },
+      "success": 0.4862179487179487,
+      "success_us": {
+        "p50": 204830,
+        "p95": 238341,
+        "p99": 246383
+      },
+      "timeouts": 0.5121794871794871,
+      "wait_error_us": {
+        "p50": 29,
+        "p95": 20228,
+        "p99": 20328
+      },
+      "waste": 0.8129875526843245
+    }
+  },
+  {
+    "cell": {
+      "budget": 250,
+      "burst": 0,
+      "cap": 128,
+      "margin": 20146,
+      "mode": "cpu",
+      "policy": "A",
+      "prior": 69997,
+      "rate": 52,
+      "scale": 100,
+      "scenario": "load200",
+      "seconds": 60,
+      "seed": 101,
+      "units": 1021,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": -0.6692307692307693,
+      "canceled": 1557,
+      "class_success": {
+        "cheap": 0.9090326713645099,
+        "expensive": 0.0
+      },
+      "cpu": 150.652815,
+      "goodput": 23.65,
+      "ipc_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "misses": 0.0,
+      "offered": 3120,
+      "outcomes": {
+        "late": 2,
+        "on_time": 1419,
+        "timeout": 1699
+      },
+      "queue": {
+        "p50": 1,
+        "p95": 6,
+        "p99": 7
+      },
+      "rejection_reasons": {},
+      "rejection_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "rss": 26664,
+      "schedule": "ec1929e87d98b714a2e8682e73252cfe174c005360a622d0635a7e8dac1130b4",
+      "send_lag_us": {
+        "p50": 625,
+        "p95": 1088,
+        "p99": 1141
+      },
+      "success": 0.4548076923076923,
+      "success_us": {
+        "p50": 139146,
+        "p95": 236409,
+        "p99": 247154
+      },
+      "timeouts": 0.544551282051282,
+      "wait_error_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "waste": 0.8727276374858595
+    }
+  },
+  {
+    "cell": {
+      "budget": 250,
+      "burst": 0,
+      "cap": 128,
+      "margin": 20146,
+      "mode": "cpu",
+      "policy": "C",
+      "prior": 69997,
+      "rate": 52,
+      "scale": 100,
+      "scenario": "load200",
+      "seconds": 60,
+      "seed": 101,
+      "units": 1021,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": 0,
+      "canceled": 643,
+      "class_success": {
+        "cheap": 1.0,
+        "expensive": 0.15715202052597818
+      },
+      "cpu": 150.573051,
+      "goodput": 30.1,
+      "ipc_us": {
+        "p50": 20004,
+        "p95": 40524,
+        "p99": 60666
+      },
+      "misses": 0.0,
+      "offered": 3120,
+      "outcomes": {
+        "late": 3,
+        "on_time": 1806,
+        "rejected": 564,
+        "timeout": 747
+      },
+      "queue": {
+        "p50": 0,
+        "p95": 0,
+        "p99": 0
+      },
+      "rejection_reasons": {
+        "LATE": 564
+      },
+      "rejection_us": {
+        "p50": 141351,
+        "p95": 187037,
+        "p99": 203872
+      },
+      "rss": 26664,
+      "schedule": "ec1929e87d98b714a2e8682e73252cfe174c005360a622d0635a7e8dac1130b4",
+      "send_lag_us": {
+        "p50": 650,
+        "p95": 1090,
+        "p99": 1135
+      },
+      "success": 0.5788461538461539,
+      "success_us": {
+        "p50": 139426,
+        "p95": 235515,
+        "p99": 247441
+      },
+      "timeouts": 0.23942307692307693,
+      "wait_error_us": {
+        "p50": 27,
+        "p95": 20239,
+        "p99": 40362
+      },
+      "waste": 0.6362077429953844
+    }
+  },
+  {
+    "cell": {
+      "budget": 250,
+      "burst": 52,
+      "cap": 128,
+      "margin": 20146,
+      "mode": "cpu",
+      "policy": "B",
+      "prior": 69997,
+      "rate": 13,
+      "scale": 100,
+      "scenario": "burst",
+      "seconds": 60,
+      "seed": 101,
+      "units": 1021,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": 0.0038461538461538464,
+      "canceled": 546,
+      "censored": false,
+      "class_success": {
+        "cheap": 0.9509677419354838,
+        "expensive": 0.30318471337579617
+      },
+      "cpu": 81.966983,
+      "depth": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1.0,
+        2.0,
+        1.0,
+        0.0,
+        3.0,
+        2.0,
+        2.5,
+        0.0,
+        0.0,
+        2.0,
+        2.0,
+        0.0,
+        1.0,
+        1.0,
+        3.0,
+        3.0,
+        1.0,
+        0.0,
+        1.0,
+        2.0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "goodput": 16.25,
+      "ipc_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "misses": 0.0,
+      "offered": 1560,
+      "outcomes": {
+        "late": 3,
+        "on_time": 975,
+        "timeout": 582
+      },
+      "queue": {
+        "p50": 0,
+        "p95": 5,
+        "p99": 7
+      },
+      "recovery_s": 8,
+      "rejection_reasons": {},
+      "rejection_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "rss": 27180,
+      "schedule": "6b3563c54ec554f8d842caed8343a969304714368ae1c472c9cdbd06ff8cdfa9",
+      "send_lag_us": {
+        "p50": 627,
+        "p95": 1091,
+        "p99": 1148
+      },
+      "success": 0.625,
+      "success_us": {
+        "p50": 100680,
+        "p95": 219257,
+        "p99": 241573
+      },
+      "timeouts": 0.3730769230769231,
+      "wait_error_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "waste": 0.7350073174596748,
+      "wins": [
+        13,
+        13,
+        13,
+        13,
+        13,
+        12,
+        14,
+        12,
+        14,
+        13,
+        12,
+        14,
+        13,
+        12,
+        14,
+        13,
+        12,
+        13,
+        14,
+        13,
+        22,
+        20,
+        20,
+        27,
+        17,
+        22,
+        20,
+        28,
+        32,
+        20,
+        19,
+        30,
+        27,
+        16,
+        20,
+        19,
+        19,
+        30,
+        22,
+        23,
+        15,
+        12,
+        14,
+        13,
+        12,
+        13,
+        13,
+        14,
+        12,
+        14,
+        12,
+        14,
+        13,
+        13,
+        13,
+        13,
+        12,
+        14,
+        12,
+        13
+      ]
+    }
+  },
+  {
+    "cell": {
+      "budget": 250,
+      "burst": 52,
+      "cap": 128,
+      "margin": 20146,
+      "mode": "cpu",
+      "policy": "C",
+      "prior": 69997,
+      "rate": 13,
+      "scale": 100,
+      "scenario": "burst",
+      "seconds": 60,
+      "seed": 101,
+      "units": 1021,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": 0,
+      "canceled": 254,
+      "censored": false,
+      "class_success": {
+        "cheap": 0.9987096774193548,
+        "expensive": 0.38089171974522296
+      },
+      "cpu": 81.897274,
+      "depth": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "goodput": 17.883333333333333,
+      "ipc_us": {
+        "p50": 10045,
+        "p95": 40460,
+        "p99": 60594
+      },
+      "misses": 0.0,
+      "offered": 1560,
+      "outcomes": {
+        "late": 1,
+        "on_time": 1073,
+        "rejected": 199,
+        "timeout": 287
+      },
+      "queue": {
+        "p50": 0,
+        "p95": 0,
+        "p99": 0
+      },
+      "recovery_s": 8,
+      "rejection_reasons": {
+        "LATE": 199
+      },
+      "rejection_us": {
+        "p50": 146460,
+        "p95": 193299,
+        "p99": 209479
+      },
+      "rss": 27180,
+      "schedule": "6b3563c54ec554f8d842caed8343a969304714368ae1c472c9cdbd06ff8cdfa9",
+      "send_lag_us": {
+        "p50": 684,
+        "p95": 1096,
+        "p99": 1149
+      },
+      "success": 0.6878205128205128,
+      "success_us": {
+        "p50": 101435,
+        "p95": 221064,
+        "p99": 245324
+      },
+      "timeouts": 0.183974358974359,
+      "wait_error_us": {
+        "p50": 17,
+        "p95": 20219,
+        "p99": 30564
+      },
+      "waste": 0.487341136222701,
+      "wins": [
+        13,
+        13,
+        13,
+        13,
+        13,
+        12,
+        14,
+        12,
+        14,
+        13,
+        12,
+        14,
+        13,
+        12,
+        14,
+        13,
+        12,
+        13,
+        14,
+        13,
+        27,
+        26,
+        22,
+        31,
+        25,
+        24,
+        24,
+        32,
+        35,
+        25,
+        24,
+        32,
+        26,
+        24,
+        27,
+        29,
+        23,
+        39,
+        28,
+        26,
+        17,
+        12,
+        14,
+        13,
+        12,
+        13,
+        13,
+        14,
+        12,
+        14,
+        12,
+        14,
+        13,
+        13,
+        13,
+        13,
+        12,
+        14,
+        12,
+        13
+      ]
+    }
+  },
+  {
+    "cell": {
+      "budget": 250,
+      "burst": 52,
+      "cap": 128,
+      "margin": 20146,
+      "mode": "cpu",
+      "policy": "A",
+      "prior": 69997,
+      "rate": 13,
+      "scale": 100,
+      "scenario": "burst",
+      "seconds": 60,
+      "seed": 101,
+      "units": 1021,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": 0.019230769230769232,
+      "canceled": 550,
+      "censored": false,
+      "class_success": {
+        "cheap": 0.9341935483870968,
+        "expensive": 0.3019108280254777
+      },
+      "cpu": 81.878524,
+      "depth": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1.0,
+        2.0,
+        2.0,
+        1.0,
+        3.0,
+        2.0,
+        3.0,
+        0.0,
+        0.0,
+        1.5,
+        3.0,
+        0.0,
+        3.0,
+        2.0,
+        3.0,
+        2.0,
+        2.0,
+        1.0,
+        3.0,
+        1.0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "goodput": 16.016666666666666,
+      "ipc_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "misses": 0.0,
+      "offered": 1560,
+      "outcomes": {
+        "on_time": 961,
+        "timeout": 599
+      },
+      "queue": {
+        "p50": 0,
+        "p95": 5,
+        "p99": 7
+      },
+      "recovery_s": 8,
+      "rejection_reasons": {},
+      "rejection_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "rss": 27308,
+      "schedule": "6b3563c54ec554f8d842caed8343a969304714368ae1c472c9cdbd06ff8cdfa9",
+      "send_lag_us": {
+        "p50": 624,
+        "p95": 1099,
+        "p99": 1147
+      },
+      "success": 0.6160256410256411,
+      "success_us": {
+        "p50": 100734,
+        "p95": 222034,
+        "p99": 244032
+      },
+      "timeouts": 0.383974358974359,
+      "wait_error_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "waste": 0.7387360758596585,
+      "wins": [
+        13,
+        13,
+        13,
+        13,
+        13,
+        12,
+        14,
+        12,
+        14,
+        13,
+        12,
+        14,
+        13,
+        12,
+        14,
+        13,
+        12,
+        13,
+        14,
+        13,
+        18,
+        22,
+        20,
+        26,
+        16,
+        20,
+        23,
+        30,
+        31,
+        21,
+        18,
+        29,
+        20,
+        19,
+        16,
+        17,
+        20,
+        28,
+        20,
+        25,
+        15,
+        12,
+        14,
+        13,
+        12,
+        13,
+        13,
+        14,
+        12,
+        14,
+        12,
+        14,
+        13,
+        13,
+        13,
+        13,
+        12,
+        14,
+        12,
+        13
+      ]
+    }
+  },
+  {
+    "cell": {
+      "budget": 250,
+      "burst": 52,
+      "cap": 128,
+      "margin": 20146,
+      "mode": "cpu",
+      "policy": "D",
+      "prior": 69997,
+      "rate": 13,
+      "scale": 100,
+      "scenario": "burst",
+      "seconds": 60,
+      "seed": 101,
+      "units": 1021,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": 0,
+      "canceled": 542,
+      "censored": false,
+      "class_success": {
+        "cheap": 0.9703225806451613,
+        "expensive": 0.30828025477707005
+      },
+      "cpu": 82.041314,
+      "depth": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "goodput": 16.566666666666666,
+      "ipc_us": {
+        "p50": 10237,
+        "p95": 40348,
+        "p99": 40540
+      },
+      "misses": 0.0,
+      "offered": 1560,
+      "outcomes": {
+        "late": 1,
+        "on_time": 994,
+        "timeout": 565
+      },
+      "queue": {
+        "p50": 0,
+        "p95": 0,
+        "p99": 0
+      },
+      "recovery_s": 8,
+      "rejection_reasons": {},
+      "rejection_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "rss": 27308,
+      "schedule": "6b3563c54ec554f8d842caed8343a969304714368ae1c472c9cdbd06ff8cdfa9",
+      "send_lag_us": {
+        "p50": 617,
+        "p95": 1083,
+        "p99": 1138
+      },
+      "success": 0.6371794871794871,
+      "success_us": {
+        "p50": 101422,
+        "p95": 233858,
+        "p99": 247481
+      },
+      "timeouts": 0.36217948717948717,
+      "wait_error_us": {
+        "p50": 18,
+        "p95": 20212,
+        "p99": 20292
+      },
+      "waste": 0.5521734094380985,
+      "wins": [
+        13,
+        13,
+        13,
+        13,
+        13,
+        12,
+        14,
+        12,
+        14,
+        13,
+        12,
+        14,
+        13,
+        12,
+        14,
+        13,
+        12,
+        13,
+        14,
+        13,
+        24,
+        22,
+        21,
+        25,
+        18,
+        22,
+        23,
+        29,
+        29,
+        24,
+        20,
+        28,
+        23,
+        21,
+        19,
+        22,
+        25,
+        27,
+        25,
+        25,
+        15,
+        12,
+        14,
+        13,
+        12,
+        13,
+        13,
+        14,
+        12,
+        14,
+        12,
+        14,
+        13,
+        13,
+        13,
+        13,
+        12,
+        14,
+        12,
+        13
+      ]
+    }
+  },
+  {
+    "cell": {
+      "budget": 250,
+      "burst": 0,
+      "cap": 128,
+      "margin": 20146,
+      "mode": "cpu",
+      "policy": "B",
+      "prior": 69997,
+      "rate": 21,
+      "scale": 100,
+      "scenario": "slowdown",
+      "seconds": 60,
+      "seed": 101,
+      "units": 1021,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": 0,
+      "canceled": 210,
+      "class_success": {
+        "cheap": 1.0,
+        "expensive": 0.6827794561933535
+      },
+      "cpu": 111.25858,
+      "goodput": 17.5,
+      "ipc_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "misses": 0.0,
+      "offered": 1260,
+      "outcomes": {
+        "canceled": 1,
+        "on_time": 1050,
+        "timeout": 209
+      },
+      "queue": {
+        "p50": 0,
+        "p95": 0,
+        "p99": 0
+      },
+      "rejection_reasons": {},
+      "rejection_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "rss": 27308,
+      "schedule": "2917bfe3cf41293b26d34ecd41d11469320f7bf83c6e047f177ae4aa3d162a38",
+      "send_lag_us": {
+        "p50": 630,
+        "p95": 1090,
+        "p99": 1129
+      },
+      "success": 0.8333333333333334,
+      "success_us": {
+        "p50": 100833,
+        "p95": 165783,
+        "p99": 211731
+      },
+      "timeouts": 0.16587301587301587,
+      "wait_error_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "waste": 0.4126844772615934
+    }
+  },
+  {
+    "cell": {
+      "budget": 250,
+      "burst": 0,
+      "cap": 128,
+      "margin": 20146,
+      "mode": "cpu",
+      "policy": "C",
+      "prior": 69997,
+      "rate": 21,
+      "scale": 100,
+      "scenario": "slowdown",
+      "seconds": 60,
+      "seed": 101,
+      "units": 1021,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": 0,
+      "canceled": 209,
+      "class_success": {
+        "cheap": 1.0,
+        "expensive": 0.6827794561933535
+      },
+      "cpu": 111.312017,
+      "goodput": 17.5,
+      "ipc_us": {
+        "p50": 133,
+        "p95": 40377,
+        "p99": 50475
+      },
+      "misses": 0.0,
+      "offered": 1260,
+      "outcomes": {
+        "on_time": 1050,
+        "timeout": 210
+      },
+      "queue": {
+        "p50": 0,
+        "p95": 0,
+        "p99": 0
+      },
+      "rejection_reasons": {},
+      "rejection_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "rss": 27308,
+      "schedule": "2917bfe3cf41293b26d34ecd41d11469320f7bf83c6e047f177ae4aa3d162a38",
+      "send_lag_us": {
+        "p50": 607,
+        "p95": 1089,
+        "p99": 1132
+      },
+      "success": 0.8333333333333334,
+      "success_us": {
+        "p50": 100765,
+        "p95": 165066,
+        "p99": 203682
+      },
+      "timeouts": 0.16666666666666666,
+      "wait_error_us": {
+        "p50": 5,
+        "p95": 26,
+        "p99": 20118
+      },
+      "waste": 0.39863842524804105
+    }
+  },
+  {
+    "cell": {
+      "budget": 250,
+      "burst": 0,
+      "cap": 128,
+      "margin": 20146,
+      "mode": "cpu",
+      "policy": "A",
+      "prior": 69997,
+      "rate": 21,
+      "scale": 100,
+      "scenario": "slowdown",
+      "seconds": 60,
+      "seed": 101,
+      "units": 1021,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": 0,
+      "canceled": 209,
+      "class_success": {
+        "cheap": 1.0,
+        "expensive": 0.6842900302114804
+      },
+      "cpu": 111.130187,
+      "goodput": 17.516666666666666,
+      "ipc_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "misses": 0.0,
+      "offered": 1260,
+      "outcomes": {
+        "on_time": 1051,
+        "timeout": 209
+      },
+      "queue": {
+        "p50": 0,
+        "p95": 0,
+        "p99": 0
+      },
+      "rejection_reasons": {},
+      "rejection_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "rss": 27308,
+      "schedule": "2917bfe3cf41293b26d34ecd41d11469320f7bf83c6e047f177ae4aa3d162a38",
+      "send_lag_us": {
+        "p50": 629,
+        "p95": 1097,
+        "p99": 1144
+      },
+      "success": 0.8341269841269842,
+      "success_us": {
+        "p50": 100757,
+        "p95": 151751,
+        "p99": 185710
+      },
+      "timeouts": 0.16587301587301587,
+      "wait_error_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "waste": 0.4142464022376051
+    }
+  },
+  {
+    "cell": {
+      "budget": 250,
+      "burst": 0,
+      "cap": 128,
+      "margin": 20146,
+      "mode": "cpu",
+      "policy": "D",
+      "prior": 69997,
+      "rate": 21,
+      "scale": 100,
+      "scenario": "slowdown",
+      "seconds": 60,
+      "seed": 101,
+      "units": 1021,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": 0,
+      "canceled": 209,
+      "class_success": {
+        "cheap": 1.0,
+        "expensive": 0.6842900302114804
+      },
+      "cpu": 111.40191800000001,
+      "goodput": 17.516666666666666,
+      "ipc_us": {
+        "p50": 133,
+        "p95": 40364,
+        "p99": 50412
+      },
+      "misses": 0.0,
+      "offered": 1260,
+      "outcomes": {
+        "on_time": 1051,
+        "timeout": 209
+      },
+      "queue": {
+        "p50": 0,
+        "p95": 0,
+        "p99": 0
+      },
+      "rejection_reasons": {},
+      "rejection_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "rss": 27308,
+      "schedule": "2917bfe3cf41293b26d34ecd41d11469320f7bf83c6e047f177ae4aa3d162a38",
+      "send_lag_us": {
+        "p50": 663,
+        "p95": 1093,
+        "p99": 1134
+      },
+      "success": 0.8341269841269842,
+      "success_us": {
+        "p50": 100826,
+        "p95": 173304,
+        "p99": 225195
+      },
+      "timeouts": 0.16587301587301587,
+      "wait_error_us": {
+        "p50": 5,
+        "p95": 25,
+        "p99": 20108
+      },
+      "waste": 0.4023528953023494
+    }
+  },
+  {
+    "cell": {
+      "budget": 250,
+      "burst": 0,
+      "cap": 128,
+      "margin": 20146,
+      "mode": "cpu",
+      "policy": "D",
+      "prior": 69997,
+      "rate": 32,
+      "scale": 100,
+      "scenario": "mixed",
+      "seconds": 60,
+      "seed": 101,
+      "units": 1021,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": 0,
+      "canceled": 0,
+      "class_success": {
+        "cheap": 1.0,
+        "expensive": 1.0
+      },
+      "cpu": 89.037412,
+      "goodput": 32.0,
+      "ipc_us": {
+        "p50": 96,
+        "p95": 10111,
+        "p99": 20197
+      },
+      "misses": 0.0,
+      "offered": 1920,
+      "outcomes": {
+        "on_time": 1920
+      },
+      "queue": {
+        "p50": 0,
+        "p95": 0,
+        "p99": 0
+      },
+      "rejection_reasons": {},
+      "rejection_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "rss": 27308,
+      "schedule": "d342b994c58a55aa55465b8407a5f03544cb0b94927a91e04738c3b9bfafc451",
+      "send_lag_us": {
+        "p50": 644,
+        "p95": 1096,
+        "p99": 1139
+      },
+      "success": 1.0,
+      "success_us": {
+        "p50": 21415,
+        "p95": 120574,
+        "p99": 141624
+      },
+      "timeouts": 0.0,
+      "wait_error_us": {
+        "p50": 5,
+        "p95": 13,
+        "p99": 27
+      },
+      "waste": 0.0
+    }
+  },
+  {
+    "cell": {
+      "budget": 250,
+      "burst": 0,
+      "cap": 128,
+      "margin": 20146,
+      "mode": "cpu",
+      "policy": "B",
+      "prior": 69997,
+      "rate": 32,
+      "scale": 100,
+      "scenario": "mixed",
+      "seconds": 60,
+      "seed": 101,
+      "units": 1021,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": 0,
+      "canceled": 0,
+      "class_success": {
+        "cheap": 1.0,
+        "expensive": 1.0
+      },
+      "cpu": 88.866647,
+      "goodput": 32.0,
+      "ipc_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "misses": 0.0,
+      "offered": 1920,
+      "outcomes": {
+        "on_time": 1920
+      },
+      "queue": {
+        "p50": 0,
+        "p95": 0,
+        "p99": 0
+      },
+      "rejection_reasons": {},
+      "rejection_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "rss": 27308,
+      "schedule": "d342b994c58a55aa55465b8407a5f03544cb0b94927a91e04738c3b9bfafc451",
+      "send_lag_us": {
+        "p50": 635,
+        "p95": 1089,
+        "p99": 1131
+      },
+      "success": 1.0,
+      "success_us": {
+        "p50": 21297,
+        "p95": 121362,
+        "p99": 162834
+      },
+      "timeouts": 0.0,
+      "wait_error_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "waste": 0.0
+    }
+  },
+  {
+    "cell": {
+      "budget": 250,
+      "burst": 0,
+      "cap": 128,
+      "margin": 20146,
+      "mode": "cpu",
+      "policy": "A",
+      "prior": 69997,
+      "rate": 32,
+      "scale": 100,
+      "scenario": "mixed",
+      "seconds": 60,
+      "seed": 101,
+      "units": 1021,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": 0,
+      "canceled": 0,
+      "class_success": {
+        "cheap": 1.0,
+        "expensive": 1.0
+      },
+      "cpu": 88.829825,
+      "goodput": 32.0,
+      "ipc_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "misses": 0.0,
+      "offered": 1920,
+      "outcomes": {
+        "on_time": 1920
+      },
+      "queue": {
+        "p50": 0,
+        "p95": 0,
+        "p99": 0
+      },
+      "rejection_reasons": {},
+      "rejection_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "rss": 27308,
+      "schedule": "d342b994c58a55aa55465b8407a5f03544cb0b94927a91e04738c3b9bfafc451",
+      "send_lag_us": {
+        "p50": 631,
+        "p95": 1091,
+        "p99": 1133
+      },
+      "success": 1.0,
+      "success_us": {
+        "p50": 21267,
+        "p95": 121468,
+        "p99": 163167
+      },
+      "timeouts": 0.0,
+      "wait_error_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "waste": 0.0
+    }
+  },
+  {
+    "cell": {
+      "budget": 250,
+      "burst": 0,
+      "cap": 128,
+      "margin": 20146,
+      "mode": "cpu",
+      "policy": "C",
+      "prior": 69997,
+      "rate": 32,
+      "scale": 100,
+      "scenario": "mixed",
+      "seconds": 60,
+      "seed": 101,
+      "units": 1021,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": 0,
+      "canceled": 0,
+      "class_success": {
+        "cheap": 1.0,
+        "expensive": 1.0
+      },
+      "cpu": 89.149211,
+      "goodput": 32.0,
+      "ipc_us": {
+        "p50": 97,
+        "p95": 10110,
+        "p99": 20198
+      },
+      "misses": 0.0,
+      "offered": 1920,
+      "outcomes": {
+        "on_time": 1920
+      },
+      "queue": {
+        "p50": 0,
+        "p95": 0,
+        "p99": 0
+      },
+      "rejection_reasons": {},
+      "rejection_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "rss": 27308,
+      "schedule": "d342b994c58a55aa55465b8407a5f03544cb0b94927a91e04738c3b9bfafc451",
+      "send_lag_us": {
+        "p50": 627,
+        "p95": 1103,
+        "p99": 1143
+      },
+      "success": 1.0,
+      "success_us": {
+        "p50": 21436,
+        "p95": 120893,
+        "p99": 141928
+      },
+      "timeouts": 0.0,
+      "wait_error_us": {
+        "p50": 5,
+        "p95": 12,
+        "p99": 27
+      },
+      "waste": 0.0
+    }
+  },
+  {
+    "cell": {
+      "budget": 100,
+      "burst": 0,
+      "cap": 128,
+      "margin": 20146,
+      "mode": "cpu",
+      "policy": "A",
+      "prior": 69997,
+      "rate": 32,
+      "scale": 100,
+      "scenario": "deadline100",
+      "seconds": 60,
+      "seed": 101,
+      "units": 1021,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": 0,
+      "canceled": 961,
+      "class_success": {
+        "cheap": 1.0,
+        "expensive": 0.0
+      },
+      "cpu": 128.217054,
+      "goodput": 15.7,
+      "ipc_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "misses": 0.0,
+      "offered": 1920,
+      "outcomes": {
+        "canceled": 55,
+        "late": 9,
+        "on_time": 942,
+        "timeout": 914
+      },
+      "queue": {
+        "p50": 0,
+        "p95": 0,
+        "p99": 0
+      },
+      "rejection_reasons": {},
+      "rejection_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "rss": 27308,
+      "schedule": "6c9eaa74620edb6c524a54ebb9caac38356ccf90ecb3207f192b5cdf0b71bca5",
+      "send_lag_us": {
+        "p50": 629,
+        "p95": 1084,
+        "p99": 1126
+      },
+      "success": 0.490625,
+      "success_us": {
+        "p50": 23072,
+        "p95": 46987,
+        "p99": 61482
+      },
+      "timeouts": 0.47604166666666664,
+      "wait_error_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "waste": 0.8435335728461656
+    }
+  },
+  {
+    "cell": {
+      "budget": 100,
+      "burst": 0,
+      "cap": 128,
+      "margin": 20146,
+      "mode": "cpu",
+      "policy": "C",
+      "prior": 69997,
+      "rate": 32,
+      "scale": 100,
+      "scenario": "deadline100",
+      "seconds": 60,
+      "seed": 101,
+      "units": 1021,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": 0,
+      "canceled": 0,
+      "class_success": {
+        "cheap": 1.0,
+        "expensive": 0.0
+      },
+      "cpu": 30.042762,
+      "goodput": 15.7,
+      "ipc_us": {
+        "p50": 94,
+        "p95": 129,
+        "p99": 153
+      },
+      "misses": 0.0,
+      "offered": 1920,
+      "outcomes": {
+        "on_time": 942,
+        "rejected": 978
+      },
+      "queue": {
+        "p50": 0,
+        "p95": 0,
+        "p99": 0
+      },
+      "rejection_reasons": {
+        "LATE": 978
+      },
+      "rejection_us": {
+        "p50": 1060,
+        "p95": 1536,
+        "p99": 1581
+      },
+      "rss": 27308,
+      "schedule": "6c9eaa74620edb6c524a54ebb9caac38356ccf90ecb3207f192b5cdf0b71bca5",
+      "send_lag_us": {
+        "p50": 622,
+        "p95": 1079,
+        "p99": 1125
+      },
+      "success": 0.490625,
+      "success_us": {
+        "p50": 21191,
+        "p95": 21712,
+        "p99": 22330
+      },
+      "timeouts": 0.0,
+      "wait_error_us": {
+        "p50": 7,
+        "p95": 12,
+        "p99": 21
+      },
+      "waste": 0.0
+    }
+  },
+  {
+    "cell": {
+      "budget": 100,
+      "burst": 0,
+      "cap": 128,
+      "margin": 20146,
+      "mode": "cpu",
+      "policy": "B",
+      "prior": 69997,
+      "rate": 32,
+      "scale": 100,
+      "scenario": "deadline100",
+      "seconds": 60,
+      "seed": 101,
+      "units": 1021,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": 0,
+      "canceled": 955,
+      "class_success": {
+        "cheap": 1.0,
+        "expensive": 0.0
+      },
+      "cpu": 128.126639,
+      "goodput": 15.7,
+      "ipc_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "misses": 0.0,
+      "offered": 1920,
+      "outcomes": {
+        "canceled": 46,
+        "late": 18,
+        "on_time": 942,
+        "timeout": 914
+      },
+      "queue": {
+        "p50": 0,
+        "p95": 0,
+        "p99": 0
+      },
+      "rejection_reasons": {},
+      "rejection_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "rss": 27308,
+      "schedule": "6c9eaa74620edb6c524a54ebb9caac38356ccf90ecb3207f192b5cdf0b71bca5",
+      "send_lag_us": {
+        "p50": 636,
+        "p95": 1089,
+        "p99": 1136
+      },
+      "success": 0.490625,
+      "success_us": {
+        "p50": 22963,
+        "p95": 46514,
+        "p99": 62692
+      },
+      "timeouts": 0.47604166666666664,
+      "wait_error_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "waste": 0.8433246091707733
+    }
+  },
+  {
+    "cell": {
+      "budget": 100,
+      "burst": 0,
+      "cap": 128,
+      "margin": 20146,
+      "mode": "cpu",
+      "policy": "D",
+      "prior": 69997,
+      "rate": 32,
+      "scale": 100,
+      "scenario": "deadline100",
+      "seconds": 60,
+      "seed": 101,
+      "units": 1021,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": 0,
+      "canceled": 969,
+      "class_success": {
+        "cheap": 1.0,
+        "expensive": 0.0
+      },
+      "cpu": 129.661512,
+      "goodput": 15.7,
+      "ipc_us": {
+        "p50": 106,
+        "p95": 20160,
+        "p99": 30260
+      },
+      "misses": 0.0,
+      "offered": 1920,
+      "outcomes": {
+        "canceled": 75,
+        "late": 6,
+        "on_time": 942,
+        "timeout": 897
+      },
+      "queue": {
+        "p50": 0,
+        "p95": 0,
+        "p99": 0
+      },
+      "rejection_reasons": {},
+      "rejection_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "rss": 27308,
+      "schedule": "6c9eaa74620edb6c524a54ebb9caac38356ccf90ecb3207f192b5cdf0b71bca5",
+      "send_lag_us": {
+        "p50": 644,
+        "p95": 1101,
+        "p99": 1138
+      },
+      "success": 0.490625,
+      "success_us": {
+        "p50": 28402,
+        "p95": 61710,
+        "p99": 76093
+      },
+      "timeouts": 0.4671875,
+      "wait_error_us": {
+        "p50": 4,
+        "p95": 17,
+        "p99": 47
+      },
+      "waste": 0.8337640302506121
+    }
+  },
+  {
+    "cell": {
+      "budget": 500,
+      "burst": 0,
+      "cap": 128,
+      "margin": 20146,
+      "mode": "cpu",
+      "policy": "A",
+      "prior": 69997,
+      "rate": 32,
+      "scale": 100,
+      "scenario": "deadline500",
+      "seconds": 60,
+      "seed": 101,
+      "units": 1021,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": -1.21875,
+      "canceled": 83,
+      "class_success": {
+        "cheap": 0.9989384288747346,
+        "expensive": 0.7985685071574642
+      },
+      "cpu": 144.018768,
+      "goodput": 28.7,
+      "ipc_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "misses": 0.0,
+      "offered": 1920,
+      "outcomes": {
+        "late": 1,
+        "on_time": 1722,
+        "timeout": 197
+      },
+      "queue": {
+        "p50": 0,
+        "p95": 3,
+        "p99": 6
+      },
+      "rejection_reasons": {},
+      "rejection_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "rss": 27308,
+      "schedule": "6c9eaa74620edb6c524a54ebb9caac38356ccf90ecb3207f192b5cdf0b71bca5",
+      "send_lag_us": {
+        "p50": 653,
+        "p95": 1096,
+        "p99": 1134
+      },
+      "success": 0.896875,
+      "success_us": {
+        "p50": 131339,
+        "p95": 442186,
+        "p99": 482471
+      },
+      "timeouts": 0.10260416666666666,
+      "wait_error_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "waste": 0.2716259075089058
+    }
+  },
+  {
+    "cell": {
+      "budget": 500,
+      "burst": 0,
+      "cap": 128,
+      "margin": 20146,
+      "mode": "cpu",
+      "policy": "B",
+      "prior": 69997,
+      "rate": 32,
+      "scale": 100,
+      "scenario": "deadline500",
+      "seconds": 60,
+      "seed": 101,
+      "units": 1021,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": -1.328125,
+      "canceled": 93,
+      "class_success": {
+        "cheap": 1.0,
+        "expensive": 0.7770961145194274
+      },
+      "cpu": 143.857977,
+      "goodput": 28.366666666666667,
+      "ipc_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "misses": 0.0,
+      "offered": 1920,
+      "outcomes": {
+        "late": 1,
+        "on_time": 1702,
+        "timeout": 217
+      },
+      "queue": {
+        "p50": 0,
+        "p95": 4,
+        "p99": 6
+      },
+      "rejection_reasons": {},
+      "rejection_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "rss": 27308,
+      "schedule": "6c9eaa74620edb6c524a54ebb9caac38356ccf90ecb3207f192b5cdf0b71bca5",
+      "send_lag_us": {
+        "p50": 639,
+        "p95": 1086,
+        "p99": 1126
+      },
+      "success": 0.8864583333333333,
+      "success_us": {
+        "p50": 137659,
+        "p95": 439670,
+        "p99": 485692
+      },
+      "timeouts": 0.11302083333333333,
+      "wait_error_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "waste": 0.2955873287526937
+    }
+  },
+  {
+    "cell": {
+      "budget": 500,
+      "burst": 0,
+      "cap": 128,
+      "margin": 20146,
+      "mode": "cpu",
+      "policy": "D",
+      "prior": 69997,
+      "rate": 32,
+      "scale": 100,
+      "scenario": "deadline500",
+      "seconds": 60,
+      "seed": 101,
+      "units": 1021,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": 0,
+      "canceled": 58,
+      "class_success": {
+        "cheap": 1.0,
+        "expensive": 0.8865030674846626
+      },
+      "cpu": 144.472531,
+      "goodput": 30.15,
+      "ipc_us": {
+        "p50": 20205,
+        "p95": 50554,
+        "p99": 60720
+      },
+      "misses": 0.0,
+      "offered": 1920,
+      "outcomes": {
+        "on_time": 1809,
+        "timeout": 111
+      },
+      "queue": {
+        "p50": 0,
+        "p95": 0,
+        "p99": 0
+      },
+      "rejection_reasons": {},
+      "rejection_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "rss": 27308,
+      "schedule": "6c9eaa74620edb6c524a54ebb9caac38356ccf90ecb3207f192b5cdf0b71bca5",
+      "send_lag_us": {
+        "p50": 651,
+        "p95": 1083,
+        "p99": 1122
+      },
+      "success": 0.9421875,
+      "success_us": {
+        "p50": 196043,
+        "p95": 460866,
+        "p99": 489671
+      },
+      "timeouts": 0.0578125,
+      "wait_error_us": {
+        "p50": 18,
+        "p95": 20231,
+        "p99": 40380
+      },
+      "waste": 0.12600362041539945
+    }
+  },
+  {
+    "cell": {
+      "budget": 500,
+      "burst": 0,
+      "cap": 128,
+      "margin": 20146,
+      "mode": "cpu",
+      "policy": "C",
+      "prior": 69997,
+      "rate": 32,
+      "scale": 100,
+      "scenario": "deadline500",
+      "seconds": 60,
+      "seed": 101,
+      "units": 1021,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": 0,
+      "canceled": 20,
+      "class_success": {
+        "cheap": 1.0,
+        "expensive": 0.9325153374233128
+      },
+      "cpu": 144.291799,
+      "goodput": 30.9,
+      "ipc_us": {
+        "p50": 20199,
+        "p95": 50570,
+        "p99": 60675
+      },
+      "misses": 0.0,
+      "offered": 1920,
+      "outcomes": {
+        "on_time": 1854,
+        "rejected": 9,
+        "timeout": 57
+      },
+      "queue": {
+        "p50": 0,
+        "p95": 0,
+        "p99": 0
+      },
+      "rejection_reasons": {
+        "LATE": 9
+      },
+      "rejection_us": {
+        "p50": 329879,
+        "p95": 401581,
+        "p99": 401581
+      },
+      "rss": 27308,
+      "schedule": "6c9eaa74620edb6c524a54ebb9caac38356ccf90ecb3207f192b5cdf0b71bca5",
+      "send_lag_us": {
+        "p50": 665,
+        "p95": 1093,
+        "p99": 1139
+      },
+      "success": 0.965625,
+      "success_us": {
+        "p50": 180346,
+        "p95": 451217,
+        "p99": 487385
+      },
+      "timeouts": 0.0296875,
+      "wait_error_us": {
+        "p50": 18,
+        "p95": 20236,
+        "p99": 40401
+      },
+      "waste": 0.07182451143968961
+    }
+  },
+  {
+    "cell": {
+      "budget": 250,
+      "burst": 0,
+      "cap": 128,
+      "margin": 20146,
+      "mode": "cpu",
+      "policy": "D",
+      "prior": 69997,
+      "rate": 32,
+      "scale": 50,
+      "scenario": "half",
+      "seconds": 60,
+      "seed": 101,
+      "units": 1021,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": 0,
+      "canceled": 173,
+      "class_success": {
+        "cheap": 1.0,
+        "expensive": 0.7576687116564417
+      },
+      "cpu": 142.316356,
+      "goodput": 28.05,
+      "ipc_us": {
+        "p50": 14660,
+        "p95": 40462,
+        "p99": 60631
+      },
+      "misses": 0.0,
+      "offered": 1920,
+      "outcomes": {
+        "late": 3,
+        "on_time": 1683,
+        "timeout": 234
+      },
+      "queue": {
+        "p50": 0,
+        "p95": 0,
+        "p99": 0
+      },
+      "rejection_reasons": {},
+      "rejection_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "rss": 27308,
+      "schedule": "6c9eaa74620edb6c524a54ebb9caac38356ccf90ecb3207f192b5cdf0b71bca5",
+      "send_lag_us": {
+        "p50": 639,
+        "p95": 1092,
+        "p99": 1145
+      },
+      "success": 0.8765625,
+      "success_us": {
+        "p50": 101373,
+        "p95": 229961,
+        "p99": 245838
+      },
+      "timeouts": 0.121875,
+      "wait_error_us": {
+        "p50": 7,
+        "p95": 20202,
+        "p99": 20287
+      },
+      "waste": 0.2605017086744042
+    }
+  },
+  {
+    "cell": {
+      "budget": 250,
+      "burst": 0,
+      "cap": 128,
+      "margin": 20146,
+      "mode": "cpu",
+      "policy": "B",
+      "prior": 69997,
+      "rate": 32,
+      "scale": 50,
+      "scenario": "half",
+      "seconds": 60,
+      "seed": 101,
+      "units": 1021,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": 0,
+      "canceled": 222,
+      "class_success": {
+        "cheap": 1.0,
+        "expensive": 0.6983640081799591
+      },
+      "cpu": 141.641256,
+      "goodput": 27.083333333333332,
+      "ipc_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "misses": 0.0,
+      "offered": 1920,
+      "outcomes": {
+        "late": 1,
+        "on_time": 1625,
+        "timeout": 294
+      },
+      "queue": {
+        "p50": 0,
+        "p95": 0,
+        "p99": 0
+      },
+      "rejection_reasons": {},
+      "rejection_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "rss": 27308,
+      "schedule": "6c9eaa74620edb6c524a54ebb9caac38356ccf90ecb3207f192b5cdf0b71bca5",
+      "send_lag_us": {
+        "p50": 670,
+        "p95": 1104,
+        "p99": 1142
+      },
+      "success": 0.8463541666666666,
+      "success_us": {
+        "p50": 71692,
+        "p95": 227528,
+        "p99": 247265
+      },
+      "timeouts": 0.153125,
+      "wait_error_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "waste": 0.3643998882149375
+    }
+  },
+  {
+    "cell": {
+      "budget": 250,
+      "burst": 0,
+      "cap": 128,
+      "margin": 20146,
+      "mode": "cpu",
+      "policy": "C",
+      "prior": 69997,
+      "rate": 32,
+      "scale": 50,
+      "scenario": "half",
+      "seconds": 60,
+      "seed": 101,
+      "units": 1021,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": 0,
+      "canceled": 171,
+      "class_success": {
+        "cheap": 1.0,
+        "expensive": 0.7474437627811861
+      },
+      "cpu": 142.246136,
+      "goodput": 27.883333333333333,
+      "ipc_us": {
+        "p50": 14124,
+        "p95": 40455,
+        "p99": 60545
+      },
+      "misses": 0.0,
+      "offered": 1920,
+      "outcomes": {
+        "late": 3,
+        "on_time": 1673,
+        "timeout": 244
+      },
+      "queue": {
+        "p50": 0,
+        "p95": 0,
+        "p99": 0
+      },
+      "rejection_reasons": {},
+      "rejection_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "rss": 27308,
+      "schedule": "6c9eaa74620edb6c524a54ebb9caac38356ccf90ecb3207f192b5cdf0b71bca5",
+      "send_lag_us": {
+        "p50": 657,
+        "p95": 1103,
+        "p99": 1148
+      },
+      "success": 0.8713541666666667,
+      "success_us": {
+        "p50": 101328,
+        "p95": 227727,
+        "p99": 245886
+      },
+      "timeouts": 0.12708333333333333,
+      "wait_error_us": {
+        "p50": 7,
+        "p95": 20180,
+        "p99": 20320
+      },
+      "waste": 0.27468742364348775
+    }
+  },
+  {
+    "cell": {
+      "budget": 250,
+      "burst": 0,
+      "cap": 128,
+      "margin": 20146,
+      "mode": "cpu",
+      "policy": "A",
+      "prior": 69997,
+      "rate": 32,
+      "scale": 50,
+      "scenario": "half",
+      "seconds": 60,
+      "seed": 101,
+      "units": 1021,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": 0,
+      "canceled": 217,
+      "class_success": {
+        "cheap": 1.0,
+        "expensive": 0.7167689161554193
+      },
+      "cpu": 141.319888,
+      "goodput": 27.383333333333333,
+      "ipc_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "misses": 0.0,
+      "offered": 1920,
+      "outcomes": {
+        "late": 2,
+        "on_time": 1643,
+        "timeout": 275
+      },
+      "queue": {
+        "p50": 0,
+        "p95": 0,
+        "p99": 0
+      },
+      "rejection_reasons": {},
+      "rejection_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "rss": 27308,
+      "schedule": "6c9eaa74620edb6c524a54ebb9caac38356ccf90ecb3207f192b5cdf0b71bca5",
+      "send_lag_us": {
+        "p50": 654,
+        "p95": 1092,
+        "p99": 1143
+      },
+      "success": 0.8557291666666667,
+      "success_us": {
+        "p50": 73585,
+        "p95": 229945,
+        "p99": 246831
+      },
+      "timeouts": 0.14322916666666666,
+      "wait_error_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "waste": 0.3445126449681204
+    }
+  },
+  {
+    "cell": {
+      "budget": 250,
+      "burst": 0,
+      "cap": 128,
+      "margin": 20146,
+      "mode": "cpu",
+      "policy": "B",
+      "prior": 69997,
+      "rate": 32,
+      "scale": 200,
+      "scenario": "double",
+      "seconds": 60,
+      "seed": 101,
+      "units": 1021,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": 0,
+      "canceled": 212,
+      "class_success": {
+        "cheap": 1.0,
+        "expensive": 0.696319018404908
+      },
+      "cpu": 141.579146,
+      "goodput": 27.05,
+      "ipc_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "misses": 0.0,
+      "offered": 1920,
+      "outcomes": {
+        "late": 6,
+        "on_time": 1623,
+        "timeout": 291
+      },
+      "queue": {
+        "p50": 0,
+        "p95": 0,
+        "p99": 0
+      },
+      "rejection_reasons": {},
+      "rejection_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "rss": 27308,
+      "schedule": "6c9eaa74620edb6c524a54ebb9caac38356ccf90ecb3207f192b5cdf0b71bca5",
+      "send_lag_us": {
+        "p50": 645,
+        "p95": 1085,
+        "p99": 1127
+      },
+      "success": 0.8453125,
+      "success_us": {
+        "p50": 75155,
+        "p95": 227002,
+        "p99": 243298
+      },
+      "timeouts": 0.1515625,
+      "wait_error_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "waste": 0.3655658969631056
+    }
+  },
+  {
+    "cell": {
+      "budget": 250,
+      "burst": 0,
+      "cap": 128,
+      "margin": 20146,
+      "mode": "cpu",
+      "policy": "D",
+      "prior": 69997,
+      "rate": 32,
+      "scale": 200,
+      "scenario": "double",
+      "seconds": 60,
+      "seed": 101,
+      "units": 1021,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": 0,
+      "canceled": 180,
+      "class_success": {
+        "cheap": 1.0,
+        "expensive": 0.7484662576687117
+      },
+      "cpu": 142.33019000000002,
+      "goodput": 27.9,
+      "ipc_us": {
+        "p50": 16493,
+        "p95": 40443,
+        "p99": 51561
+      },
+      "misses": 0.0,
+      "offered": 1920,
+      "outcomes": {
+        "late": 3,
+        "on_time": 1674,
+        "timeout": 243
+      },
+      "queue": {
+        "p50": 0,
+        "p95": 0,
+        "p99": 0
+      },
+      "rejection_reasons": {},
+      "rejection_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "rss": 27308,
+      "schedule": "6c9eaa74620edb6c524a54ebb9caac38356ccf90ecb3207f192b5cdf0b71bca5",
+      "send_lag_us": {
+        "p50": 667,
+        "p95": 1091,
+        "p99": 1136
+      },
+      "success": 0.871875,
+      "success_us": {
+        "p50": 101212,
+        "p95": 229868,
+        "p99": 244926
+      },
+      "timeouts": 0.1265625,
+      "wait_error_us": {
+        "p50": 8,
+        "p95": 20192,
+        "p99": 20330
+      },
+      "waste": 0.2729146098033962
+    }
+  },
+  {
+    "cell": {
+      "budget": 250,
+      "burst": 0,
+      "cap": 128,
+      "margin": 20146,
+      "mode": "cpu",
+      "policy": "A",
+      "prior": 69997,
+      "rate": 32,
+      "scale": 200,
+      "scenario": "double",
+      "seconds": 60,
+      "seed": 101,
+      "units": 1021,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": -0.0125,
+      "canceled": 211,
+      "class_success": {
+        "cheap": 0.9989384288747346,
+        "expensive": 0.6973415132924335
+      },
+      "cpu": 141.43353100000002,
+      "goodput": 27.05,
+      "ipc_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "misses": 0.0,
+      "offered": 1920,
+      "outcomes": {
+        "late": 1,
+        "on_time": 1623,
+        "timeout": 296
+      },
+      "queue": {
+        "p50": 0,
+        "p95": 0,
+        "p99": 0
+      },
+      "rejection_reasons": {},
+      "rejection_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "rss": 27308,
+      "schedule": "6c9eaa74620edb6c524a54ebb9caac38356ccf90ecb3207f192b5cdf0b71bca5",
+      "send_lag_us": {
+        "p50": 638,
+        "p95": 1097,
+        "p99": 1136
+      },
+      "success": 0.8453125,
+      "success_us": {
+        "p50": 72459,
+        "p95": 227046,
+        "p99": 246187
+      },
+      "timeouts": 0.15416666666666667,
+      "wait_error_us": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "waste": 0.36202862671676017
+    }
+  },
+  {
+    "cell": {
+      "budget": 250,
+      "burst": 0,
+      "cap": 128,
+      "margin": 20146,
+      "mode": "cpu",
+      "policy": "C",
+      "prior": 69997,
+      "rate": 32,
+      "scale": 200,
+      "scenario": "double",
+      "seconds": 60,
+      "seed": 101,
+      "units": 1021,
+      "warmup": 15
+    },
+    "metrics": {
+      "backlog_delta": 0,
+      "canceled": 0,
+      "class_success": {
+        "cheap": 1.0,
+        "expensive": 0.0
+      },
+      "cpu": 26.137980000000002,
+      "goodput": 15.7,
+      "ipc_us": {
+        "p50": 93,
+        "p95": 127,
+        "p99": 152
+      },
+      "misses": 0.0,
+      "offered": 1920,
+      "outcomes": {
+        "on_time": 942,
+        "rejected": 978
+      },
+      "queue": {
+        "p50": 0,
+        "p95": 0,
+        "p99": 0
+      },
+      "rejection_reasons": {
+        "LATE": 978
+      },
+      "rejection_us": {
+        "p50": 1031,
+        "p95": 1536,
+        "p99": 1585
+      },
+      "rss": 27308,
+      "schedule": "6c9eaa74620edb6c524a54ebb9caac38356ccf90ecb3207f192b5cdf0b71bca5",
+      "send_lag_us": {
+        "p50": 613,
+        "p95": 1078,
+        "p99": 1132
+      },
+      "success": 0.490625,
+      "success_us": {
+        "p50": 21176,
+        "p95": 21683,
+        "p99": 22200
+      },
+      "timeouts": 0.0,
+      "wait_error_us": {
+        "p50": 7,
+        "p95": 11,
+        "p99": 22
+      },
+      "waste": 0.0
+    }
+  }
+]

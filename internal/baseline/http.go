@@ -58,6 +58,9 @@ func (p *Pool) ServeHTTP(w http.ResponseWriter, r *http.Request) {
 	}
 	ctx, cancel := context.WithDeadline(r.Context(), ingress.Add(time.Duration(us)*time.Microsecond))
 	defer cancel()
+	if r.Header.Get("X-Slow") == "1" {
+		ctx = context.WithValue(ctx, slowWork{}, true)
+	}
 	j := &job{ctx: ctx, event: Event{ID: id, Class: class, Admitted: -1, Start: -1, Finish: -1}, reply: make(chan string, 1)}
 	select {
 	case p.submit <- j:

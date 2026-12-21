@@ -183,7 +183,7 @@ func save(c config, info baseline.Info, rows []row, r baseline.Report, elapsed t
 		mode = map[string]string{"C": "stream", "D": "echo"}[r.Config.Policy]
 		digests["child"] = r.PolicyDigest
 		limits["ipc_timeout_us"] = r.Settings.TimeoutUS
-		estimator = map[string]any{"mode": "class_ewma", "alpha": 0.2, "prior_us": r.Settings.PriorUS, "margin_us": r.Settings.MarginUS}
+		estimator = map[string]any{"mode": "class_ewma", "scale_percent": r.Settings.ScalePercent, "alpha": 0.2, "prior_us": r.Settings.PriorUS, "margin_us": r.Settings.MarginUS}
 	}
 	work := "wait"
 	if r.CPUUnits > 0 {
@@ -191,6 +191,7 @@ func save(c config, info baseline.Info, rows []row, r baseline.Report, elapsed t
 	}
 	limits["cpu_units"] = r.CPUUnits
 	m := map[string]any{
+		"burst_rate": c.burst, "slowdown": c.slowdown, "mixed": c.mixed,
 		"run_id":                filepath.Base(c.out),
 		"revision":              info.Revision,
 		"machine_class":         info.Arch,

@@ -145,3 +145,22 @@ func TestMissingChild(t *testing.T) {
 		t.Fatal("no child")
 	}
 }
+
+func TestScaledSnapshotsKeepActualWorkIndependent(t *testing.T) {
+	for _, scale := range []int64{50, 100, 200} {
+		child := stub()
+		l := newLive(child, Settings{PriorUS: 60000, MarginUS: 300, ScalePercent: scale})
+		p := &Pool{origin: time.Now()}
+		ctx, cancel := context.WithTimeout(context.Background(), time.Second)
+		ctx = context.WithValue(ctx, slowWork{}, true)
+		j := &job{event: Event{ID: 1, Class: "cheap"}, ctx: ctx}
+		a := l.ask(p, Config{"C", 1, 128}, j, map[uint64]*job{2: {event: Event{Class: "expensive"}}})
+		snap := <-child.input
+		child.output <- "ACCEPT"
+		<-a
+		cancel()
+		if snap.Service != uint64(600*scale) || snap.Wait != snap.Service || snap.Margin != 300 || l.estimate["cheap"] != 60000 || factor(ctx) != 3 || factor(context.Background()) != 1 {
+			t.Fatal(snap)
+		}
+	}
+}

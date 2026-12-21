@@ -96,17 +96,21 @@ class Study:
         write(path,identity)
         self.schedules={}
 
-    def attempt(self,d,policy,cap,seed,rate,seconds,warmup,prior,margin):
+    def attempt(self,d,policy,cap,seed,rate,seconds,warmup,prior,margin,*,scenario='stationary',budget=250,burst=0,scale=100):
         cmd=[BIN/"server","-addr",ADDR,"-workers","8","-cap",str(cap),"-policy",policy,
              "-cpu-units",str(self.units),"-prior-us",str(prior),"-margin-us",str(margin)]
         if policy in CHILD:
             cmd.extend(["-child",BIN/CHILD[policy],"-ipc-us",str(PLAN["ipc_us"])])
+            cmd.extend(["-scale-percent",str(scale)])
+        flags=["-burst-rate",str(burst)]
+        if scenario in ("mixed","slowdown"):
+            flags.append("-"+scenario)
         server=sp.Popen(cmd,env=self.env,stderr=sp.PIPE,text=True)
         try:
             if not select.select([server.stderr],[],[],5)[0] or "listening on" not in server.stderr.readline():
                 raise RuntimeError("server failed to start")
             load=sp.run([BIN/"load","-addr",ADDR,"-out",d,"-seed",str(seed),"-rate",str(rate),
-                         "-seconds",str(seconds),"-warmup",str(warmup),"-budget-ms","250","-clients","128"],
+                         "-seconds",str(seconds),"-warmup",str(warmup),"-budget-ms",str(budget),"-clients","128",*flags],
                         capture_output=True,text=True,timeout=seconds+warmup+25)
             died=server.poll() is not None
         finally:
@@ -128,9 +132,11 @@ class Study:
         if not (d/"manifest.json").exists():
             raise RuntimeError("no manifest: "+load.stderr[:180])
         m=json.loads((d/"manifest.json").read_text())
-        m.update(revision=self.revision, machine=self.host, scenario="stationary",
+        m.update(revision=self.revision, machine=self.host, scenario=scenario,
                  hypothesis="calibration: FIFO capacity and static cap selection",
                  server_exit=status, generator_exit=load.returncode)
+        if scenario!="stationary":
+            m["hypothesis"]="paired on-time goodput and waste under overload, normal-load and class regressions"
         if usage is not None:
             m["service_cpu_seconds"]=usage.ru_utime+usage.ru_stime
             m["service_peak_rss_kib"]=usage.ru_maxrss

@@ -28,6 +28,7 @@ func main() {
 	flag.IntVar(&c.Workers, "workers", 8, "worker count")
 	units := flag.Int("cpu-units", 0, "CPU chunks per cheap request, zero selects timer work")
 	calibrate := flag.Bool("calibrate-cpu", false, "print chunk count for approximately 20 ms of isolated work and exit")
+	flag.Int64Var(&settings.ScalePercent, "scale-percent", 100, "scale predicted wait and service only")
 	flag.Parse()
 	if *calibrate {
 		fmt.Println(baseline.CalibrateCPU())

@@ -1,4 +1,4 @@
-"""Analyze a stationary run. Client and server offsets never share an origin."""
+"""Analyze a scheduled run. Client and server offsets never share an origin."""
 import argparse
 import csv
 import json
@@ -81,11 +81,18 @@ def analyze(directory):
     with (directory / "requests.csv").open(newline="") as f:
         rows = list(csv.DictReader(f))
     rate = m["rate_schedule"]["measure"]
-    expected = rate*(m["warmup_us"]+m["measured_us"])//1000000
+    burst = m.get("burst_rate") or rate
+    first = rate*(m["warmup_us"]//1000000+20)
+    end = first+20*burst
+    expected = rate*(m["warmup_us"]+m["measured_us"])//1000000 + (burst-rate)*20
     if len(rows) != expected or m["offered"] != expected:
         raise ValueError("missing requests")
     for i,r in enumerate(rows):
         offset = i*1000000//rate
+        if first <= i < end:
+            offset = m["warmup_us"]+20000000+(i-first)*1000000//burst
+        elif i >= end:
+            offset = m["warmup_us"]+40000000+(i-end)*1000000//rate
         if (int(r["id"]) != i+1 or int(r["scheduled_us"]) != offset or
                 r["phase"] != ("warmup" if offset < m["warmup_us"] else "measure")):
             raise ValueError("unexpected ID, phase or schedule")

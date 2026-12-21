@@ -102,7 +102,7 @@ func simulate(ctx context.Context, class string) {
 	if class == "expensive" {
 		cost = 100 * time.Millisecond
 	}
-	timer := time.NewTimer(cost)
+	timer := time.NewTimer(cost * time.Duration(factor(ctx)))
 	defer timer.Stop()
 	select {
 	case <-ctx.Done():

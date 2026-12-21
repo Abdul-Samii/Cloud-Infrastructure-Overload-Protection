@@ -18,19 +18,23 @@ import (
 )
 
 type config struct {
+	burst                                      int
+	mixed, slowdown                            bool
 	addr, out                                  string
 	rate, seconds, warmup, concurrency, budget int
 	seed                                       int64
 }
 
 func (c config) valid() bool {
-	return baseline.Loopback(c.addr) && c.out != "" && c.rate >= 1 && c.rate <= 2000 &&
+	return c.burst >= 0 && c.burst <= 2000 && (c.burst == 0 && !c.slowdown || c.seconds == 60) &&
+		c.rate*(c.seconds+c.warmup)+max(0, c.burst-c.rate)*20 <= baseline.MaxRequests && baseline.Loopback(c.addr) && c.out != "" && c.rate >= 1 && c.rate <= 2000 &&
 		c.seconds >= 1 && c.seconds <= 120 && c.warmup >= 0 && c.warmup <= 30 &&
 		c.rate*(c.seconds+c.warmup) <= baseline.MaxRequests &&
 		c.concurrency >= 1 && c.concurrency <= 256 && c.budget >= 10 && c.budget <= 5000
 }
 
 type row struct {
+	slow                                bool
 	id                                  uint64
 	phase, class, outcome               string
 	scheduled, deadline, sent, received time.Duration
@@ -40,17 +44,33 @@ type row struct {
 
 func schedule(c config) []row {
 	rng := rand.New(rand.NewSource(c.seed))
-	rows := make([]row, c.rate*(c.warmup+c.seconds))
+	count := c.rate * (c.warmup + c.seconds)
+	if c.burst > 0 {
+		count += (c.burst - c.rate) * 20
+	}
+	rows := make([]row, count)
+	first := c.rate * (c.warmup + 20)
+	end := first + c.burst*20
 	for i := range rows {
 		at := time.Duration(i) * time.Second / time.Duration(c.rate)
+		if c.burst > 0 && i >= first {
+			at = time.Duration(c.warmup+20)*time.Second + time.Duration(i-first)*time.Second/time.Duration(c.burst)
+			if i >= end {
+				at = time.Duration(c.warmup+40)*time.Second + time.Duration(i-end)*time.Second/time.Duration(c.rate)
+			}
+		}
 		phase, class := "measure", "cheap"
 		if i < c.rate*c.warmup {
 			phase = "warmup"
 		}
-		if rng.Intn(2) == 1 {
+		choices := 2
+		if c.mixed {
+			choices = 5
+		}
+		if rng.Intn(choices) == 1 {
 			class = "expensive"
 		}
-		rows[i] = row{id: uint64(i + 1), phase: phase, class: class, scheduled: at,
+		rows[i] = row{slow: c.slowdown && i >= first && i < first+20*c.rate, id: uint64(i + 1), phase: phase, class: class, scheduled: at,
 			deadline: at + time.Duration(c.budget)*time.Millisecond, sent: -1, received: -1}
 	}
 	return rows
@@ -106,6 +126,9 @@ func (r *row) send(cl *http.Client, base string, origin time.Time) {
 	}
 	req.Header.Set("X-ID", strconv.FormatUint(r.id, 10))
 	req.Header.Set("X-Class", r.class)
+	if r.slow {
+		req.Header.Set("X-Slow", "1")
+	}
 	now := time.Since(origin)
 	budget := (r.deadline - now).Microseconds()
 	if budget <= 0 || now-r.scheduled > lagLimit {
@@ -177,6 +200,9 @@ func main() {
 	flag.IntVar(&c.concurrency, "clients", 128, "maximum in flight")
 	flag.IntVar(&c.budget, "budget-ms", 250, "deadline from scheduled arrival")
 	flag.Int64Var(&c.seed, "seed", 1, "workload seed")
+	flag.IntVar(&c.burst, "burst-rate", 0, "rate for measured seconds 20 through 39")
+	flag.BoolVar(&c.slowdown, "slowdown", false, "triple work scheduled in measured seconds 20 through 39")
+	flag.BoolVar(&c.mixed, "mixed", false, "80 percent cheap arrivals in expectation")
 	flag.Parse()
 	if !c.valid() {
 		log.Fatal("invalid configuration, see docs/baselines.md")
