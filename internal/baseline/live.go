@@ -33,6 +33,10 @@ type assignment struct {
 }
 
 func NewLive(ctx context.Context, c Config, path string, s Settings) (*Pool, error) {
+	return startLive(ctx, c, path, s, simulate)
+}
+
+func startLive(ctx context.Context, c Config, path string, s Settings, execute func(context.Context, string)) (*Pool, error) {
 	if !c.Valid() || !c.Live() || s.PriorUS < 1 || s.PriorUS > 5000000 || s.MarginUS < 0 || s.MarginUS > 5000000 || s.TimeoutUS < 1 || s.TimeoutUS > 1000000 {
 		return nil, fmt.Errorf("invalid live configuration")
 	}
@@ -40,7 +44,7 @@ func NewLive(ctx context.Context, c Config, path string, s Settings) (*Pool, err
 	if err != nil {
 		return nil, err
 	}
-	return makePool(ctx, c, simulate, newLive(b, s)), nil
+	return makePool(ctx, c, execute, newLive(b, s)), nil
 }
 
 func newLive(child policyProcess, s Settings) *live {

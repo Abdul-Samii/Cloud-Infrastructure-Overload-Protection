@@ -3,6 +3,7 @@ package main
 import (
 	"context"
 	"flag"
+	"fmt"
 	"log"
 	"net"
 	"net/http"
@@ -25,7 +26,13 @@ func main() {
 	flag.StringVar(&c.Policy, "policy", "A", "A FIFO, B static, C Rattle, D static with echo")
 	flag.IntVar(&c.Capacity, "cap", 128, "waiting slots")
 	flag.IntVar(&c.Workers, "workers", 8, "worker count")
+	units := flag.Int("cpu-units", 0, "CPU chunks per cheap request, zero selects timer work")
+	calibrate := flag.Bool("calibrate-cpu", false, "print chunk count for approximately 20 ms of isolated work and exit")
 	flag.Parse()
+	if *calibrate {
+		fmt.Println(baseline.CalibrateCPU())
+		return
+	}
 	if !baseline.Loopback(*addr) || !c.Valid() || c.Live() != (*child != "") {
 		log.Fatal("invalid address or baseline configuration")
 	}
@@ -39,12 +46,7 @@ func main() {
 	if err != nil {
 		log.Fatal(err)
 	}
-	var pool *baseline.Pool
-	if c.Live() {
-		pool, err = baseline.NewLive(ctx, c, *child, settings)
-	} else {
-		pool = baseline.New(ctx, c)
-	}
+	pool, err := baseline.ServeWork(ctx, c, *child, settings, *units)
 	if err != nil {
 		log.Fatal(err)
 	}

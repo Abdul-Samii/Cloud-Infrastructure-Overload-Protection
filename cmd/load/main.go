@@ -202,7 +202,7 @@ func main() {
 	elapsed := run(c, rows, cl, base)
 	final, err := report(cl, base)
 	failure := ""
-	if err != nil || final.Config != initial.Config || final.Build != initial.Build || final.PolicyDigest != initial.PolicyDigest || final.Settings != initial.Settings {
+	if err != nil || final.CPUUnits != initial.CPUUnits || final.Config != initial.Config || final.Build != initial.Build || final.PolicyDigest != initial.PolicyDigest || final.Settings != initial.Settings {
 		failure = "server report unavailable or changed"
 		final = initial
 	}
