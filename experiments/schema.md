@@ -47,3 +47,23 @@ HTTP 429 covers FULL, LATE and EXPIRED. Use reason to separate them from
 one another. The client outcome late instead means a successful response
 received after its deadline. HTTP 502 maps to bridge_error. A child fault
 invalidates the entire run even when individual clients time out first.
+
+## Calibration extensions
+
+The runner adds machine details (OS, kernel, architecture, RAM bytes,
+CPU affinity count and ancestor cgroup limits). An explicit max means
+unlimited at that level. Unavailable limits remain unknown. In limits,
+cpu_units is zero for timer work or the number of fixed computation
+chunks for cheap work. Expensive CPU jobs use five times that count.
+
+server_exit and generator_exit record process status. requests_sha256
+covers the exact CSV bytes. On Linux, service_cpu_seconds is user plus
+system time from wait4 for the server including reaped children, startup,
+warm-up and shutdown. service_peak_rss_kib is the largest individual
+resident high-water mark reported there. It does not sum concurrent
+processes. Both exclude the independent generator.
+
+Each workload selection contains the FIFO grid with per-seed success and
+depth growth, the static cap scores (normal success and overload goodput
+in requests/s), capacity c0 in requests/s, selected static_cap, cpu_units,
+prior_us and margin_us. Arrays follow calibration seed order 1, 2, 3.

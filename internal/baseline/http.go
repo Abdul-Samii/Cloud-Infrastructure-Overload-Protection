@@ -34,6 +34,7 @@ func (p *Pool) ServeHTTP(w http.ResponseWriter, r *http.Request) {
 		case p.reports <- reply:
 			snapshot, ok := <-reply
 			snapshot.Build = p.Build
+			snapshot.CPUUnits = p.CPUUnits
 			if !ok {
 				w.WriteHeader(http.StatusConflict)
 				return

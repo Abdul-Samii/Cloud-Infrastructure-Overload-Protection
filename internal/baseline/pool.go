@@ -44,6 +44,7 @@ type Event struct {
 }
 
 type Report struct {
+	CPUUnits                  int
 	Build                     Info
 	Config                    Config
 	PeakWaiting, PeakRunning  int
@@ -59,6 +60,7 @@ type job struct {
 }
 
 type Pool struct {
+	CPUUnits                   int
 	Build                      Info
 	submit, cancel, work, done chan *job
 	reports                    chan chan Report

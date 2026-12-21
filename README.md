@@ -8,7 +8,7 @@ The primary metric is successful responses received before their deadline per se
 
 ## Status
 
-The static waiting queue and the [Rattle admission function](policy/admission/src/lib.rt) have passed their standalone checks. The [checked stream executable](docs/protocol.md) passed 10,000 ordered pipe exchanges. The [Go baseline harness](docs/baselines.md) runs paired local HTTP workloads. The [live integration](docs/live.md) connects the HTTP server to a persistent checked child. Calibration and comparative evaluation are pending.
+The static waiting queue and the [Rattle admission function](policy/admission/src/lib.rt) have passed their standalone checks. The [checked stream executable](docs/protocol.md) passed 10,000 ordered pipe exchanges. The [Go baseline harness](docs/baselines.md) runs paired local HTTP workloads. The [live integration](docs/live.md) connects the HTTP server to a persistent checked child. The [calibration runner](experiments/README.md) measures waiting and CPU work separately. The [frozen settings](experiments/frozen.json) cover both workloads. Comparative evaluation is pending.
 
 ## Local checks
 

@@ -185,6 +185,11 @@ func save(c config, info baseline.Info, rows []row, r baseline.Report, elapsed t
 		limits["ipc_timeout_us"] = r.Settings.TimeoutUS
 		estimator = map[string]any{"mode": "class_ewma", "alpha": 0.2, "prior_us": r.Settings.PriorUS, "margin_us": r.Settings.MarginUS}
 	}
+	work := "wait"
+	if r.CPUUnits > 0 {
+		work = "cpu"
+	}
+	limits["cpu_units"] = r.CPUUnits
 	m := map[string]any{
 		"run_id":                filepath.Base(c.out),
 		"revision":              info.Revision,
@@ -194,7 +199,7 @@ func save(c config, info baseline.Info, rows []row, r baseline.Report, elapsed t
 		"hypothesis":            "smoke: reconcile offered requests under fixed capacity",
 		"policy":                r.Config.Policy,
 		"bridge_mode":           mode,
-		"work_mode":             "wait",
+		"work_mode":             work,
 		"exit_state":            state,
 		"binary_digests":        digests,
 		"toolchains":            map[string]baseline.Info{"load": info, "server": r.Build},
