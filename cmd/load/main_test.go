@@ -114,3 +114,21 @@ func TestLiveTrace(t *testing.T) {
 		t.Fatal("unreported bridge failure")
 	}
 }
+
+func TestWorkloadBoundaries(t *testing.T) {
+	c := config{rate: 3, seconds: 60, warmup: 15, burst: 9, seed: 101, budget: 250}
+	a := schedule(c)
+	if len(a) != 345 || a[105].scheduled != 35*time.Second || a[285].scheduled != 55*time.Second || a[104].phase != "measure" {
+		t.Fatal("burst boundaries")
+	}
+	c.burst = 0
+	c.slowdown = true
+	b := schedule(c)
+	c.slowdown = false
+	normal := schedule(c)
+	for i, r := range b {
+		if r.slow != (i >= 105 && i < 165) || r.class != normal[i].class || r.scheduled != normal[i].scheduled {
+			t.Fatal(i)
+		}
+	}
+}

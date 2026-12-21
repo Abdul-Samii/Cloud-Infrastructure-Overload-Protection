@@ -8,6 +8,15 @@ import (
 	"time"
 )
 
+type slowWork struct{}
+
+func factor(ctx context.Context) int {
+	if ctx.Value(slowWork{}) == true {
+		return 3
+	}
+	return 1
+}
+
 // CPU units are fixed chunks of dependent operations. Wall time is used
 // only to choose the chunk count once, never to end a measured job.
 func burn(ctx context.Context, units int) {
@@ -43,7 +52,7 @@ func workload(units int) func(context.Context, string) {
 		if class == "expensive" {
 			n *= 5
 		}
-		burn(ctx, n)
+		burn(ctx, n*factor(ctx))
 	}
 }
 

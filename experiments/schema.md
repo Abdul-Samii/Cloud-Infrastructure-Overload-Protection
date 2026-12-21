@@ -67,3 +67,20 @@ Each workload selection contains the FIFO grid with per-seed success and
 depth growth, the static cap scores (normal success and overload goodput
 in requests/s), capacity c0 in requests/s, selected static_cap, cpu_units,
 prior_us and margin_us. Arrays follow calibration seed order 1, 2, 3.
+
+## Evaluation extensions
+
+The manifest adds burst_rate (zero disables the middle rate), mixed
+and slowdown flags. In burst runs rate_schedule.measure gives the outer
+rate. The middle rate applies to measured seconds [20,40). With slowdown
+enabled the same interval triples work by scheduled arrival offset.
+For C and D estimator.scale_percent applies to the two estimates sent
+over the pipe. The CSV stores the scaled values.
+
+matrix.json lists the ordered cells and freeze and runner SHA-256 digests.
+Each successful cell has a JSON summary with its plan, attempt directory,
+metrics and SHA-256 digests of the CSV, manifest and paired schedule.
+The schedule digest covers one decimal scheduled_us,class line per
+arrival including warm-up, UTF-8 with LF. Burst summaries include 60
+depth and receipt bins, recovery duration and censoring. Failed attempts
+keep their directories when available and a separate failure record.

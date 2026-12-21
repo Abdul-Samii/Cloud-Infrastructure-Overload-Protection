@@ -9,6 +9,7 @@ import (
 )
 
 type Settings struct {
+	ScalePercent                 int64
 	PriorUS, MarginUS, TimeoutUS int64
 }
 
@@ -37,7 +38,7 @@ func NewLive(ctx context.Context, c Config, path string, s Settings) (*Pool, err
 }
 
 func startLive(ctx context.Context, c Config, path string, s Settings, execute func(context.Context, string)) (*Pool, error) {
-	if !c.Valid() || !c.Live() || s.PriorUS < 1 || s.PriorUS > 5000000 || s.MarginUS < 0 || s.MarginUS > 5000000 || s.TimeoutUS < 1 || s.TimeoutUS > 1000000 {
+	if (s.ScalePercent != 0 && s.ScalePercent != 50 && s.ScalePercent != 100 && s.ScalePercent != 200) || !c.Valid() || !c.Live() || s.PriorUS < 1 || s.PriorUS > 5000000 || s.MarginUS < 0 || s.MarginUS > 5000000 || s.TimeoutUS < 1 || s.TimeoutUS > 1000000 {
 		return nil, fmt.Errorf("invalid live configuration")
 	}
 	b, err := bridge.Start(ctx, path, c.Policy == "D", time.Duration(s.TimeoutUS)*time.Microsecond)
@@ -89,6 +90,10 @@ func (l *live) ask(p *Pool, c Config, j *job, waiting map[uint64]*job) <-chan an
 	deadline, _ := j.ctx.Deadline()
 	e.WaitEstimate = l.wait(p.now(), c.Workers, waiting)
 	e.ServiceEstimate = l.estimate[e.Class]
+	if scale := l.settings.ScalePercent; scale != 0 {
+		e.ServiceEstimate = max(1, e.ServiceEstimate*scale/100)
+		e.WaitEstimate = e.WaitEstimate * scale / 100
+	}
 	e.SnapshotDepth = len(waiting)
 	e.Sent = p.now()
 	e.Remaining = max(0, time.Until(deadline).Microseconds())
